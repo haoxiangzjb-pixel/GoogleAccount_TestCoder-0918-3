@@ -1,17 +1,30 @@
-# Temporary and log files
-*.tmp
-*.log
+# R build artifacts and temporary files
+*.r
+r_plots/
 
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Process list files (likely temporary or output files)
-ProcessList_tsVhf8si3j.txt
