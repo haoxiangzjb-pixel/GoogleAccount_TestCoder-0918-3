@@ -1,15 +1,32 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
 
-#Dependencies
-node_modules/
+# Dependencies
+.scala_dependencies/
+.scala_build/
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
+.idea/
+*.iml
+*.iws
+*.sbt
+*.sbo
+
+# OS generated files
+.DS_Store
+Thumbs.db
