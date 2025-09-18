@@ -1,0 +1,29 @@
+# Application Configuration
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = false
+log_level = "info"
+
+[database]
+host = "localhost"
+port = 5432
+username = "app_user"
+password = "secure_password"
+database_name = "my_app_db"
+pool_size = 10
+
+[features]
+enable_cache = true
+enable_metrics = false
+max_connections = 1000
+
+[redis]
+host = "localhost"
+port = 6379
+db = 0
+
+[api]
+rate_limit = 100
+timeout = 30
