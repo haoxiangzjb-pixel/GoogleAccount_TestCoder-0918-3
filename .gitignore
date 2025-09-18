@@ -1,28 +1,19 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
+# Node.js specific
 node_modules/
 
-# Environment
+# Environment variables
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Original rules preserved
+*.log
