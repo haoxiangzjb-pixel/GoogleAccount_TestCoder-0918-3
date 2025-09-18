@@ -1,7 +1,18 @@
+# Server config files (likely containing sensitive data)
+server_config_*.json
+
 # Compiled and build artifacts
-*.class
-*.jar
-lib/
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,3 +27,7 @@ lib/
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
