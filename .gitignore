@@ -1,20 +1,26 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
+*.ex
+*.beam
 *.o
 *.obj
+*.so
+*.dll
+*.exe
+*.out
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+deps/
+_build/
+*.ez
+*.tar.gz
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -24,3 +30,8 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.ex~
+
+# System files
+.DS_Store
+Thumbs.db
