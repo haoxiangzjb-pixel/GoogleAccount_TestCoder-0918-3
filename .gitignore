@@ -6,10 +6,15 @@
 *.so
 *.a
 *.out
-*.class
 *.pyc
+__pycache__/
 *.pyo
-*.__pycache__/
+*.pyd
+*.pyc
+*.class
+*.jar
+*.war
+*.ear
 dist/
 build/
 target/
@@ -36,15 +41,10 @@ zig-*/
 # Editors
 .vscode/
 .idea/
-*.adoc
+*.sublime-project
+*.sublime-workspace
 
 # System
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+desktop.ini
