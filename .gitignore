@@ -1,8 +1,6 @@
 # Compiled and build artifacts
 *.pyc
 pycache/
-*.o
-*.obj
 dist/
 build/
 
@@ -25,5 +23,5 @@ node_modules/
 .vscode/
 .idea/
 
-# Original rules preserved
-*.log
+# Jenkinsfiles (likely temporary or generated)
+Jenkinsfile_*
