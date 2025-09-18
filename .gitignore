@@ -1,19 +1,12 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+*.erl~*
+*.beam
+*.dump
+*.log
 
 # Dependencies
-.gradle/
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+deps/
+_build/
 
 # Environment
 .env
@@ -21,10 +14,11 @@ dist/
 .env.*
 
 # Editors
+.vscode/
 .idea/
-*.iml
-*.iws
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
