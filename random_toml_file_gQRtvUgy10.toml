@@ -1,0 +1,30 @@
+# Application Configuration
+
+[server]
+host = "localhost"
+port = 8080
+debug = false
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp"
+user = "dbuser"
+password = "dbpassword"
+ssl = true
+
+[cache]
+provider = "redis"
+host = "localhost"
+port = 6379
+ttl = 3600
+
+[logging]
+level = "info"
+format = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+file = "/var/log/myapp.log"
+
+[features]
+enable_auth = true
+enable_cache = true
+max_connections = 100
