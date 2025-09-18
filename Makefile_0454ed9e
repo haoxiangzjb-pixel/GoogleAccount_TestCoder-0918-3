@@ -1,0 +1,59 @@
+# Makefile for C++ project
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g
+LDFLAGS = 
+
+# Directories
+SRCDIR = src
+TESTDIR = test
+BUILDDIR = build
+BINDIR = bin
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+TEST_SOURCES = $(wildcard $(TESTDIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+TEST_OBJECTS = $(TEST_SOURCES:$(TESTDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executables
+TARGET = $(BINDIR)/main
+TEST_TARGET = $(BINDIR)/test_runner
+
+# Default target
+all: build
+
+# Build target - creates the main executable
+build: directories $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $@ $(LDFLAGS)
+
+# Test target - builds and runs tests
+test: directories $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+$(TEST_TARGET): $(TEST_OBJECTS) $(OBJECTS)
+	$(CXX) $(TEST_OBJECTS) $(OBJECTS) -o $@ $(LDFLAGS)
+
+# Create necessary directories
+directories:
+	@mkdir -p $(BUILDDIR) $(BINDIR)
+
+# Compile source files to object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Compile test files to object files
+$(BUILDDIR)/%.o: $(TESTDIR)/%.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Clean target - removes generated files
+clean:
+	rm -rf $(BUILDDIR) $(BINDIR)
+
+# Phony targets
+.PHONY: all build test clean directories
