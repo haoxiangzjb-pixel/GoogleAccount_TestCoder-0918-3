@@ -1,32 +1,19 @@
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-target/
+# Kubernetes and deployment artifacts
+*.yaml
 
-# Dependencies
-.scala_dependencies/
-.scala_build/
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE and editor files
+.vscode/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.sbt
-*.sbo
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
