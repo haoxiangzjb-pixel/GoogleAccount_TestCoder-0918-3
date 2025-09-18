@@ -1,24 +1,40 @@
-# R build artifacts and temporary files
-*.r
-r_plots/
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.dart.js
+*.dart.js.map
+*.dart.deps
+*.dart.digests
+*.dart.info
+*.dart.manifest
+*.dart.metadata
+*.dart.symbols
+*.dart.tar.gz
+*.dart.zip
+*.exe
+*.dll
+*.so
+*.a
 *.obj
+*.o
+*.out
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+flutter/
+julia-*/
+zig-*/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -28,3 +44,9 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.code-workspace
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+desktop.ini
