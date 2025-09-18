@@ -1,20 +1,14 @@
 # Compiled and build artifacts
-*.pyc
-dist/
-build/
+*.zig
+point_structure_*
 
 # Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+zig*/
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
-.idea/
