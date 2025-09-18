@@ -1,40 +1,18 @@
 # Compiled and build artifacts
-*.dart.js
-*.dart.js.map
-*.dart.deps
-*.dart.digests
-*.dart.info
-*.dart.manifest
-*.dart.metadata
-*.dart.symbols
-*.dart.tar.gz
-*.dart.zip
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.o
-*.out
+*.pyc
+__pycache__/
 dist/
 build/
 
 # Dependencies
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-flutter/
-julia-*/
-zig-*/
-target/
-.gradle/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -44,9 +22,3 @@ target/
 # Editors
 .vscode/
 .idea/
-*.code-workspace
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-desktop.ini
