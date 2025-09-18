@@ -1,18 +1,10 @@
 # Compiled and build artifacts
-*.class
-*.jar
-lib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+*.pyc
+pycache/
+dist/
 
 # Environment
-.env
 .env.local
-.env.*
 
 # Editors
 .vscode/
-.idea/
