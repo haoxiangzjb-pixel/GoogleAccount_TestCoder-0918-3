@@ -1,9 +1,18 @@
 # Compiled and build artifacts
-*.ts
-angular-components/
+*.pyc
+pycache/
+dist/
+build/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -14,11 +23,5 @@ node_modules/
 .vscode/
 .idea/
 
-# Logs and temp files
+# Original rules preserved
 *.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
