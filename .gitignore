@@ -1,15 +1,5 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Backup files
+*_backup_*
 
 # Logs and temp files
 *.log
@@ -23,4 +13,3 @@ node_modules/
 
 # Editors
 .vscode/
-.idea/
