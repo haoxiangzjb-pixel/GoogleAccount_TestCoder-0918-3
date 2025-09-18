@@ -1,6 +1,4 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 dist/
@@ -24,3 +22,18 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Python-specific ignores
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+# Other common ignores
+coverage/
+htmlcov/
+.coverage
