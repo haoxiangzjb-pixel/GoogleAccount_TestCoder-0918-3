@@ -1,0 +1,21 @@
+# This file is a GitLab CI configuration file
+# It defines how GitLab should run tests for the project
+
+stages:
+  - test
+
+variables:
+  # Define any environment variables here
+  PYTHON_VERSION: "3.9"
+
+# Test job
+test_job:
+  stage: test
+  image: python:$PYTHON_VERSION
+  before_script:
+    - pip install -r requirements.txt
+  script:
+    - python -m pytest tests/ -v
+  only:
+    - merge_requests
+    - main
