@@ -1,21 +1,18 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-dist/
-build/
-target/
+*.go
+bd1fd6304ce0a2653d32.go
 
 # Dependencies
 node_modules/
 venv/
 .venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
 .gradle/
 
 # Logs and temp files
