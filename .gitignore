@@ -1,18 +1,22 @@
-# Puppet-specific ignores
-puppet_manifests/*.pp
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
+build/
 
-# General ignores
-*.tmp
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
+*.tmp
 *.swp
-.DS_Store
-Thumbs.db
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# IDE/Editor files
+# Editors
 .vscode/
 .idea/
