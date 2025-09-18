@@ -1,22 +1,44 @@
 # Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.pyc
-pycache/
+__pycache__/
 dist/
 build/
+target/
+.gradle/
 
 # Dependencies
 node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+julia-*/
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+*.log
