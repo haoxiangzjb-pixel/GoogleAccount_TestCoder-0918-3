@@ -1,40 +1,23 @@
-# R build artifacts and session data
-.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Compiled and build artifacts
-*.RData
-*.rdb
-*.rdx
-*.so
-*.dll
-*.dylib
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# Dependencies
-renv/library/
-packrat/lib/
-
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
+#Environment
 .env
 .env.local
-.env.*
 
-# Editors
+#Editors
 .vscode/
 .idea/
-*.swo
-*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
