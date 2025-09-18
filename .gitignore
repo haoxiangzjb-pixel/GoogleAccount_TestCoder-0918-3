@@ -1,10 +1,12 @@
 # Compiled and build artifacts
+*.pyc
 *.o
 *.obj
 dist/
 build/
 
 # Dependencies
+vendor/
 node_modules/
 
 # Logs and temp files
@@ -24,6 +26,3 @@ node_modules/
 # System/Environment files
 .DS_Store
 Thumbs.db
-
-# Original rules preserved
-*.log
