@@ -1,6 +1,9 @@
+# Puppet artifacts
+*.pp
+
 # Compiled and build artifacts
 *.pyc
-pycache/
+__pycache__/
 *.o
 *.obj
 dist/
