@@ -1,9 +1,14 @@
 # Compiled and build artifacts
-*.ts
+*.pyc
+pycache/
+*.o
+*.obj
 dist/
 build/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
@@ -19,3 +24,6 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Original rules preserved
+*.log
