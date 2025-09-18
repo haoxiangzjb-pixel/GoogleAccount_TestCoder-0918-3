@@ -1,13 +1,6 @@
-# Terraform
-*.tfstate
-*.tfstate.backup
-*.tfvars
-*.tfvars.json
-.terraform/
-
 # Compiled and build artifacts
 *.pyc
-pycache/
+__pycache__/
 *.o
 *.obj
 dist/
@@ -31,3 +24,11 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Excel and VBA related
+*.xlsx
+*.xlsm
+*.bas
+
+# Original rules preserved
+*.log
