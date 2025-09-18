@@ -1,32 +1,35 @@
-#Compiled and build artifacts
-*.erl
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
+*.a
 *.o
 *.obj
-dist/
-build/
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Dependencies
+target/
+.gradle/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
 
-#System/Environment files
+# System files
 .DS_Store
 Thumbs.db
-
-#Original rules preserved
-*.log
