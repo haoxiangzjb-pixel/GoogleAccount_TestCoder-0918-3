@@ -1,33 +1,45 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.mex
+*.mexw64
+*.mexa64
+*.mexglx
+*.dll
+*.exe
+*.out
+*.class
 *.o
 *.obj
-dist/
-build/
+*.so
+*.a
+
+# MATLAB-specific
+*.mat
+*.fig
+*.m~
+*~
 
 # Dependencies
 .venv/
 venv/
 node_modules/
+julia-*/
+zig-*/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
 .DS_Store
 Thumbs.db
-
-# Original rules preserved
-*.log
