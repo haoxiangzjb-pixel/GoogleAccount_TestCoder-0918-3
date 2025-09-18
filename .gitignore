@@ -5,7 +5,8 @@ dist/
 build/
 
 # Dependencies
-vendor/
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
