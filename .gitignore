@@ -1,22 +1,17 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary and log files
 *.tmp
-*.swp
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Process list files (likely temporary or output files)
+ProcessList_tsVhf8si3j.txt
