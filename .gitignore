@@ -1,18 +1,35 @@
-# Puppet-specific ignores
-puppet_manifests/*.pp
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
 
-# General ignores
-*.tmp
-*.log
-*.swp
-.DS_Store
-Thumbs.db
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+
+# VS Code
+.vscode/
 
 # Environment files
 .env
 .env.local
 .env.*
 
-# IDE/Editor files
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
