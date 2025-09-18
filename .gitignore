@@ -1,6 +1,8 @@
 # Compiled and build artifacts
 *.pyc
 pycache/
+*.o
+*.obj
 dist/
 build/
 
@@ -22,6 +24,3 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# Jenkins temporary files
-Jenkinsfile_*
