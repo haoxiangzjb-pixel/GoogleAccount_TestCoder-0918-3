@@ -1,0 +1,19 @@
+---
+- name: Restart a service
+  hosts: all
+  become: yes
+  tasks:
+    - name: Restart nginx service
+      ansible.builtin.service:
+        name: nginx
+        state: restarted
+      notify: Check service status
+
+  handlers:
+    - name: Check service status
+      ansible.builtin.command: systemctl status nginx
+      register: service_status
+
+    - name: Show service status
+      ansible.builtin.debug:
+        var: service_status.stdout_lines
