@@ -1,29 +1,25 @@
-# Puppet artifacts
-*.pp
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
+#Dependencies
 node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+#Environment
 .env
 .env.local
 .env.*
 
-# Editors
+#IDE/Editors
 .vscode/
-.idea/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
+
+#System files
+.DS_Store
+Thumbs.db
