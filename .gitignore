@@ -1,24 +1,21 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Solidity and common development artifacts
+*.solc
+*.abi
+*.bin
+*.metadata.json
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
