@@ -1,13 +1,26 @@
-#Dependencies
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
 node_modules/
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 .env.*
 
-#IDE/Editor
+# Editors
 .vscode/
-
-#Docker
-docker-compose.override.yml
+.idea/
