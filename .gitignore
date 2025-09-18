@@ -1,14 +1,11 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.jsx
+*.js
+*.map
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
 node_modules/
 
 # Logs and temp files
