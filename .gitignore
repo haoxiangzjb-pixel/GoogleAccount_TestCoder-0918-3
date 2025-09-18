@@ -1,49 +1,15 @@
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
+#Compiled and build artifacts
 *.pyc
 __pycache__/
 dist/
 build/
-target/
-.gradle/
 
-# Dependencies
+#Dependencies
 node_modules/
-venv/
-.venv/
-julia-*/
-zig-*/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+#Environment
 .env
 .env.local
-.env.*
 
-# Editors
+#Editors
 .vscode/
-.idea/
-*.iml
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
