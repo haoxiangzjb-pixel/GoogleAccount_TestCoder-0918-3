@@ -6,15 +6,9 @@
 *.so
 *.a
 *.out
+*.class
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
-*.pyc
-*.class
-*.jar
-*.war
-*.ear
 dist/
 build/
 target/
@@ -25,7 +19,8 @@ node_modules/
 venv/
 .venv/
 julia-*/
-zig-*/
+zig-cache/
+zig-out/
 
 # Logs and temp files
 *.log
@@ -41,8 +36,7 @@ zig-*/
 # Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
+*.code-workspace
 
 # System
 .DS_Store
