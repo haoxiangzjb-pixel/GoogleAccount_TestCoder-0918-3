@@ -1,41 +1,15 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
-*.a
-*.o
-*.obj
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Dependency directories
-target/
-.gradle/
+# Dependencies
+node_modules/
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
 
-# IDE and editor files
+# Editors
 .vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
