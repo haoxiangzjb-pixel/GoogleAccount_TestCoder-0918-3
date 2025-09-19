@@ -1,15 +1,10 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# GitHub Actions
+.github/workflows/
 
-#Dependencies
-node_modules/
-
-#Environment
+# Environment
 .env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
