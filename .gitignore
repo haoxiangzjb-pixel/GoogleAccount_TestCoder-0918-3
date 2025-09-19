@@ -1,12 +1,26 @@
-# Temp files and environment variables
-*server_config_*.json
+# Compiled and build artifacts
+*.dart-tool/
+flutter_greeting_app/greeting_widget_2vLqPg4FWQ.dart
+
+# Dependencies
+.dart_tool/
+build/
+pubspec.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
