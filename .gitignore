@@ -1,2 +1,11 @@
-# Compiled and build artifacts
-*.php~
+*.pl
+*.log
+*.tmp
+*.swp
+.env
+.env.local
+.env.* 
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
