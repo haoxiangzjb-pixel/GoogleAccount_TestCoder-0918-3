@@ -1,0 +1,5 @@
+This is a test file for word frequency counting.
+This file contains multiple words, and some words are repeated.
+Counting words is fun, isn't it? 
+Word frequency analysis helps understand text data better.
+This is the end of the test file for word counting.
