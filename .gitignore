@@ -1,29 +1,27 @@
-#Temporary files
-Makefile_asbKHBaU
-
-#Compiled and build artifacts
-*.pyc
-pycache/
+# Go project
+*.exe
+*.dll
+*.so
+*.a
 *.o
 *.obj
-dist/
-build/
+*.out
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Dependencies
+go_project/go.mod
+go_project/print_numbers_kXKkxh7g.go
 
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-
-#Environment
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
