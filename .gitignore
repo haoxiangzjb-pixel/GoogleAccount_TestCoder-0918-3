@@ -1,1 +1,21 @@
-(EMPTY OUTPUT — No build artifacts, dependencies, or temporary files detected; only source files present.)
+# Compiled and build artifacts
+*.m
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
