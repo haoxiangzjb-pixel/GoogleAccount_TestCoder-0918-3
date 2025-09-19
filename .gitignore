@@ -1,6 +1,11 @@
+# PowerShell script
+*.ps1
+
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+pycache/
+*.o
+*.obj
 dist/
 build/
 
