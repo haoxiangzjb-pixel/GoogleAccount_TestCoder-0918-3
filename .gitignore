@@ -1,1 +1,52 @@
-(EMPTY OUTPUT — No build artifacts, dependencies, or temporary files detected; only source files present.)
+# Protobuf generated files
+*.pb.go
+*.pb.h
+*.pb.cc
+*.pb.cpp
+*.pb.c
+*.pb.java
+*.pb.js
+*.pb.ts
+*.pb.swift
+*.pb.rb
+*.pb.php
+*.pb.py
+*.pb.dart
+*.pb.kt
+*.pb.rs
+
+# Environment and local files
+.env
+.env.local
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
