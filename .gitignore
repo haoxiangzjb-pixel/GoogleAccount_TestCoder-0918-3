@@ -1,4 +1,4 @@
-*.tex~*
+*.tex
 *.log
 *.tmp
 *.swp
@@ -7,4 +7,4 @@
 Thumbs.db
 .env
 .env.local
-.env.*.env.*
+.env.*
