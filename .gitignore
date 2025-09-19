@@ -1,21 +1,31 @@
 # Compiled and build artifacts
 *.o
 *.obj
-dist/
-build/
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Dependencies
-node_modules/
+# Dependency directories
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
+# Environment files
 .env
 .env.local
+*.env.*
 
-# Editors
+# IDE/Editor files
 .vscode/
 .idea/
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
