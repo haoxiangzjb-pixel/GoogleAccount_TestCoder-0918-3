@@ -1,24 +1,30 @@
-#Compiled and build artifacts
-*.crystal
-*.o
-*.obj
+# Compiled and build artifacts
+__pycache__/
+*.pyc
 dist/
 build/
 
-#Dependencies
-lib/
-shard.lock
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
+
+# Backup files
+*.backup
+
+# Original rules preserved
+*.log
