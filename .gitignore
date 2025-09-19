@@ -1,19 +1,8 @@
-# Compiled and build artifacts
-*.pl
+#Temporary and system files
+*.html
 
-# Dependencies
-r0KfQYE1ip.pl
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
+#Environment files
 .env.local
-.env.*
 
-# Editors
+#IDE files
 .vscode/
-.idea/
