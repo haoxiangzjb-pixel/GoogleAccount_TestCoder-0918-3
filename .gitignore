@@ -1,1 +1,17 @@
-(empty — output nothing)
+# R project artifacts
+*.RData
+*.Rhistory
+*.Rproj.user/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
