@@ -1,10 +1,9 @@
-# Temporary files
-Jenkinsfile_88fZ9O0FGw
+# Compiled and build artifacts
+*.o
+build/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+node_modules/
 
 # Environment
 .env
@@ -14,6 +13,11 @@ Jenkinsfile_88fZ9O0FGw
 # Editors
 .vscode/
 .idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # System files
 .DS_Store
