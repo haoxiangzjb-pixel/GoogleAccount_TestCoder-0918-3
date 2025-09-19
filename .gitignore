@@ -1,13 +1,20 @@
 # Compiled and build artifacts
-*.class
+*.nimble
+*.nim.c
+*.nim.cfg
+*.nim.lock
 *.o
 *.obj
-dist/
-build/
+*.so
+*.dll
+*.exe
+*.a
+*.out
 
 # Dependencies
-target/
-.gradle/
+nimcache/
+.nimble/bin/
+.nimble/pkgs/
 
 # Logs and temp files
 *.log
@@ -18,12 +25,14 @@ target/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.code-workspace
 
-# System/Environment files
+# OS generated files
 .DS_Store
 Thumbs.db
+desktop.ini
