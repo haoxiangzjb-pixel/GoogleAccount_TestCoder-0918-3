@@ -1,25 +1,9 @@
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Dependencies
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
 
-# Editors
+# IDEs and editors
 .vscode/
-
-# Original rules preserved
-*.log
