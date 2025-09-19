@@ -1,27 +1,77 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+*.dart.js
+*.dart.js.map
+*.dart.deps
+*.dart.digests
+*.dart.info
+*.dart.manifest
+*.dart.metadata
+*.dart.stackdump
+*.dart.symbols
+*.dart.tar.gz
+*.dart.zip
+*.dart.zst
+*.dart.lz4
+*.dart.lzh
+*.dart.cab
+*.dart.arj
+*.dart.rpm
+*.dart.deb
+*.dart.Z
+*.dart.lz
+*.dart.lzo
+*.dart.tar.bz2
+*.dart.tar.xz
+*.dart.tar.zst
 
 # Dependencies
-node_modules/
-.venv/
-venv/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.code-workspace
 
 # System/Environment files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
