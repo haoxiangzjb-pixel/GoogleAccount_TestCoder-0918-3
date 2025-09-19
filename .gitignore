@@ -1,15 +1,37 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmt
+*.cmti
+*.o
+*.a
+*.so
+*.exe
+*.obj
+*.out
 
-#Dependencies
-node_modules/
+# OCaml specific
+_build/
+*.annot
+*.byte
+*.native
+*.dll
+*.so
+*.cmx
+*.cmxa
+*.cmxs
 
-#Environment
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
 .env
 .env.local
-
-#Editors
-.vscode/
+.env.*
