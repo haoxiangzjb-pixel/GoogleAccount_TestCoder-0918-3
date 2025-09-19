@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <name>Иван</name>
+    <surname>Иванов</surname>
+    <age>20</age>
+    <group>Группа-1</group>
+    <faculty>Факультет компьютерных наук</faculty>
+</student>
