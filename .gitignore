@@ -1,1 +1,16 @@
-(empty — output nothing)
+# Dependency directories
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Log files
+*.log
+
+# Temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
