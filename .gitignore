@@ -1,12 +1,10 @@
-# Temp files and environment variables
-*server_config_*.json
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Compiled and build artifacts
+*.pl~
 
 # Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
