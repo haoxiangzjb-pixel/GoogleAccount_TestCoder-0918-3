@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appSettings>
+        <!-- Database Configuration -->
+        <setting name="DatabaseHost" value="localhost" />
+        <setting name="DatabasePort" value="5432" />
+        <setting name="DatabaseName" value="myapp_db" />
+        <setting name="DatabaseUser" value="db_user" />
+        <setting name="DatabasePassword" value="secure_password" />
+        
+        <!-- Application Settings -->
+        <setting name="AppName" value="MyApplication" />
+        <setting name="Version" value="1.0.0" />
+        <setting name="DebugMode" value="false" />
+        <setting name="LogLevel" value="INFO" />
+        
+        <!-- Network Settings -->
+        <setting name="ServerPort" value="8080" />
+        <setting name="MaxConnections" value="100" />
+        
+        <!-- File Paths -->
+        <setting name="TempDirectory" value="/tmp/myapp" />
+        <setting name="LogDirectory" value="/var/log/myapp" />
+    </appSettings>
+</configuration>
