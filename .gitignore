@@ -1,8 +1,12 @@
-# Compiled and build artifacts
-*.pl~
+# Temporary and log files
+*.tmp
+*.log
 
-# Environment
+# Environment files
 .env.local
 
-# Editors
+# IDE and editor files
 .vscode/
+
+# Jenkinsfiles with unusual names (likely temporary or generated)
+Jenkinsfile_*
