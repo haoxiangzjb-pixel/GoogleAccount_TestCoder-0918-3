@@ -1,23 +1,24 @@
-#Compiled and build artifacts
+# Serverless Framework
+serverless_RmS6FkRe0W.yml
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDEs and editors
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Compiled and build artifacts
 *.pyc
 __pycache__/
 dist/
 build/
 
-#Dependencies
-.venv/
-venv/
+# Dependencies
 node_modules/
-
-#Environment
-.env
-.env.local
-
-#Editors
-.vscode/
-.idea/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
