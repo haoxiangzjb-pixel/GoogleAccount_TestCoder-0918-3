@@ -1,10 +1,7 @@
 # Compiled and build artifacts
-*.m
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+*.pdf
+*.png
+*.R
 
 # Logs and temp files
 *.log
