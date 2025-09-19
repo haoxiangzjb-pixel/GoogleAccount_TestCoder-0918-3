@@ -1,9 +1,2 @@
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-
-# IDEs and editors
-.vscode/
+#Kubernetes manifests
+k8s_manifests/
