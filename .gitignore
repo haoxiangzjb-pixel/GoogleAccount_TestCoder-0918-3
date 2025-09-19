@@ -1,5 +1,14 @@
-# Temp files and environment variables
-*server_config_*.json
+# Compiled and build artifacts
+*.cr
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -10,3 +19,7 @@
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
