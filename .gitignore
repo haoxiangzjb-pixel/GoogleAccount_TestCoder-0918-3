@@ -1,5 +1,5 @@
-# Temp files and environment variables
-*server_config_*.json
+# Compiled and build artifacts
+*.asm
 
 # Logs and temp files
 *.log
@@ -10,3 +10,10 @@
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Original rules preserved
+*.log
