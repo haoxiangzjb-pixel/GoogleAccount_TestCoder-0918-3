@@ -1,12 +1,24 @@
-# Temporary and log files
-*.tmp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
+.env
 .env.local
+*.env.*
 
-# IDE and editor files
+# Editors
 .vscode/
-
-# Jenkinsfiles with unusual names (likely temporary or generated)
-Jenkinsfile_*
+.idea/
