@@ -1,26 +1,25 @@
 # Compiled and build artifacts
-*.dart-tool/
-flutter_greeting_app/greeting_widget_2vLqPg4FWQ.dart
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
 # Dependencies
-.dart_tool/
-build/
-pubspec.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+
+# Editors
+.vscode/
+.idea/
