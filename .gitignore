@@ -1,10 +1,20 @@
-*.tex
+# Temporary and system files
+*.mk
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-.DS_Store
-Thumbs.db
+
+# Environment files
 .env
 .env.local
 .env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
