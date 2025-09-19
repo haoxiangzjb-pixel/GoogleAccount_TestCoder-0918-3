@@ -1,0 +1,6 @@
+This is a sample text file.
+It contains several words, and some words are repeated.
+This is useful for testing the word frequency counter.
+The counter should count each word and display the frequency.
+Words are separated by spaces, and punctuation should be ignored.
+This is the end of the sample text file.
