@@ -1,25 +1,23 @@
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+#Compiled and build artifacts
+*.pyc
+__pycache__/
 dist/
+build/
 
-# Logs and temp files
+#Dependencies
+.venv/
+venv/
+node_modules/
+
+#Environment
+.env
+.env.local
+
+#Editors
+.vscode/
+.idea/
+
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-
-# Original rules preserved
-*.log
