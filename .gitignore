@@ -1,20 +1,12 @@
-# Temporary files
-Jenkinsfile_88fZ9O0FGw
+# Compiled and build artifacts
+*.pyc
+dist/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+node_modules/
 
 # Environment
-.env
 .env.local
-.env.*
 
 # Editors
 .vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
