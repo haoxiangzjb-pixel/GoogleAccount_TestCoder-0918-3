@@ -1,21 +1,23 @@
-# Compiled and build artifacts
-*.o
-*.obj
+#Compiled and build artifacts
+*.jsx
+node_modules/
 dist/
 build/
 
-# Dependencies
-node_modules/
+#Environment
+.env
+.env.local
+.env.*
 
-# Logs and temp files
+#Editors
+.vscode/
+.idea/
+
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-
-# Editors
-.vscode/
-.idea/
+#System files
+.DS_Store
+Thumbs.db
