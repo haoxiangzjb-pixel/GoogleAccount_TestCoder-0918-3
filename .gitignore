@@ -1,27 +1,13 @@
-# Compiled and build artifacts
-*.mex*
-*.asv
-*.fig
-*.mat
-*.m~
-
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
 # Editors
 .vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
