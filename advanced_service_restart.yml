@@ -1,0 +1,32 @@
+---
+- name: Advanced service restart playbook
+  hosts: all
+  become: yes
+  vars:
+    services_to_restart:
+      - apache2
+      - nginx
+      - ssh
+  tasks:
+    - name: Check if services are active
+      ansible.builtin.service_facts:
+      register: service_facts
+
+    - name: Display active services
+      ansible.builtin.debug:
+        msg: "Active services: {{ ansible_facts.services | selectattr('state', 'equalto', 'running') | map(attribute='name') | list }}"
+
+    - name: Restart specified services
+      ansible.builtin.service:
+        name: "{{ item }}"
+        state: restarted
+      loop: "{{ services_to_restart }}"
+      when: item in (ansible_facts.services | map(attribute='name') | list)
+      ignore_errors: yes
+      register: restart_result
+
+    - name: Show restart results
+      ansible.builtin.debug:
+        msg: "Service {{ item.item }} restart status: {{ item.failed is defined and 'Failed' or 'Success' }}"
+      loop: "{{ restart_result.results }}"
+      when: item is not skipped
