@@ -1,11 +1,11 @@
 # Compiled and build artifacts
-*.dart-tool/
-flutter_greeting_app/greeting_widget_2vLqPg4FWQ.dart
+*.o
+*.obj
+Makefile.*
 
 # Dependencies
-.dart_tool/
 build/
-pubspec.lock
+dist/
 
 # Environment
 .env
@@ -21,6 +21,6 @@ pubspec.lock
 *.tmp
 *.swp
 
-# System files
+# System/Environment files
 .DS_Store
 Thumbs.db
