@@ -1,27 +1,33 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.npz
-*.png
+# Julia project artifacts
+*.jl.cov
+*.jl.mem
+*.ji
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Build and dependency directories
+julia-*/
+build/
+dist/
+
+# Environment and local config
+.env
+.env.local
+*.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Original rules preserved
-*.log
+# System files
+.DS_Store
+Thumbs.db
