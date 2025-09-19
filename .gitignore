@@ -1,0 +1,11 @@
+# Temp files and artifacts
+*.tmp
+
+# Environment files
+.env.local
+
+# IDE files
+.vscode/
+
+# Original rules preserved
+*.log

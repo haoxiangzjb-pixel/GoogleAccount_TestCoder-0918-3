@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "data": {
+    "user": {
+      "id": 12345,
+      "username": "john_doe",
+      "email": "john.doe@example.com",
+      "profile": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "avatar": "https://example.com/avatars/john_doe.png"
+      }
+    },
+    "posts": [
+      {
+        "id": 1,
+        "title": "Welcome to our platform",
+        "content": "This is the first post on our platform.",
+        "createdAt": "2023-05-15T08:30:00Z",
+        "tags": ["welcome", "introduction"]
+      },
+      {
+        "id": 2,
+        "title": "How to get started",
+        "content": "Here's a guide on how to get started with our API.",
+        "createdAt": "2023-05-16T14:45:00Z",
+        "tags": ["tutorial", "getting-started"]
+      }
+    ],
+    "metadata": {
+      "totalPosts": 2,
+      "currentPage": 1,
+      "itemsPerPage": 10
+    }
+  },
+  "timestamp": "2023-05-17T10:00:00Z"
+}
