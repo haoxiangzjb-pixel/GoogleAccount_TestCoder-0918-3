@@ -1,12 +1,13 @@
 # Compiled and build artifacts
-*.dart.js
-*.dart.js.map
-*.dart.tools.json
+*.pyc
+__pycache__/
+dist/
+build/
 
 # Dependencies
-.dart_tool/
-.packages
-pubspec.lock
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,7 +17,6 @@ pubspec.lock
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
