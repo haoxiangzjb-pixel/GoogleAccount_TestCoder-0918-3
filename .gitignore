@@ -1,23 +1,25 @@
-#Compiled and build artifacts
-*.vue
+# Terraform
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+terraform.tfstate.d/
+terraform.tfstate.lock.info
 
-#Dependencies
-node_modules/
+# Compiled and build artifacts
+*.o
+*.obj
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
-
-#System/Environment files
-.DS_Store
-Thumbs.db
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
