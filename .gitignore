@@ -1,29 +1,77 @@
-#Temporary and system files
-Makefile_LWA7Bgn7
-
-#Compiled and build artifacts
+# Compiled and build artifacts
 *.pyc
-pycache/
+__pycache__/
+*.class
 *.o
 *.obj
+*.so
+*.dll
+*.exe
+*.a
 dist/
 build/
+*.jar
 
-#Dependencies
-.venv/
+# Dependencies
 venv/
+.venv/
 node_modules/
+target/
+.gradle/
 
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.tar.gz
+*.zip
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Python specific
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.pyo
+.pyd
+
+# Java specific
+*.class
+target/
+
+# Thrift generated files (optional: if you want to ignore generated code)
+gen-*/
