@@ -1,8 +1,15 @@
 # Compiled and build artifacts
-*.pl
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
 # Dependencies
-r0KfQYE1ip.pl
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
