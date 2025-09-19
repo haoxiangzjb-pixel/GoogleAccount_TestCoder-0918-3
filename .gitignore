@@ -1,13 +1,11 @@
-# Docker
-Dockerfile.FlaskApp
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.exe
+*.dll
+*.so
+*.a
 *.obj
+*.out
 dist/
-build/
 
 # Dependencies
 .venv/
@@ -18,12 +16,41 @@ node_modules/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
