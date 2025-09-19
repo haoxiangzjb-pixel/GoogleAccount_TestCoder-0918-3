@@ -1,10 +1,29 @@
-*.tex~*
+# Compiled and build artifacts
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-.DS_Store
-Thumbs.db
+
+# Environment
 .env
 .env.local
-.env.*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+*.log
