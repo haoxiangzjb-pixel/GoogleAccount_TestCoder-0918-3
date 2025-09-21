@@ -1,22 +1,12 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Compiled and build artifacts
+*.php
+*.sh
+*.sql
 
-#Dependencies
-.venv/
-venv/
-node_modules/
-
-#Environment
+# Environment
 .env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
-.idea/
-
-#Temp files
-*.swp
-*.tmp
