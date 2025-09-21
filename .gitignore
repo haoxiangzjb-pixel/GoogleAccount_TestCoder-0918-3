@@ -1,11 +1,14 @@
 # Compiled and build artifacts
-*.dart-tool/
-flutter_greeting_app/greeting_widget_2vLqPg4FWQ.dart
+*.go
 
 # Dependencies
-.dart_tool/
-build/
-pubspec.lock
+julia-*/
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -16,11 +19,30 @@ pubspec.lock
 .vscode/
 .idea/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
+# System/Environment files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
