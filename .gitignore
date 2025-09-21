@@ -1,13 +1,18 @@
-# Compiled and build artifacts
-*.ts.build
-dist/
-build/
+#Temp files and system files
+*.r
+.DS_Store
+Thumbs.db
 
-# Dependencies
-node_modules/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Environment
+#Environment
+.env
 .env.local
+.env.*
 
-# Editors
+#Editors
 .vscode/
+.idea/
