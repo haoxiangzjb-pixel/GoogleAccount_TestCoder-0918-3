@@ -1,20 +1,25 @@
-# Temporary and system files
-*.mk
+# Compiled and build artifacts
+*.cr
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
