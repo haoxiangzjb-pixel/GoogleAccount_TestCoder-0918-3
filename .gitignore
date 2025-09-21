@@ -1,24 +1,14 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+#Backup files
+backup_20250921_010521/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+#Temp scripts
+wPMXRf2gfq.sh
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
+#Environment
 .env.local
-*.env.*
 
-# Editors
+#IDE
 .vscode/
-.idea/
+
+#Original rules preserved
+*.log
