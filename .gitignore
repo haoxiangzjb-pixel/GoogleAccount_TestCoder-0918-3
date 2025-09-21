@@ -1,1 +1,8 @@
-(empty — output nothing)
+# Compiled and build artifacts
+*.sql~
+
+# Environment
+.env.local
+
+# Editors
+.vscode/
