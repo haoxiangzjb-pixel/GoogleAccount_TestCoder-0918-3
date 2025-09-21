@@ -1,16 +1,13 @@
 #Compiled and build artifacts
-*.o
-*.obj
+*.pyc
+pycache/
 dist/
-build/
-
-#Dependencies
-node_modules/
 
 #Environment
-.env
 .env.local
 
 #Editors
 .vscode/
-.idea/
+
+#Original rules preserved
+*.log
