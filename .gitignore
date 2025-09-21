@@ -1,19 +1,55 @@
 # Compiled and build artifacts
-*.aux
-*.log
-*.out
-*.toc
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.run.xml
+*.ml.d
+*.o
+*.obj
+dist/
+build/
 
-# LaTeX specific
-latex_docs/*.aux
-latex_docs/*.log
-latex_docs/*.out
-latex_docs/*.toc
-latex_docs/*.fls
-latex_docs/*.fdb_latexmk
-latex_docs/*.synctex.gz
-latex_docs/*.run.xml
+# Dependencies
+.julia/
+zig-cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
