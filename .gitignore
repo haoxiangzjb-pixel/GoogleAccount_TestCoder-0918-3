@@ -1,6 +1,26 @@
-#Backup files and temp scripts
-*.sh
-backups/
-backup_test_directory_2025-09-22_17-20-05/
-backup_test_directory_2025-09-22_17-20-00/
-test_directory/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
