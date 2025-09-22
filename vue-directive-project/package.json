@@ -1,0 +1,21 @@
+{
+  "name": "vue-directive-project",
+  "version": "1.0.0",
+  "description": "A Vue project demonstrating a custom focus directive",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [
+    "vue",
+    "directive",
+    "focus"
+  ],
+  "author": "Assistant",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^4.0.0",
+    "vue": "^3.2.0"
+  }
+}
