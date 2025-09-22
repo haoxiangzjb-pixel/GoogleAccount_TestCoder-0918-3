@@ -1,13 +1,10 @@
 # Compiled and build artifacts
 *.o
 *.obj
-dist/
-build/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+dist/
+build/
 
 # Logs and temp files
 *.log
@@ -27,43 +24,5 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Python specific
-__pycache__/
-*.pyc
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Java/Gradle specific
-target/
-.gradle/
-
-# Julia/Zig specific
-julia-*/
-zig*/
+# Original rules preserved
+*.log
