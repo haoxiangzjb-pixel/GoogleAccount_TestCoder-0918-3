@@ -1,1 +1,5 @@
-(empty — output nothing)
+#CI/CD and environment
+.gitlab-ci.yml
+
+#YAML config files
+*.yml
