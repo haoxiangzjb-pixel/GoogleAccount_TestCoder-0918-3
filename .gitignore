@@ -1,27 +1,41 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
+# Compiled and build artifacts
+*.dart.js
+*.dart.js.map
+*.dart.deps
+*.dart.digests
+*.dart.info
+*.dart.manifest
+*.dart.metadata
+*.dart.stackdump
+*.dart.symbolmap
+*.dart.tar.gz
+*.dart.zip
+greeting_widget_*.dart.js
+greeting_widget_*.dart.js.map
+
+# Dependencies
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
 build/
+flutter_*.png
 
-#Dependencies
-.venv/
-venv/
-node_modules/
-
-#Environment
-.env
-.env.local
-
-#Editors
-.vscode/
-.idea/
-
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#System files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# OS generated files
 .DS_Store
 Thumbs.db
