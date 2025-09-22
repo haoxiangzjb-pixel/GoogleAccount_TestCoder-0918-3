@@ -1,0 +1,7 @@
+/* Styles for a div with red background and white text */
+.red-box {
+  background-color: red;
+  color: white;
+  padding: 10px;
+  margin: 5px;
+}
