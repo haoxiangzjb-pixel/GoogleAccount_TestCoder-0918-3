@@ -1,10 +1,10 @@
 # Compiled and build artifacts
-*.html
+*.dart_tool/
+.dart_tool/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+.pub-cache/
+.pub/
 
 # Environment
 .env
@@ -15,5 +15,11 @@
 .vscode/
 .idea/
 
-# Original rules preserved
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
