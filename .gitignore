@@ -1,13 +1,28 @@
-# Temporary and shell script files
-*$(date)*
-*.sh
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
+build/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
