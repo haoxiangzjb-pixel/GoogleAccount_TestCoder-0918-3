@@ -1,10 +1,16 @@
 # Compiled and build artifacts
-*.dart_tool/
-.dart_tool/
+*.pdf
+*.png
+*.R
 
 # Dependencies
-.pub-cache/
-.pub/
+Rplots/
+r_plots/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -14,12 +20,3 @@
 # Editors
 .vscode/
 .idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
