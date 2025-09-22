@@ -1,27 +1,19 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Compiled and build artifacts
+*.ml.o
+*.ml.cmi
+*.ml.cmo
+*.ml.cmx
+*.ml.cma
+*.ml.cmxa
+*.ml.exe
+*.ml.out
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Dependencies
+julia-*/
+zig-*/
 
-#Environment
-.env
-.env.local
-
-#Editors
+# Editors
 .vscode/
-.idea/
 
-#Logs and temp files
+# Original rules preserved
 *.log
-*.tmp
-*.swp
-
-#System files
-.DS_Store
-Thumbs.db
