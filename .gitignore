@@ -1,17 +1,26 @@
-# System/Environment files
-.env.local
-
-# IDE/Editor files
-.vscode/
-
-# Compiled/Binary files
+#Compiled and build artifacts
 *.pyc
-
-# Dependency directories
-pycache/
-
-# Build artifacts
+__pycache__/
+*.o
+*.obj
 dist/
+build/
 
-# Original rules preserved
+#Dependencies
+.venv/
+venv/
+node_modules/
+
+#Logs and temp files
 *.log
+*.tmp
+*.swp
+
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
+.idea/
