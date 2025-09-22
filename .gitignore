@@ -1,13 +1,16 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+*.hi
+*.o
 
-# Dependencies
-node_modules/
+# Dependencies and build outputs
+dist/
+build/
 
 # Environment
+.env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
