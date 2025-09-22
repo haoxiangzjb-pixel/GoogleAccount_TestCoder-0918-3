@@ -1,4 +1,5 @@
 # Compiled and build artifacts
+*.r
 *.pyc
 __pycache__/
 dist/
@@ -13,6 +14,7 @@ node_modules/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -22,3 +24,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
