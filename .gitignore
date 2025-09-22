@@ -1,27 +1,27 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Compiled and build artifacts
+*.zig-cache/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Dependencies
+zig-cache/
+zig-out/
 
-#Environment
-.env
-.env.local
-
-#Editors
+# Editors
 .vscode/
 .idea/
 
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
