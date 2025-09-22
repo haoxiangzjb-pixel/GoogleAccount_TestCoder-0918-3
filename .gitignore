@@ -1,11 +1,66 @@
-#Deployment artifacts
-*deployment-*.yaml
+# Compiled and build artifacts
+*.dart.js
+*.dart.lib.js
+*.dart.metadata
+*.freezed.dart
+*.g.dart
+*.o
+*.obj
+dist/
+build/
 
-#Dependencies
-node_modules/
+# Dependencies
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+flutter/
+flutter_app/
+julia-*/
+zig*/
+target/
+.gradle/
 
-#Environment
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
 .env.local
+.env.*
 
-#Editors
+# Editors
 .vscode/
+.idea/
+*.code-workspace
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
