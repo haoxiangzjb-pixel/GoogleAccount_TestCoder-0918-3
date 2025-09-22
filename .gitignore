@@ -1,9 +1,5 @@
-# Compiled and build artifacts
-*.kt
-*.xml
+#CI/CD and environment files
+.gitlab-ci.yml
 
-# Environment
-.env
-
-# Editors
-.vscode/
+#YAML config files (if sensitive or generated)
+JlsldIX2XJ.yml
