@@ -1,0 +1,11 @@
+---
+- name: Копировать файл на удаленные хосты
+  hosts: all
+  tasks:
+    - name: Копировать файл example.txt
+      copy:
+        src: /path/to/local/example.txt
+        dest: /path/on/remote/host/example.txt
+        owner: root
+        group: root
+        mode: '0644'
