@@ -1,15 +1,9 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Backup and temporary files
+*backup*
+*_backup_*
 
-# Dependencies
-node_modules/
+# Shell scripts (if not part of source)
+scripts/*.sh
 
-# Environment
-.env
-.env.local
-
-# Editors
-.vscode/
+# Text files (if not part of source)
+scripts/*.txt
