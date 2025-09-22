@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<applicationConfiguration>
+    <applicationName>MyApp</applicationName>
+    <version>1.0.0</version>
+    <environment>production</environment>
+    
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <name>myapp_db</name>
+        <username>db_user</username>
+        <password>secure_password</password>
+    </database>
+    
+    <server>
+        <port>8080</port>
+        <host>0.0.0.0</host>
+        <maxThreads>100</maxThreads>
+    </server>
+    
+    <logging>
+        <level>INFO</level>
+        <file>/var/log/myapp.log</file>
+        <maxFileSize>10MB</maxFileSize>
+    </logging>
+    
+    <features>
+        <feature name="userAuthentication" enabled="true"/>
+        <feature name="dataEncryption" enabled="true"/>
+        <feature name="apiRateLimiting" enabled="false"/>
+    </features>
+    
+    <cache>
+        <provider>redis</provider>
+        <host>localhost</host>
+        <port>6379</port>
+    </cache>
+</applicationConfiguration>
