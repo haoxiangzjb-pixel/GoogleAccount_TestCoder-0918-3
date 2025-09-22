@@ -1,7 +1,13 @@
-#Environment
+# Temporary and shell script files
+*$(date)*
+*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
 .env
 .env.local
-config.env
-
-#Editors
-.vscode/
+.env.*
