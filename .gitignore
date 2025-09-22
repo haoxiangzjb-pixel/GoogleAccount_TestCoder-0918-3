@@ -1,47 +1,40 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
+*.mod
 *.so
-*.a
+*.dll
+*.exe
 *.out
-*.class
-*.pyc
-__pycache__/
-dist/
-build/
-target/
-.gradle/
+
+# Fortran specific
+*.smod
+*.f90~
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-julia-*/
-zig-*/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
-*.adb~ # Ada temporary files, since the added file is .adb
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Compressed archives
+# Compressed files
 *.zip
 *.gz
 *.tar
