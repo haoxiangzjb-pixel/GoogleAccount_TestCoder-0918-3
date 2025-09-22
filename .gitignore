@@ -1,19 +1,16 @@
-# Build artifacts and temporary files
-Jenkinsfile_random_*
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
 
-# Common ignores
-*.log
-*.tmp
-*.swp
-*.swo
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# Environment files
+#Environment
 .env
 .env.local
-*.env.*
 
-# IDE and editor files
+#Editors
 .vscode/
-.idea/
-.DS_Store
-Thumbs.db
