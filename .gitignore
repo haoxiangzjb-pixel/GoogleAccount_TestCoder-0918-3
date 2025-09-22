@@ -1,17 +1,1 @@
-# System/Environment files
-.env.local
-
-# IDE/Editor files
-.vscode/
-
-# Compiled/Binary files
-*.pyc
-
-# Dependency directories
-pycache/
-
-# Build artifacts
-dist/
-
-# Original rules preserved
-*.log
+(empty — output nothing)
