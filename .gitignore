@@ -1,19 +1,13 @@
 # Compiled and build artifacts
-*.class
-*.pyc
-__pycache__/
+*.nimble
+*.nimble-link
+nimcache/
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+.nimble/pkgs/
+.nimble/bin/
 
 # Environment
 .env
@@ -23,3 +17,9 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
