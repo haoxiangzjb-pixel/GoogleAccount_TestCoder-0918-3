@@ -1,2 +1,69 @@
-# Compiled and build artifacts
-*.kt~
+# Zig-related build artifacts and dependencies
+zig-linux-x86_64-0.11.0/
+zig/
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+
+# Compiled artifacts and caches
+__pycache__/
+*.pyc
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+julia-*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.bz2
+*.tar.xz
+*.tar.zst
