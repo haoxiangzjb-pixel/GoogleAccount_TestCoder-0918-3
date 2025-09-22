@@ -1,0 +1,6 @@
+This is a sample text file for testing the word frequency counter.
+This file contains several words, and some words are repeated multiple times.
+The script should count how many times each word appears in this file.
+Words are separated by spaces, punctuation, or other delimiters.
+Let's see if the Perl script correctly counts the frequency of each word.
+This is the end of the sample file.
