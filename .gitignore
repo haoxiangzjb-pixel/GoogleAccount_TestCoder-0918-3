@@ -1,33 +1,10 @@
-# Julia-specific compiled files and caches
-*.ji
-*.so
-*.dll
-*.dylib
-*.cache
+# Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-# Dependency and build directories
-julia-*/
-.*/compiled/
-stdlib/*/docs/build/
-test/depot/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment files
-.env
+# Environment
 .env.local
-.env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
