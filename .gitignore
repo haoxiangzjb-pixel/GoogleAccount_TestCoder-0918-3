@@ -1,13 +1,74 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Compiled and build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
+*.bbl
+*.blg
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.thm
+*.toc
+*.loa
+*.lou
+*.loe
+*.lop
+*.los
+*.lol
+*.loc
+*.lom
+*.lon
+*.lox
+*.lrf
+*.lrv
+*.ltz
+*.luc
+*.lud
+*.lue
+*.luf
+*.lug
+*.luh
+*.lui
+*.luj
+*.luk
+*.lul
+*.lum
+*.lun
+*.luo
+*.lup
+*.luq
+*.lur
+*.lus
+*.lut
+*.luu
+*.luv
+*.luw
+*.lux
+*.luy
+*.luz
 
-#Dependencies
+# Dependencies
+.venv/
+venv/
 node_modules/
 
-#Environment
-.env.local
-
-#Editors
+# Editors
 .vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
