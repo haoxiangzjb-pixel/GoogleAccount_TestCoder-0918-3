@@ -1,0 +1,25 @@
+/* 定义一个名为 'spin' 的关键帧动画 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 定义一个类，应用动画 */
+.animated-element {
+  /* 设置元素的基础样式，使其可见 */
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  
+  /* 应用 'spin' 动画 */
+  /* animation-name: spin; 动画名称 */
+  /* animation-duration: 2s; 持续时间 */
+  /* animation-timing-function: linear; 时间函数 */
+  /* animation-iteration-count: infinite; 重复次数 */
+  animation: spin 2s linear infinite;
+}
