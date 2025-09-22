@@ -1,0 +1,9 @@
+# Compiled and build artifacts
+*.kt
+*.xml
+
+# Environment
+.env
+
+# Editors
+.vscode/
