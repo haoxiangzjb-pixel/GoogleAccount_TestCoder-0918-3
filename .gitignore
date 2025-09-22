@@ -1,5 +1,4 @@
 #Compiled and build artifacts
-*.pb
 *.pyc
 __pycache__/
 dist/
@@ -16,13 +15,3 @@ node_modules/
 
 #Editors
 .vscode/
-.idea/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-
-#System files
-.DS_Store
-Thumbs.db
