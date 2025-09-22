@@ -1,10 +1,13 @@
 # Compiled and build artifacts
-*.dart_tool/
-.dart_tool/
+*.tsbuildinfo
 
 # Dependencies
-.pub-cache/
-.pub/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -14,11 +17,6 @@
 # Editors
 .vscode/
 .idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
 
 # System files
 .DS_Store
