@@ -1,22 +1,20 @@
-# Backup files
-backups/
+#GraphQL mutations
+*.graphql
 
-# Shell scripts (if not part of source)
-*.sh
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# System files
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
+.idea/
+
+#System files
 .DS_Store
 Thumbs.db
-
-# Editors
-.vscode/
