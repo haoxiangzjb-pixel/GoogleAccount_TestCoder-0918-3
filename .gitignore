@@ -1,16 +1,12 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
+#Model artifacts and dependencies
+*.pkl
 dist/
-
-#Dependencies
-.venv/
-venv/
-node_modules/
+build/
 
 #Environment
 .env
 .env.local
+.env.*
 
-#Editors
+#IDE
 .vscode/
