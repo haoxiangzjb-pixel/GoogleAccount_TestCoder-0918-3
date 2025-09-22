@@ -1,21 +1,16 @@
-#Puppet manifests
-puppet_manifests/*.pp
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+
+#Dependencies
+.venv/
+venv/
+node_modules/
 
 #Environment
 .env
 .env.local
-.env.*
 
 #Editors
 .vscode/
-.idea/
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
