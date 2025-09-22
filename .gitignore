@@ -1,12 +1,15 @@
-# PowerShell scripts and logs
-*.ps1
-*.log
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Temp files
-*.tmp
-*.swp
+#Dependencies
+node_modules/
 
-# Environment files
+#Environment
 .env
 .env.local
-.env.*
+
+#Editors
+.vscode/
