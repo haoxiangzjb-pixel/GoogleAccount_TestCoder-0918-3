@@ -1,35 +1,35 @@
-# Temporary and build files
-Makefile_random12345
+# Terraform
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+terraform.tfstate.d/
+terraform.tfvars.backup
 
 # Compiled and build artifacts
+*.o
+*.obj
 dist/
 build/
 
 # Dependencies
-node_modules/
 .venv/
 venv/
-julia-*/
-zig-*/
-target/
-.gradle/
-
-# Python artifacts
-__pycache__/
-*.pyc
-.mypy_cache/
-.pytest_cache/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
@@ -58,7 +58,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Editors and IDEs
-.vscode/
-.idea/
