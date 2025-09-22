@@ -1,20 +1,24 @@
-#GraphQL mutations
-*.graphql
+# Compiled and build artifacts
+*.crystal
+*.o
+*.obj
+dist/
+build/
 
-#Logs and temp files
+# Dependencies
+libs/
+shard.lock
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-#Environment
+# Environment
 .env
 .env.local
 .env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
-
-#System files
-.DS_Store
-Thumbs.db
