@@ -1,6 +1,4 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 dist/
@@ -24,3 +22,18 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Python-specific ignores
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+# Haskell-specific ignores
+*.hi
+*.o
+dist/
+build/
+
+# Original rules preserved
+*.log
