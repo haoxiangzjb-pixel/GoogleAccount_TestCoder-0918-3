@@ -1,19 +1,27 @@
-# Build artifacts and temporary files
-Jenkinsfile_random_*
+# Compiled and build artifacts
+*.dart.js
+*.dart.js.map
+*.dart.tools.json
 
-# Common ignores
+# Dependencies
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+dist/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# IDE and editor files
+# Editors
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
+*.code-workspace
