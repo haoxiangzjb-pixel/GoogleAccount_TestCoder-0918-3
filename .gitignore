@@ -1,30 +1,10 @@
 # Compiled and build artifacts
-*.solc
-*.evm
-*.bin
-*.abi
-*.o
-*.obj
+*.pyc
+pycache/
 dist/
-build/
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
 
 # Environment
-.env
 .env.local
-.env.*
 
 # Editors
 .vscode/
-.idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db

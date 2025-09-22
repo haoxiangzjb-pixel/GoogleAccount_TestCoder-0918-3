@@ -1,0 +1,28 @@
+# Пример конфигурации приложения в формате TOML
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = false
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+user = "myapp_user"
+password = "strong_password"
+sslmode = "require"
+
+[logging]
+level = "INFO"
+format = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+[features]
+enable_feature_x = true
+enable_feature_y = false
+max_connections = 100
+
+[api_keys]
+# Хранение ключей API в конфигурации может быть небезопасным для продакшена
+service_a_key = "abc123xyz"
+service_b_key = "def456uvw"
