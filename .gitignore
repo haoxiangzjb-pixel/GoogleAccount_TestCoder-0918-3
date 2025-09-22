@@ -1,14 +1,23 @@
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
+*.beam
+*.erl~
 
-# Dependencies
-node_modules/
+# Dependencies and environment
+.rebar/
+.rebar3/
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
