@@ -1,16 +1,22 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Backup files
+backups/
 
-#Dependencies
-.venv/
-venv/
-node_modules/
+# Shell scripts (if not part of source)
+*.sh
 
-#Environment
+# Environment files
 .env
 .env.local
+.env.*
 
-#Editors
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors
 .vscode/
