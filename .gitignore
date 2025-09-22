@@ -1,23 +1,27 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Julia-specific build artifacts and dependencies
+julia-*/
+
+# General build and dependency directories
 dist/
 build/
+target/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Environment files
+.env
+.env.local
+
+# IDE and editor files
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
+# System files
+.DS_Store
+Thumbs.db
 
-# Editors
-.vscode/
-.idea/
+# Preserve original rule
+*.log
