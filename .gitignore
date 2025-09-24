@@ -1,1 +1,22 @@
-Nothing should be ignored since only a single source file (`array_ops_42.jl`) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# PowerShell session files
+*.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
