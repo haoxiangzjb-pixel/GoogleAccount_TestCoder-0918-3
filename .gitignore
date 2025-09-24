@@ -1,3 +1,26 @@
 ```
-emails_found_*.txt
+# Zig build artifacts
+zig-cache/
+zig-out/
+
+# Dependencies
+.zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
