@@ -1,4 +1,8 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# SQL query files (if generated/temporary)
+*.sql
+
+# If this is a database project, you might want to be more specific
+# For now, since only one SQL file was added and it appears to be a query file,
+# we'll ignore all SQL files unless they're part of source code
 ```
