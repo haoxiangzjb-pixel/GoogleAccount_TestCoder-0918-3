@@ -1,50 +1,27 @@
 ```
-# Environment files
-.env
-.env.local
-.env.
+# PowerShell related
+*.ps1_content
+*.ps1
 
-# Logs
+#Temp files
+*.tmp
+*.temp
+
+#Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE files
+#Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# System files
+#System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
+#Environment
+.env
+.env.local
+*.env.*
 ```
