@@ -1,4 +1,4 @@
 ```
-# Query files
-query_*.sql
+# Compiled and build artifacts
+*.ex
 ```
