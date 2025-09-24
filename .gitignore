@@ -1,1 +1,63 @@
-Nothing should be ignored based on the provided file changes. The added file `list_files_98765.sh` is a shell script source file, which should be tracked in version control.
+```
+# Protobuf generated files
+*.pb.go
+*.pb.js
+*.pb.ts
+*.py
+*.java
+*.cpp
+*.h
+*.cs
+*.php
+*.rb
+*.swift
+*.dart
+*.rs
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
