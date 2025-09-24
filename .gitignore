@@ -1,32 +1,5 @@
-```
-# Compiled files
-*.o
-*.obj
-*.hi
+(load_and_summarize.r is a source file, so no ignores needed)
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
+```r
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-target/
 ```
