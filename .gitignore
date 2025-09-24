@@ -1,44 +1,30 @@
 ```
-# Unity specific ignores
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-*.unitypackage
-*.meta
-*.pidb
-*.userprefs
-*.sln
-*.csproj
-*.user
-*.userosscache
-*.unity-test-report
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Compiled files
-*.dll
-*.exe
-*.pdb
-*.mdb
-*.exe.config
-
-# Logs
-*.log
-
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-.env.
-*.env
+.env.*
 
-# Editor/IDE
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Build and distribution
+dist/
+build/
+target/
 ```
