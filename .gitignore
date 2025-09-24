@@ -1,51 +1,5 @@
-```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-obj/
-bin/
-Debug/
-Release/
+(groovy_filter_closure_16234.groovy is a source code file, so no ignores needed)
 
-# Dependencies
-packages/
-lib/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+```text
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-*.sln.docstates
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Build outputs
-dist/
-build/
-target/
-out/
 ```
