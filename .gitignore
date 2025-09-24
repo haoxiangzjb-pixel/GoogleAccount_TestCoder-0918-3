@@ -1,5 +1,4 @@
-(person_class.rb is a source code file, so no ignores needed)
-
-```ruby
-
+```
+# Query files
+query_*.sql
 ```
