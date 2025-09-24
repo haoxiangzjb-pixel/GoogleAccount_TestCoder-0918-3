@@ -1,0 +1,15 @@
+/* 定义一个旋转动画 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用动画到一个类 */
+.rotating-element {
+  /* 持续时间为2秒，无限循环，使用线性缓动函数 */
+  animation: spin 2s linear infinite;
+}
