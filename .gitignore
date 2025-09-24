@@ -1,1 +1,26 @@
-(empty)
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Lua-specific temp files
+*.lua.bak
+*.luac
+```
