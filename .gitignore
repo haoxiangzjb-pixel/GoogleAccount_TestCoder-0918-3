@@ -2,18 +2,15 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
 
 # Dependencies
 .venv/
 venv/
-node_modules/
-.julia/
-.zig/
+pip-log.txt
+pipenv/
+.Python
+*.egg-info/
+.eggs/
 
 # Logs and temp files
 *.log
@@ -32,17 +29,7 @@ node_modules/
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```
