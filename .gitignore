@@ -1,83 +1,86 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# R-specific files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rout
+*.Rout.save
+*.Rapp.history
+*.Rbuildignore
+*.Rinstignore
+*.Renviron
+*.Renviron.local
+*.Rprofile
+*.Rprofile.site
+*.Rd
+*.Rda
+*.rda
+*.Rdata
+*.Rproj
+*.Rproj.user/
+*.Rhistory
+*.Rdump
+*.Rout.fail
+*.Rout.win
+*.Rout.macosx
+*.Rout.linux
+*.Rout.solaris
+*.Rout.freebsd
+*.Rout.openbsd
+*.Rout.netbsd
+*.Rout.aix
+*.Rout.hpux
+*.Rout.irix
+*.Rout.unix
+*.Rout.windows
+*.Rout.msys
+*.Rout.cygwin
+*.Rout.darwin
+*.Rout.freebsd
+*.Rout.openbsd
+*.Rout.netbsd
+*.Rout.aix
+*.Rout.hpux
+*.Rout.irix
+*.Rout.unix
+*.Rout.windows
+*.Rout.msys
+*.Rout.cygwin
+*.Rout.darwin
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+lib/
+libs/
+inst/lib/
+inst/libs/
+src/*.so
+src/*.dll
+src/*.dylib
+
+# Build artifacts
+.Rinst/
+.Rcheck/
+build/
+dist/
+
+# Environment files
 .env
 .env.local
+.env.
 *.env.*
 
-# Build directories
-dist/
-build/
-target/
-*.jar
-*.war
-*.zip
-*.tar.gz
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
