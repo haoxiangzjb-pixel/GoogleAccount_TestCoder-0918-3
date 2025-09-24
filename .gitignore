@@ -1,15 +1,1 @@
-```
-# Thrift generated files
-*.py
-*.js
-*.java
-*.go
-*.cpp
-*.rb
-*.php
-*.m4
-*.html
-*.md
-*.txt
-gen-*/
-```
+(empty)
