@@ -1,5 +1,59 @@
-(graphql_create_user_mutation_7a8b9c.graphql is a source file, so no ignores needed)
+```
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-```text
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.coverage
+htmlcov/
+.coverage.*
+.noserc
+.tox/
+.coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 ```
