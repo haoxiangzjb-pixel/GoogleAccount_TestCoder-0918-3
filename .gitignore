@@ -2,19 +2,10 @@
 # Dependencies
 node_modules/
 
-# Build outputs
-dist/
-build/
-coverage/
-
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+*.env.*
 
 # Logs
 *.log
@@ -24,28 +15,18 @@ coverage/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compiled files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
+# Build artifacts
+dist/
+build/
+target/
 *.out
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
