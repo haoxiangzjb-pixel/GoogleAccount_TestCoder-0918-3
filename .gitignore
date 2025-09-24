@@ -1,13 +1,18 @@
 ```
 # Compiled and build artifacts
+*.rs.bk
+*.rs~*
 *.o
 *.obj
-*.ali
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -21,14 +26,22 @@ __pycache__/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# OS generated files
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
