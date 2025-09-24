@@ -1,42 +1,31 @@
 ```
-# Terraform files
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-*.lock.hcl
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
 
-# Environment files
-.env
-.env.local
-.env.*
+# Build artifacts
+_dbuild/
+_build/
+*.native
+*.byte
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# OS files
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
 .DS_Store
 Thumbs.db
-
-# Editors
-.vscode/
-.idea/
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
-.env.
 ```
