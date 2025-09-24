@@ -1,34 +1,31 @@
 ```
+# Process files
+*.csv
+*.ps1
+*.py
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.ali
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
