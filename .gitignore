@@ -1,25 +1,37 @@
 ```
+# F# project specific
+*.fsx
+*.fsi
+*.fs
+*.ml
+*.mli
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.dll
+*.exe
+*.pdb
+*.cache
+*.tmp
 
 # Dependencies
-.venv/
-venv/
+packages/
+bin/
+obj/
+out/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
 ```
