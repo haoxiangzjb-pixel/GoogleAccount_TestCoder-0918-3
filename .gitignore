@@ -1,4 +1,45 @@
 ```
-# Random data files
-random_data_*.json
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+*.pdfsync
+*.run.xml
+*.bcf
+*.xml
+
+# Temp files
+*.tmp
+*.bak
+*.backup
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
