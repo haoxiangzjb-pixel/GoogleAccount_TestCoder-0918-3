@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appSettings>
+        <setting name="appName" value="MySampleApp" />
+        <setting name="version" value="1.0.0" />
+        <setting name="debugMode" value="true" />
+    </appSettings>
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <username>dbuser</username>
+        <password>dbpass</password>
+    </database>
+</configuration>
