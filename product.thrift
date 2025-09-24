@@ -1,0 +1,11 @@
+namespace py product_types
+namespace java com.example.types
+
+struct Product {
+  1: i32 id,
+  2: string name,
+  3: string description,
+  4: double price,
+  5: list<string> categories,
+  6: map<string, string> attributes
+}
