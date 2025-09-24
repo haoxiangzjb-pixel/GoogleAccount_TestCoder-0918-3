@@ -1,22 +1,40 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+build/
+dist/
+lib/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Test reports
+test-results/
+test-reports/
+
+# Gradle (if using Gradle)
+.gradle/
+
+# Maven (if using Maven)
+.mvn/
 ```
