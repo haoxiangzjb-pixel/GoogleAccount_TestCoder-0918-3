@@ -1,3 +1,8 @@
-(button_style_5a3f2.css is a source file, no build artifacts, dependencies, or temp files detected)
-
-(empty — output nothing)
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+```
