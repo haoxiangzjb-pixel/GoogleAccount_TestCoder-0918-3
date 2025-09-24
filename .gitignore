@@ -1,9 +1,9 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
+# Executables
+sort_array_12345
 
-# Docker
-docker-compose-*.yml
+# Compiled files
+*.o
+*.obj
+*.out
 ```
