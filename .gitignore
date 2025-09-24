@@ -1,15 +1,70 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Puppet related
+**/modules/
+**/pkg/
+**/spec/fixtures/modules/
+.r10k*
+.Puppetfile.lock
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Distribution / packaging
+dist/
+build/
+target/
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.gz
+*.rar
+*.7z
+
+# Testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
