@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.fs) without any build artifacts, dependencies, or temporary files.
+Nothing to ignore - the added file `solve_quadratic_abc123.jl` is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
