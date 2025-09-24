@@ -1,12 +1,26 @@
 ```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
+
 # Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
+target/
+lib_managed/
+project_target/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
 .env
 .env.local
 *.env.*
@@ -14,12 +28,18 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build artifacts
-dist/
-build/
-*.js.map
+# System
+.DS_Store
+Thumbs.db
 
-# Package lock file
-package-lock.json
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
