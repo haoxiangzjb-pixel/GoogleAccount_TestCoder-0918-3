@@ -1,24 +1,50 @@
 ```
-# Puppet-related files
-*.pp.bak
-*.rb.bak
-.r10k*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
 # Environment files
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
 .vscode/
 .idea/
 
-# OS generated files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
