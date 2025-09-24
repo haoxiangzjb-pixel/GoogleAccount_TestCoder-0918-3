@@ -1,5 +1,31 @@
-(person_class.rb is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
+*.o
+*.obj
 
-```ruby
+# Dependencies
+_dune/
+.opam/
+esy.lock/
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
