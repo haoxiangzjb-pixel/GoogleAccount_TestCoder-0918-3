@@ -1,8 +1,44 @@
 ```
-# Generated based on file changes
-# JavaScript build artifacts
-*.js
+# Compressed files
+*.tar.gz
+*.gz
 
-# If this is a generated file, preserve it
-gcf_function_*.js
+# Julia specific
+julia-*/
+*.ji
+*.so
+
+# Dependencies and build artifacts
+lib/
+share/
+bin/
+etc/
+var/
+doc/
+man/
+```
+
+Wait, let me reconsider this more carefully. The changes show a complete Julia installation with compiled artifacts and standard Julia files. Here's a more appropriate .gitignore:
+
+```
+# Compressed files
+*.tar.gz
+*.gz
+
+# Julia installation directory
+julia-*/
+
+# Julia compiled files
+*.ji
+*.so
+
+# Julia specific cache/compiled directories
+**/compiled/
+**/lib/
+**/bin/
+**/share/
+**/etc/
+**/var/
+**/doc/
+**/man/
 ```
