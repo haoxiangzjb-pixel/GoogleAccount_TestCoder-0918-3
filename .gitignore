@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`api_script_template.py` and `v7jfm9vy.py`) are Python source files, which should not be ignored.
+```
+# Configuration files
+*.xml
+```
