@@ -1,1 +1,1 @@
-(book_data.json is a data file, not a build artifact, dependency, or temp file - it appears to be source data that should be tracked)
+Nothing needs to be ignored since only a Lua source file was added without any build artifacts, dependencies, or temporary files.
