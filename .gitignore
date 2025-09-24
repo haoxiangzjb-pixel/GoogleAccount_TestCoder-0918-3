@@ -1,1 +1,5 @@
-(book_data.json is a data file, not a build artifact, dependency, or temp file - it appears to be source content that should be tracked)
+(crystal_abc123.py is a source file, so no ignores needed)
+
+```python
+
+```
