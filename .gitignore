@@ -1,5 +1,25 @@
-(graphql_create_user_mutation_7a8b9c.graphql is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.beam/
+*.app/
 
-```text
+# Dependencies
+_rebuild/
+.erlang.cookie
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Erlang-specific
+ebin/
+include/
+priv/
 ```
