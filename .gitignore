@@ -1,11 +1,16 @@
 ```
-# Docker
-docker-compose_*.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment
-.env
-.env.local
-.env.*
+# Dependencies
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -16,7 +21,8 @@ docker-compose_*.yml
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
