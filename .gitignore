@@ -1,1 +1,4 @@
-Nothing to ignore - the added files are source code (.py) and a text file (.txt) which should be tracked in version control.
+```
+# Generated from file changes
+*.proto
+```
