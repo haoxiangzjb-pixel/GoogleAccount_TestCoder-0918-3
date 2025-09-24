@@ -1,5 +1,28 @@
-(filter_script.py is a source file, no build artifacts, dependencies, or temp files detected in the changes)
+```
+# Compiled and build artifacts
+*.dll
+*.exe
+*.so
+*.a
+*.obj
+*.out
+bin/
+obj/
 
-```python
+# Dependencies
+.paket/
+packages/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
