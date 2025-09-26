@@ -1,27 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+(config_5a2b1c4d.xml is a config file, so no ignores needed)
 
-# Dependencies
-vendor/
-composer.lock
+```xml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
