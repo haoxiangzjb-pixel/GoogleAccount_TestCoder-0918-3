@@ -1,9 +1,35 @@
 ```
-# PowerShell cache and temp files
-*.ps1~
-*~
-```
+# Compiled Java files
+*.class
 
-Wait, let me reconsider - the file `get-date-7103.ps1` is just a PowerShell script file, which appears to be source code rather than a build artifact or temporary file. Following rule #6, since this is just a source file and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
+# Dependencies
+lib/
+libs/
+target/
+build/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
