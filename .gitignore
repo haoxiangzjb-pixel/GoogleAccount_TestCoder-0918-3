@@ -4,9 +4,9 @@
 __pycache__/
 *.o
 *.obj
-*.exe
 *.dll
 *.so
+*.exe
 *.class
 *.out
 
@@ -16,13 +16,13 @@ venv/
 .venv/
 .env
 .env.local
-.env.
+.env.*
 
 # Build directories
 dist/
 build/
 target/
-.gradle/
+*.egg-info/
 
 # Logs and temp files
 *.log
@@ -33,15 +33,23 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
+*.pyc
+__pycache__/
 
 # Compressed files
 *.zip
