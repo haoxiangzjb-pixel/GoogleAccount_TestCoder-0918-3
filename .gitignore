@@ -1,0 +1,9 @@
+```
+# Backup and temp files
+backup_*.sh
+*.tmp
+*.backup
+
+# Logs
+*.log
+```
