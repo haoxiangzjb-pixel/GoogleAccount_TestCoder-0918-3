@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided changes. The added file 'WelcomeComponent.jsx' is a source code file that should be tracked in version control.
+```
+# GraphQL schema files are source code and should not be ignored
+# The added schema.graphql file is a source file and should be tracked
+```
