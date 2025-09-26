@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided changes. The only added file is `puppet_network_resource.rb`, which appears to be a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding to .gitignore.
+```
+# Deployment files
+*.yaml
+!*.yaml  # Keep the deployment yaml file
+
+# If this is a Node.js project
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.swp
+.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+```
