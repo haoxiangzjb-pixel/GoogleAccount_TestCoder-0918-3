@@ -1,3 +1,22 @@
-(mongo_insert_script.py is a source file, no build artifacts, dependencies, or temp files detected in the changes)
+```
+# PowerShell related
+*.ps1~
+*.psc1~
+*.psd1~
+*.psm1~
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
