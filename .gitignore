@@ -1,7 +1,40 @@
 ```
 # Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
 *.o
-*.obj
-*.out
-sort_array_12345
+*.a
+*.dylib
+*.framework
+
+# Dependencies
+Pods/
+Carthage/
+.swiftPM/
+
+# Build directories
+build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# iOS specific
+*.ipa
+*.app
+*.xcarchive
+*.dSYM
 ```
