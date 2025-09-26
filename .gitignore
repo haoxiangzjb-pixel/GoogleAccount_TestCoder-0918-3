@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided changes. The only added file is `HelloWorld.scala`, which is a source code file and should not be ignored.
+```
+# R plots and graphics
+*.pdf
+*.png
+
+# R build artifacts
+*.Rproj.user/
+*.Rhistory
+*.RData
+```
