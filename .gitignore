@@ -1,14 +1,20 @@
 ```
-# PowerShell related
-*.ps1~
-*.psc1~
-*.psd1~
-*.psm1~
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terragrunt-cache/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -16,7 +22,7 @@
 *.swp
 *.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
