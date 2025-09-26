@@ -1,0 +1,5 @@
+```
+# SQL query files - assuming these might be generated/temporary
+*.sql
+
+```
