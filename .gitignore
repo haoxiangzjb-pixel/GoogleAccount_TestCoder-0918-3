@@ -1,1 +1,12 @@
-(service-config-2847.yaml is a config file, so it should not be ignored)
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+
+# Configuration files
+*.hcl
+```
