@@ -1,4 +1,26 @@
 ```
-# No build artifacts, dependencies, or temporary files detected in changes
-# Only Makefile added, which is a source/config file
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+
+# Dependencies
+.stack-work/
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
