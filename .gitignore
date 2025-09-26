@@ -1,24 +1,31 @@
 ```
-# Elixir specific ignores
-*.beam
-*.ez
-.erlang.cookie
-.eunit
-.rebar
-.rebar3
-_build/
-deps/
-cover/
+# R-specific ignores
+*.RData
+*.rds
+*.Rhistory
+.Rproj.user/
+.Rprofile.swp
 
-# Environment
-.env
-.env.local
-.env.*
+# Compiled/build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+
+# Dependencies
+renv/
+packrat/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -26,7 +33,7 @@ cover/
 *.swp
 *.swo
 
-# OS specific
+# System files
 .DS_Store
 Thumbs.db
 ```
