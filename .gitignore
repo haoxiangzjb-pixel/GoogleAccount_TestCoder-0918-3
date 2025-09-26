@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source file (mongo_insert_script.py) and no build artifacts, dependencies, or temp files that need to be ignored.
+(service_config_12345.yaml is a config file, not a build artifact or dependency, so no ignores needed)
