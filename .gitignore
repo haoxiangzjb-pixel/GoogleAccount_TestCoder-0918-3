@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'scatter_plot_script_12345.R' is a source code file that should be tracked in version control.
