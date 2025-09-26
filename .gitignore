@@ -1,9 +1,1 @@
-```
-# PowerShell cache and temp files
-*.ps1~
-*~
-```
-
-Wait, let me reconsider - the file `get-date-7103.ps1` is just a PowerShell script file, which appears to be source code rather than a build artifact or temporary file. Following rule #6, since this is just a source file and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
-
-```
+(book_9f3b1a.xml is a source file, not a build artifact or temp file, so no ignores needed)
