@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided changes. The only added file is a source code file (MyViewController.swift) which should not be ignored.
+Nothing should be ignored since the added file 'square.fs' appears to be a source code file (F# script file) and there are no build artifacts, dependencies, or temporary files in the changes.
