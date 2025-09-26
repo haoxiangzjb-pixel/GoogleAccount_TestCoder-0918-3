@@ -1,14 +1,32 @@
 ```
-#Julia installation
-julia-1.9.4/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-#Julia compiled files
-*.ji
+# Environment
+.venv/
+venv/
+.env
+.env.local
+*.env.*
 
-#Julia cache files
-*.cache
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-#Julia appdata
-*.appdata.xml
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
-julia-1.9.4-linux-x86_64.tar.gz
