@@ -1,4 +1,5 @@
-```
-# GraphQL schema files are source code and should not be ignored
-# The added schema.graphql file is a source file and should be tracked
+(image_script_template.py and random_script_98367.py are source files, no build artifacts, dependencies, or temp files detected)
+
+```python
+
 ```
