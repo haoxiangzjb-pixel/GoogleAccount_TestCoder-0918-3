@@ -1,1 +1,6 @@
-Nothing to output - the change list contains only a source file (greeting_app.dart) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# GraphQL schema files are source code - don't ignore them
+# Only ignore build artifacts, dependencies, and temp files if present
+# Since only schema.graphql was added and it's a source file, no ignores needed
+
+```
