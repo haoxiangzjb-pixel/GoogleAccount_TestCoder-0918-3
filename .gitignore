@@ -1,1 +1,26 @@
-Nothing to ignore - only a Haskell source file was added.
+```
+# Zig compiler distribution
+zig-*/**
+
+# Compressed archives
+*.tar.xz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+```
