@@ -1,10 +1,4 @@
 ```
-# Images and generated files
-*.png
-
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
+# No build artifacts, dependencies, or temp files detected
+# Only source/config files present
 ```
