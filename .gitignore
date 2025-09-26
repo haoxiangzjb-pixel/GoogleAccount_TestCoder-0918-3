@@ -1,1 +1,39 @@
-(empty)
+```
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.a
+*.so
+*.exe
+*.dll
+
+# Build artifacts
+_dbuild/
+_build/
+*.native
+*.byte
+*.run
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+```
