@@ -1,1 +1,23 @@
-Nothing should be ignored in this case, as the only change is adding a source file (.r file) without any build artifacts, dependencies, or temporary files.
+```
+# Configuration and build artifacts
+*.xml.bak
+*.xml~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```

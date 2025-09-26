@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appSettings>
+        <setting name="AppName" value="MySampleApp" />
+        <setting name="Version" value="1.0.0" />
+        <setting name="DebugMode" value="true" />
+    </appSettings>
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <username>dbuser</username>
+        <password>dbpass</password>
+    </database>
+    <features>
+        <feature id="feature_new_ui" enabled="false"/>
+        <feature id="feature_beta_test" enabled="true"/>
+    </features>
+</configuration>
