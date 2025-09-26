@@ -1,1 +1,5 @@
-(filter_closure.groovy)
+(source_file.txt is a source file, not a build artifact, dependency, or temp file - no ignores needed)
+
+```gitignore
+
+```
