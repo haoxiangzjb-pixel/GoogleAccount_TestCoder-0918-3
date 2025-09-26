@@ -1,1 +1,34 @@
-Nothing needs to be ignored based on the provided changes. The added file `backup_script.sh` is a source script file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
+*.o
+*.obj
+
+# Dependencies
+.dune/
+_ocaml/
+opam/
+esy.lock/
+
+# Editors
+.editorconfig
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.backup
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.out
+```
