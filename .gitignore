@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyActivity.kt' is a source code file that should be tracked in version control.
+Nothing needs to be added to .gitignore since only a configuration file (database_config.ini) was added, which is a source/config file that should be tracked.
