@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file `backup_script.sh` is a source script file that should be tracked in version control.
+Nothing should be ignored based on the provided changes. The only added file is README.md, which is a source/config file and should not be ignored.
