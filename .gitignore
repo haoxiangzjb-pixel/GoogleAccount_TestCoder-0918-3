@@ -4,9 +4,9 @@
 __pycache__/
 *.o
 *.obj
+*.exe
 *.dll
 *.so
-*.exe
 *.class
 *.out
 
@@ -16,7 +16,7 @@ venv/
 .venv/
 .env
 .env.local
-.env.
+*.env.*
 
 # Logs and temp files
 *.log
@@ -28,22 +28,10 @@ venv/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Build directories
 dist/
 build/
 target/
-.gradle/
-
-# Compressed files
 *.zip
 *.gz
 *.tar
