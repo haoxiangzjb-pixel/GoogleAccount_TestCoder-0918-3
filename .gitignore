@@ -1,1 +1,8 @@
-Nothing should be ignored since only a source code file (.hs) was added.
+```
+# Database files
+*.db
+*.sql
+
+# Temp files
+*.tmp
+```
