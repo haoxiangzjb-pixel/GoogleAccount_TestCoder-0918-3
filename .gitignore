@@ -1,49 +1,7 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+(service-config-2839.yaml is a config file, so it should not be ignored)
 
-# Dependencies
-lib/
-target/
-build/
+(service-config-2839.yaml is added, and no build artifacts, dependencies, or temp files are present in the changes)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+(service-config-2839.yaml is a source/config file, and no artifacts are present)
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Java specific
-*.jar
-*.war
-*.ear
-hs_err_pid*
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(nothing should be ignored)
