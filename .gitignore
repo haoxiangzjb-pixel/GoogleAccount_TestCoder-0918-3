@@ -1,18 +1,38 @@
 ```
-# Kubernetes/YAML deployment files related ignores
-*.yaml.swp
-*.yml.swp
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# If there are any temp files from YAML processing
+# Dependencies
+target/
+.m2/
+.gradle/
+build/
+dist/
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# Editor swap files
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Log files that might be generated
-*.log
+# System files
+.DS_Store
+Thumbs.db
 
-# Backup files
-*~
+# Environment
+.env
+.env.local
+*.env.*
 ```
