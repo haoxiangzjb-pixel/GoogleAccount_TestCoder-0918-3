@@ -1,11 +1,6 @@
 ```
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# CI/CD workflows
+test_workflow_*.yml
 
 # Logs and temp files
 *.log
@@ -21,24 +16,41 @@ __pycache__/
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+*.sublime-workspace
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 
-# Python specific
-*.egg-info/
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
 dist/
 build/
-*.egg
-*.whl
-.Python
-*.so
-
-# MyPy cache
-.mypy_cache/
+.nyc_output
+coverage/
+.nyc_output/
+istanbul/
 ```
