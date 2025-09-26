@@ -1,11 +1,15 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.beam
+*.ez
+*.plt
+*.dump
 
 # Dependencies
-vendor/
-composer.lock
+_deps/
+ebin/
+include/
+lib/
 
 # Logs and temp files
 *.log
@@ -15,13 +19,15 @@ composer.lock
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Mix/Hex
+mix.lock
+*.lock
 ```
