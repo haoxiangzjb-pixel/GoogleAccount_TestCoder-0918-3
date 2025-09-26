@@ -1,0 +1,24 @@
+```
+# VBA/Office files
+*.tmp
+*.bak
+*.old
+*.~*
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+```
