@@ -1,1 +1,46 @@
-Nothing to output - the change list contains only a source file (mongo_insert_script.py) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Julia installation
+julia-*/lib/julia/*.so
+julia-*/share/julia/compiled/
+julia-*/share/julia/base.cache
+julia-*/share/doc/julia/html/
+julia-*/share/man/man1/julia.1
+julia-*/bin/
+julia-*/etc/
+julia-*/include/
+julia-*/lib/
+julia-*/share/
+
+# Julia stdlib artifacts and compiled files
+julia-*/share/julia/stdlib/*/compiled/
+julia-*/share/julia/stdlib/*/*.so
+julia-*/share/julia/stdlib/*/*/*.so
+
+# Compressed Julia distribution
+*.tar.gz
+
+# Julia test files
+julia-*/share/julia/test/
+
+# Julia documentation
+julia-*/share/julia/stdlib/*/*/docs/
+julia-*/share/doc/julia/
+
+# Julia gitignores (preserve existing ones in Julia installation)
+julia-*/share/julia/stdlib/*/.gitignore
+
+# Julia REPL and build-related
+julia-*/share/julia/stdlib/*/.ci/
+julia-*/share/julia/stdlib/*/.github/
+julia-*/share/julia/stdlib/*/benchmark/
+julia-*/share/julia/stdlib/*/gen/
+julia-*/share/julia/stdlib/*/test/
+julia-*/share/julia/stdlib/*/*/test/
+julia-*/share/julia/stdlib/*/*/*/test/
+julia-*/share/julia/stdlib/*/deps/
+julia-*/share/julia/stdlib/*/*/deps/
+julia-*/share/julia/stdlib/*/*/*/deps/
+julia-*/share/julia/stdlib/*/src/*_jll.jl
+julia-*/share/julia/stdlib/*/*/src/*_jll.jl
+julia-*/share/julia/stdlib/*/*/*/src/*_jll.jl
+```
