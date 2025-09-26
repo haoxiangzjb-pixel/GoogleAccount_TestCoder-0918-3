@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided changes. The only added file is README.md, which is a source/config file and should not be ignored.
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile
+.Renviron
+.Rbuildignore
+
+# Compiled and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.obj
+*.out
+
+# Dependencies
+.Rpackages/
+library/
+pkg/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
