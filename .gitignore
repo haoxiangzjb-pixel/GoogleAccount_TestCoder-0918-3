@@ -1,34 +1,41 @@
 ```
+# Compiled and build artifacts
+*.fs
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
 # Dependencies
 node_modules/
-
-# Build artifacts
-dist/
-build/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 target/
-
-# Package lock files
-package-lock.json
-
-# Environment
-.env
-.env.local
-*.env.*
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
