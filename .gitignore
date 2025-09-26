@@ -1,41 +1,9 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-
-# Temp files
+# Temporary and backup files
+*$(date*
+*.sh.swp
 *.tmp
-*.temp
 
 # Logs
 *.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependency directories
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Distribution and build
-dist/
-build/
-*.egg-info/
-target/
-.gradle/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
