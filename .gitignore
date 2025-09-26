@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored based on the provided changes, as only a source file (`lambda_func_mwhlzqfxon.py`) was added without any build artifacts, dependencies, or temporary files.
