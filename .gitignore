@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files (`filter_script_generator.py` and `fuy5qqokve.py`) are Python source code files, which should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `user_recipe.rb` is a source code file that should be tracked in version control.
