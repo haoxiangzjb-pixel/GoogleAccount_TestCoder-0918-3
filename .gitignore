@@ -1,1 +1,1 @@
-Nothing to ignore - the added file `sort_array_9274.cpp` is a source code file that should be tracked in version control.
+Nothing needs to be ignored in this case. The added file `adder_4bit.v` is a Verilog source file, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
