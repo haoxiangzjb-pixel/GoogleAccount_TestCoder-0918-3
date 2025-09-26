@@ -1,1 +1,1 @@
-Nothing should be ignored since only a single Haskell source file (`mergeLists.hs`) was added, and there are no build artifacts, dependencies, or temporary files in the changes.
+Nothing needs to be added to .gitignore for this change. The added file `get_current_user.ps1` is a PowerShell script source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
