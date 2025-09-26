@@ -1,41 +1,18 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
+# Kubernetes/YAML deployment files related ignores
+*.yaml.swp
+*.yml.swp
 
-# Temp files
+# If there are any temp files from YAML processing
 *.tmp
-*.temp
 
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Editor swap files
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Log files that might be generated
+*.log
 
-# Dependency directories
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Distribution and build
-dist/
-build/
-*.egg-info/
-target/
-.gradle/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Backup files
+*~
 ```
