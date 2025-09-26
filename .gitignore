@@ -1,5 +1,58 @@
-(crystal_queue.py is a source file, so no ignores needed)
+```
+# R plots and generated PDFs
+*.pdf
+!plot_script.r
 
-```python
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts (if any)
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+.nyc_output/
 ```
