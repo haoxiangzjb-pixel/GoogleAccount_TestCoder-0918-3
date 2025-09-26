@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided changes. The only added file is `HelloWorld.scala`, which is a source code file and should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `get-date-12345.ps1` is a PowerShell script file, which is a source code file and should not be ignored.
