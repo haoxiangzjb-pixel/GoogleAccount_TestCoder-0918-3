@@ -1,4 +1,8 @@
 ```
-# GraphQL schema files are source code and should not be ignored
-# The added schema.graphql file is a source file and should be tracked
+# Workflow files
+*.yml
+*.yaml
+
+# If this is a specific workflow file that shouldn't be ignored, remove the above lines
+# For GitHub Actions workflows, you might want to keep .github/workflows/ files
 ```
