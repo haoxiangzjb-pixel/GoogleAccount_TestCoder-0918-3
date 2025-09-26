@@ -1,20 +1,11 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdo
-*.o
-*.a
-*.dylib
-*.framework
+*.pyc
+__pycache__/
 
 # Dependencies
-Pods/
-Carthage/
-.swiftPM/
-
-# Build directories
-build/
-DerivedData/
+vendor/
+composer.lock
 
 # Logs and temp files
 *.log
@@ -24,17 +15,13 @@ DerivedData/
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# iOS specific
-*.ipa
-*.app
-*.xcarchive
-*.dSYM
+# System files
+.DS_Store
+Thumbs.db
 ```
