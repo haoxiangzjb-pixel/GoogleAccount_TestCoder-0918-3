@@ -1,14 +1,5 @@
-```
-# VBA specific ignores
-*.frx
-*.vbw
-*.cache
+(matrix_mult_7500.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes, so no .gitignore rules are needed)
 
-# Office files
-*.tmp
-*.log
+```python
 
-# Backup files
-*.bak
-*.~*
 ```
