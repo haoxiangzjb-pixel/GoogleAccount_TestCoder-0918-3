@@ -1,4 +1,11 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Configuration files
+terraform_config_*.hcl
 ```
