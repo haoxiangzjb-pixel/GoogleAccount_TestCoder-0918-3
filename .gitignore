@@ -1,5 +1,33 @@
-(config_5a2b1c4d.xml is a config file, so no ignores needed)
+```
+# TypeScript/JavaScript
+*.tsbuildinfo
+*.js.map
+*.ts.map
 
-```xml
+# Dependencies
+node_modules/
 
+# Build artifacts
+dist/
+build/
+out/
+lib/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+.nyc_output/
 ```
