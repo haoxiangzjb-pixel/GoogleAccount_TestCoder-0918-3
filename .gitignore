@@ -1,28 +1,18 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-ebin/
-_build/
+# Backup and temp files
+*backup*.sh
+*.tmp
+*.swp
 
-# Dependencies
-deps/
-_rebar/
-_rebuild/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Logs and temp files
+# Logs
 *.log
-erl_crash.dump
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
 ```
