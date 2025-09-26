@@ -1,33 +1,6 @@
 ```
-# TypeScript/JavaScript
-*.tsbuildinfo
-*.js.map
-*.ts.map
-
-# Dependencies
-node_modules/
-
-# Build artifacts
-dist/
-build/
-out/
-lib/
-
-# Editors
-.vscode/
-.idea/
+*.txt
+*.tmp
 *.swp
-*.swo
-
-# Logs
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-.nyc_output/
 ```
