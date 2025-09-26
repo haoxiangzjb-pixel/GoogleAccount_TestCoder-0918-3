@@ -1,7 +1,4 @@
 ```
-# SQL query files (if they contain sensitive data or are auto-generated)
-*.sql
-
-# If this is a temporary query file, preserve it in case it's needed
-# Otherwise, consider adding specific patterns for generated SQL files
+# Compiled and build artifacts
+*.ex
 ```
