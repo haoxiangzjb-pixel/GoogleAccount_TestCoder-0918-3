@@ -1,40 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-*.hie
-*.dump-hi
-*.dyn_o
-*.dyn_hi
-
 # Dependencies
-.cabal-sandbox/
-cabal-dev/
+.gradle/
+node_modules/
+
+# Build artifacts
+build/
 dist/
-dist-newstyle/
-.stack-work/
-.ghc.environment.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# IDE
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Java/Kotlin
+*.class
+*.jar
+*.war
+*.ear
+
+# Temp files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
 ```
