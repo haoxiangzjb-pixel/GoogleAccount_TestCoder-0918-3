@@ -1,49 +1,26 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```r
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile.swp
 
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.db
-*.log
-*.pot
-*.mo
-*.pot~
-*.mo~
-.DS_Store
-Thumbs.db
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
 
-# Environment
-.env
-.env.local
-.env.dev
-.env.production
-
-# Dependencies
-venv/
-.venv/
-env/
-.ENV
+# Temporary files
+*.tmp
+*.swp
+*~
 
 # Logs
 *.log
 
-# Coverage
-.coverage
-htmlcov/
-.coverage.*
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# Environment files
+.Renviron
+.Rprofile
 ```
