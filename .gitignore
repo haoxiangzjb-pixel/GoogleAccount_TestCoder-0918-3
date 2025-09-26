@@ -1,1 +1,32 @@
-Nothing to ignore - the added file `disk_check.sh` is a source script file and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Executable files
+find_max
+
+# Output files
+*.txt
+!README.txt
+!LICENSE.txt
+!CHANGELOG.txt
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
