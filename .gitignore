@@ -2,13 +2,21 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.hi
+*.chi
+*.chs
+*.hie
+*.dump-hi
+*.dyn_o
+*.dyn_hi
 
 # Dependencies
-.crystal/
-.sass-cache/
-.libs/
-tmp/
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+.ghc.environment.*
 
 # Logs and temp files
 *.log
@@ -18,8 +26,15 @@ tmp/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
