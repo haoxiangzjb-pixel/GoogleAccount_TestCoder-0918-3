@@ -1,3 +1,5 @@
-(ts is a source file, no build artifacts or dependencies detected)
+(dot_product_calc.f is a source file, so no .gitignore rules needed)
 
-Nothing to ignore - TypeScript source file only
+```f90
+! This is a Fortran source file - no ignore rules needed
+```
