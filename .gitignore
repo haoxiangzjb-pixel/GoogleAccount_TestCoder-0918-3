@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided changes. The added file 'WelcomeComponent.jsx' is a source code file that should be tracked in version control.
+```
+# Scala compiled files
+*.class
+*.jar
+*.scala_bak
+
+# Build artifacts
+target/
+dist/
+build/
+
+# Dependencies
+lib_managed/
+project/project/
+*.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
