@@ -1,1 +1,1 @@
-Nothing to ignore - only a Haskell source file was added.
+Nothing to output - the added file 'factorial_abc123.ml' is a source code file (.ml extension indicates OCaml source code) and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
