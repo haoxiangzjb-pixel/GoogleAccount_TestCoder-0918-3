@@ -1,48 +1,15 @@
 ```
-# Generated files
-*.xml
-
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs
+# LaTeX build artifacts
+*.aux
 *.log
-
-# Temp files
-*.tmp
-*.temp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-wheel-metadata/
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
-.coverage
-htmlcov/
-.coverage.*
-.pytest_cache/
-.mypy_cache/
-
-# System
-.DS_Store
-Thumbs.db
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
