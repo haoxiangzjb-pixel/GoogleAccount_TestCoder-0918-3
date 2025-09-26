@@ -1,18 +1,33 @@
 ```
-# Backup and temp files
-*backup*.sh
-*.tmp
-*.swp
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.js.map
+*.mjs.map
+*.cjs.map
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Test files
+*.test.js
+test_*.test.js
+
+# Coverage
+coverage/
+.nyc_output/
 ```
