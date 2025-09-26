@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided changes. The added file `WelcomeComponent.jsx` is a source code file that should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.synctex(busy)
+*.run.xml
+*.bcf
+*.xml
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+```
