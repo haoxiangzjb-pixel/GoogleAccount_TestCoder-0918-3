@@ -1,9 +1,24 @@
 ```
-# Image files
-*.png
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-# R-specific
-.Rhistory
-.RData
-.Rproj.user/
+# Dependencies
+.stack-work/
+dist/
+cabal-dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
