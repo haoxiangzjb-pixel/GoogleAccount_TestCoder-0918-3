@@ -1,5 +1,30 @@
-(config_5a2b1c4d.xml is a config file, so no ignores needed)
+```
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
 
-```xml
+# Build results
+build/
+dist/
+target/
 
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
 ```
