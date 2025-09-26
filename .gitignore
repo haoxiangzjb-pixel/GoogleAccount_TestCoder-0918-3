@@ -1,1 +1,28 @@
-(empty)
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+ebin/
+_build/
+
+# Dependencies
+deps/
+_rebar/
+_rebuild/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
