@@ -1,39 +1,42 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfvars.json
-*.lock.hcl
-
-# Environment
-.env
-.env.local
-.env.
-
-# Dependencies
-node_modules/
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-dist/
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.gradle/
 build/
 target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+dist/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
