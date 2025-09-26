@@ -1,1 +1,41 @@
-Nothing to ignore - the added file `sort_array_9274.cpp` is a source code file that should be tracked in version control.
+```julia
+# Julia-specific ignores
+*.jl.cov
+*.jl.mem
+*.jl.info
+*.out
+*.so
+*.dylib
+*.dll
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+```
