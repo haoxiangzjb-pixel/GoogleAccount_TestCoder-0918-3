@@ -1,5 +1,4 @@
-```
-# SQL query files - assuming these might be generated/temporary
-*.sql
+(my_awesome_project_README.md is a source file, not a build artifact, dependency, or temp file, so no ignores are needed)
 
+```(empty)
 ```
