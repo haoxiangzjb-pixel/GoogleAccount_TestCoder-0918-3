@@ -1,44 +1,4 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-.ENV
-.ENV*/
-.env
-.env.local
-.env.*
-env.bak/
-venv.bak/
-.python-version
-
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build and distribution
-dist/
-build/
-*.egg-info/
-.tox/
-.coverage
-htmlcov/
-.coverage.*
-.nyc_output/
+# CI/CD
+.gitlab-ci.yml
 ```
