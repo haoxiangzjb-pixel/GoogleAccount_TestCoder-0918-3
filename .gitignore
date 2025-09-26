@@ -1,1 +1,17 @@
-Nothing should be ignored based on the provided changes, as only a source code file (HelloWorld.scala) was added without any build artifacts, dependencies, or temporary files.
+```
+# R plots and graphics
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+*.tiff
+*.bmp
+
+# R build artifacts
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+```
