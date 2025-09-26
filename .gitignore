@@ -1,18 +1,49 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.o
 
-# Editors
-.vscode/
-.idea/
+# Dependencies and build directories
+build/
+dist/
+lib/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
+*.bak
+*.~
+*~
+
+# Simulation and synthesis tools
+*.fst
+*.ghw
+*.vcd
+*.vpd
+*.dsn
+xsim.dir/
+*.pb
+
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 .env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+*.gcov
 ```
