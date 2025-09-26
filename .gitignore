@@ -1,18 +1,4 @@
 ```
-# Kubernetes/YAML deployment files related ignores
-*.yaml.swp
-*.yml.swp
-
-# If there are any temp files from YAML processing
-*.tmp
-
-# Editor swap files
-*.swp
-*.swo
-
-# Log files that might be generated
-*.log
-
-# Backup files
-*~
+# Configuration files
+*.xml
 ```
