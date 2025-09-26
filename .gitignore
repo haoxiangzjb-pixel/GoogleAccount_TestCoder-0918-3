@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided changes. The added file `WelcomeComponent.jsx` is a source code file that should be tracked in version control.
+```
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
+
+# If this is a temporary query file, preserve it in case it's needed
+# Otherwise, consider adding specific patterns for generated SQL files
+```
