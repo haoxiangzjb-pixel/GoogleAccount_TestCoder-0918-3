@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file 'user_recipe_8472.rb' is a source code file that should be tracked in version control.
+```
+# Jenkins artifacts and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment and config files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
