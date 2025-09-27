@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided changes. The added file `MainActivity.kt` is a source code file that should be tracked in version control.
+```
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.dba
+*.frx
+*.ctl
+
+# Backup files
+*.bak
+*.~*
+*~
+
+# Temporary files
+*.tmp
+*.temp
+Thumbs.db
+```
