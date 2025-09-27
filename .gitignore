@@ -1,17 +1,4 @@
 ```
-# Output files
-*.txt
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.cr
 ```
