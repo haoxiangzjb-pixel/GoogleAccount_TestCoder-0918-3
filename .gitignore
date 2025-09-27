@@ -1,23 +1,16 @@
 ```
-# Image files (if they are build artifacts)
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.tiff
-*.webp
+# Dependencies
+node_modules/
 
-# Python compiled files
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Build outputs
+dist/
+build/
+coverage/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -25,19 +18,20 @@ __pycache__/
 *.swp
 *.swo
 
-# Environment
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
 .env
-.env.local
-*.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-.eggs/
+# System
+.DS_Store
+Thumbs.db
 ```
