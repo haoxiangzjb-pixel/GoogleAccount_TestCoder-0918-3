@@ -1,1 +1,27 @@
-(lambda_function_284739.py is a source file, not a build artifact, dependency, or temp file - no ignores needed)
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.auto.tfvars
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
