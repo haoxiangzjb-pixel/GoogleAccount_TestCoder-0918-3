@@ -1,1 +1,33 @@
-Nothing to ignore based on the provided changes. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should not be ignored.
+```
+# Vue.js/JavaScript build artifacts
+dist/
+build/
+*.js.map
+*.css.map
+
+# Dependencies
+node_modules/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
