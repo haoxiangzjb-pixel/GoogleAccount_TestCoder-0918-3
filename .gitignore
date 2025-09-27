@@ -1,3 +1,41 @@
-(nodejs-app-deployment-6789.yaml is a deployment configuration file, which appears to be a source/config file rather than a build artifact, dependency, or temp file)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-(empty)
+# Dependencies
+target/
+lib/
+project/target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.jar
+.libs/
+metals.sbt
+project/project/
+```
