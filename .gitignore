@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as only a source/config file (`server_config.json`) was added without any build artifacts, dependencies, or temporary files.
+Nothing to ignore - the change list contains only a PowerShell script file (.ps1) which is source code and should not be ignored.
