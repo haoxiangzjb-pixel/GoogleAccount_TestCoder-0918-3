@@ -1,5 +1,32 @@
-(filter_closure.groovy is a source code file, so no .gitignore rules needed)
+```
+# Output files
+*.txt
 
-```gitignore
+# Perl specific
+*.pl~
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies (if any Perl modules are installed locally)
+local/lib/
+lib/
+blib/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
