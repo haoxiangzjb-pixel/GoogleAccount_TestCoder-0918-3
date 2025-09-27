@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-*.json
-```
+Nothing to ignore - the added file is a source code file (.lua) which should be tracked in version control.
