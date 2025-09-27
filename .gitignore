@@ -1,11 +1,17 @@
-```
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
 # Dependencies
+.venv/
+venv/
 node_modules/
 
-# Build outputs
-dist/
-build/
-coverage/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -15,23 +21,23 @@ coverage/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Logs
-*.log
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Python
-__pycache__/
-*.pyc
+# Python specific
 *.pyo
 *.pyd
 .Python
-venv/
-.venv/
-.env
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```
