@@ -1,6 +1,5 @@
 ```
-# Zig build artifacts
-.zig/
-*.zig-cache/
-zig-cache/
+# Backup and temporary scripts
+*_backup_script.sh
+script_content.txt
 ```
