@@ -1,15 +1,16 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Temp files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -22,13 +23,7 @@
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-dist/
-build/
-target/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
+# OS
+.DS_Store
+Thumbs.db
 ```
