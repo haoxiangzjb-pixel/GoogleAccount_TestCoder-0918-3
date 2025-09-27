@@ -4,6 +4,7 @@
 __pycache__/
 *.o
 *.obj
+*.class
 *.exe
 *.dll
 *.so
@@ -20,6 +21,8 @@ target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+htmlcov/
+.coverage
 
 # Logs and temp files
 *.log
@@ -44,8 +47,6 @@ Thumbs.db
 
 # Coverage
 coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
