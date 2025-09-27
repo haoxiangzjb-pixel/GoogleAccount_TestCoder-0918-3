@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a PowerShell script file (.ps1) which is source code and should not be ignored.
+```
+# Generated from file changes
+*.json
+```
