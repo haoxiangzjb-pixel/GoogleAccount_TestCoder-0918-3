@@ -1,41 +1,5 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+(postgres_connect_2345.py is a source file, so no ignores needed)
 
-# Dependencies
-target/
-lib/
-project/target/
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Scala specific
-*.tasty
-*.jar
-.libs/
-metals.sbt
-project/project/
 ```
