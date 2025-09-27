@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided changes. The added file `test_workflow_abc123.yml` is a workflow configuration file that should be tracked in version control.
+(filter_closure.groovy is a source code file, so no .gitignore rules needed)
+
+```gitignore
+
+```
