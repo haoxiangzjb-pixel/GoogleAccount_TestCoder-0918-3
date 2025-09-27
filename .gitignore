@@ -1,18 +1,20 @@
 ```
-# Build artifacts and generated files
-*.json
-*.js
+# Backup/backup files
+*~
+*.bak
+*.backup
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
+*.swp
+*.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
 ```
