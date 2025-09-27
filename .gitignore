@@ -1,1 +1,87 @@
-(lambda_function_284739.py is a source file, not a build artifact, dependency, or temp file - no ignores needed)
+```
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svd
+*.pidb
+*.meta
+*.prefab
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.exe.config
+*.userprefs
+*.unitypackage
+[._]*.sln
+[._]*.user
+[._]*.userprefs
+[._]*.unityproj
+[._]*.booproj
+[._]*.svd
+[._]*.pidb
+[._]*.meta
+[._]*.prefab
+[._]*.a
+[._]*.lib
+[._]*.so
+[._]*.dll
+[._]*.exe
+[._]*.pdb
+[._]*.mdb
+[._]*.exe.config
+[._]*.userprefs
+[._]*.unitypackage
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
