@@ -1,0 +1,8 @@
+-- Recursively calculates the length of a list.
+myLength :: [a] -> Int
+myLength [] = 0
+myLength (x:xs) = 1 + myLength xs
+
+-- Example usage:
+-- myLength [1, 2, 3, 4, 5] -- Returns 5
+-- myLength []              -- Returns 0
