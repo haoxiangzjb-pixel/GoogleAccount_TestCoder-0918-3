@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appSettings>
+        <setting name="appName" value="MySampleApp" />
+        <setting name="version" value="1.0.0" />
+        <setting name="debugMode" value="true" />
+        <setting name="maxConnections" value="100" />
+        <setting name="defaultTimeout" value="30" />
+    </appSettings>
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <name>sample_db</name>
+        <username>user</username>
+        <password>password</password>
+    </database>
+</configuration>
