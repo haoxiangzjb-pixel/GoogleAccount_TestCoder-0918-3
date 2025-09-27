@@ -1,4 +1,32 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Dart/Flutter build artifacts
+*.dart.js
+*.js
+*.map
+build/
+.dart_tool/
+.packages
+
+# Dependencies
+.pub/
+pubspec.lock
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
