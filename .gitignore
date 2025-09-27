@@ -1,5 +1,6 @@
 ```
-# Build system
-Makefile_*
-
+# Zig build artifacts
+.zig/
+*.zig-cache/
+zig-cache/
 ```
