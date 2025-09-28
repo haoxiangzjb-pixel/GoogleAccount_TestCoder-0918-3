@@ -1,20 +1,18 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Puppet related
+**/modules/
+**/pkg/
+**/var/
+**/.tmp/
+*.pp.bak
+*.rb.bak
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Common system files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
 
 # Environment files
 .env
@@ -24,11 +22,23 @@ env/
 # Editor/IDE files
 .vscode/
 .idea/
-*.pyc
-*.pyo
-*.pyd
+*.swp
+*.swo
+*.tmp
 
-# Build/dist directories
+# Build artifacts
 build/
 dist/
+target/
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
 ```
