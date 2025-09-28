@@ -1,1 +1,11 @@
-Nothing should be ignored since only a Swift source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# R plots and generated images
+*.pdf
+*.png
+
+# R build artifacts
+*.RData
+*.rds
+*.Rhistory
+.Rproj.user/
+```
