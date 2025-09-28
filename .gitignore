@@ -1,33 +1,26 @@
 ```
-# Temporary files
-*.txt
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
 *.tmp
 *.swp
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.log
 
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
-# Logs
-*.log
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# IDE
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System
+# Backup and temp files
+*~
+.#*
 .DS_Store
 Thumbs.db
 ```
