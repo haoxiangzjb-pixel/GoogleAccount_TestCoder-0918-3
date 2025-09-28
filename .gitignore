@@ -1,4 +1,33 @@
 ```
-# Backup files
-*backup_*.sh
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+vendor/
+Godeps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go specific
+*.o
+*.a
+_testmain.go
+coverage.out
 ```
