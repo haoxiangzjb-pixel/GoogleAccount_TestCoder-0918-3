@@ -1,6 +1,34 @@
 ```
-# Test files
-*.test.js
-test/
-tests/
+# Generated data files
+*.json
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+venv/
+.venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
 ```
