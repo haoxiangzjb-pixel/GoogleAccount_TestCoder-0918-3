@@ -1,5 +1,5 @@
-(variable_block_9876.hcl is a source/config file, not a build artifact or temp file, so no ignores needed)
+(plot_script_54321.r is a source file, so no ignores needed)
 
-```hcl
+```r
 
 ```
