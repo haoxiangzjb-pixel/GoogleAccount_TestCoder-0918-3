@@ -1,1 +1,37 @@
-Nothing needs to be ignored in this case, as only a single PHP source file was added without any build artifacts, dependencies, or temporary files.
+```
+# iOS/Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sbb
+*.bc
+*.pcm
+*.dSYM/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xccheckout
+*.playground/
+xcuserdata/
+
+# Build results
+build/
+DerivedData/
+
+# Simulator
+*.app
+*.ipa
+*.dmg
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment
+.env
+.env.local
+.env.
+```
