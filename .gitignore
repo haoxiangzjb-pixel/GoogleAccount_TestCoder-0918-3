@@ -1,1 +1,1 @@
-Nothing should be ignored since only a source code file (.bas) was added.
+(student_info_2.xml is a source/config file, not a build artifact or temp file, so no ignores needed)
