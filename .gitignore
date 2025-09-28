@@ -1,4 +1,32 @@
 ```
-# Compiled and build artifacts
-*.cr
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rprofile
+
+# Compiled files
+*.o
+*.so
+*.dll
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.Rhistory
+.RData
 ```
