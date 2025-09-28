@@ -1,14 +1,10 @@
 ```
-# Generated from file changes
-# Thrift files
-*.thrift~
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.class
 *.o
 *.obj
+*.class
 *.exe
 *.dll
 *.so
@@ -21,7 +17,26 @@ venv/
 .venv/
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Build directories
 dist/
@@ -29,22 +44,11 @@ build/
 target/
 .gradle/
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-*.tmp
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+Gemfile.lock
 
 # Compressed files
 *.zip
