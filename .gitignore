@@ -1,1 +1,5 @@
-Nothing to ignore - the change list contains only a source file (WelcomeComponent.jsx) which should not be ignored.
+(book_data.json is a source data file, not a build artifact or temporary file, so no ignores are needed)
+
+```json
+
+```
