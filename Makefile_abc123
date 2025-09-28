@@ -1,0 +1,23 @@
+# This is a simple Makefile to compile and clean a C project.
+
+CC = gcc
+CFLAGS = -Wall -g
+OBJ = main.o utils.o
+TARGET = myapp
+
+# Default target
+all: $(TARGET)
+
+$(TARGET): $(OBJ)
+	$(CC) -o $@ $^
+
+# Rule to compile .c files into .o files
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+# Clean target to remove generated files
+clean:
+	rm -f $(OBJ) $(TARGET)
+
+# Phony targets
+.PHONY: all clean
