@@ -1,0 +1,44 @@
+/* CSS-код для стилизации кнопки с тенью */
+
+/* Основной класс для кнопки */
+.styled-button {
+  /* Размеры и внутренние отступы */
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px; /* Скругленные углы */
+
+  /* Цвет фона и текста */
+  background-color: #4CAF50; /* Зеленый фон */
+  color: white;
+
+  /* Тень */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+  /* Плавный переход для эффектов */
+  transition: all 0.3s ease;
+}
+
+/* Псевдокласс :hover - при наведении */
+.styled-button:hover {
+  background-color: #45a049; /* Более темный зеленый при наведении */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Более выраженная тень при наведении */
+  transform: translateY(-2px); /* Легкий подъем при наведении */
+}
+
+/* Псевдокласс :active - при нажатии */
+.styled-button:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Меньшая тень при нажатии */
+  transform: translateY(0); /* Возврат на исходное место при нажатии */
+}
+
+/* Псевдокласс :focus - при фокусе (например, с клавиатуры) */
+.styled-button:focus {
+  outline: 2px solid #45a049; /* Обводка при фокусе для доступности */
+  outline-offset: 2px; /* Отступ для обводки */
+}
