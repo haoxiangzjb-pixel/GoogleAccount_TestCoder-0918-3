@@ -1,24 +1,20 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.o
-*.a
-*.so
-*.exe
+*.pyc
+__pycache__/
 
 # Dependencies
-_opam/
-.dune/
-_build/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
