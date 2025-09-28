@@ -1,3 +1,1 @@
-(index.js is a source file, no build artifacts, dependencies, or temp files in the changes)
-
-(empty - output nothing)
+Nothing to output - the change list contains only a Dart source file (.dart) which should not be ignored.
