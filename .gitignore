@@ -1,1 +1,37 @@
-Nothing should be ignored since only a JavaScript source file (`test_add_function.js`) was added, which is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala_bkp
+*.sc_bkp
+
+# Dependencies
+lib/
+project/target/
+target/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider - the only file added is a Scala source file (.scala), which is source code and should not be ignored. There are no build artifacts, dependency directories, or other files that need to be ignored in the provided change list.
+
+(empty — output nothing)
