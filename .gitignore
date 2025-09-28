@@ -1,1 +1,30 @@
-Nothing to ignore - the added file 'puppet_network_type.rb' is a source code file and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+Pods/
+Carthage/
+.swiftlint.yml
+*.xcodeproj/
+*.xcworkspace/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+```
