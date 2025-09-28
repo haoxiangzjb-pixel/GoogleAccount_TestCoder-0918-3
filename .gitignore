@@ -1,5 +1,42 @@
-(button_style_3x8m2.css is a CSS source file, so no ignores are needed)
+```
+# Environment files
+.env
+.env.local
+*.env.*
 
-```text
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
 
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+pip-log.txt
+pipenv.lock
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
