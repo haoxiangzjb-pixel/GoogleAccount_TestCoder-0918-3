@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the only change is adding a Scala source file (.scala) which is source code that should be tracked.
+Nothing should be ignored based on the provided file changes. The added file `user_mutation.graphql` is a source code file that should be tracked in version control.
