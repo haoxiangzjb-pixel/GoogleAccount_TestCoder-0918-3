@@ -1,10 +1,46 @@
 ```
-# R plots and generated images
-*.pdf
-*.png
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+bin/
+obj/
+Debug/
+Release/
 
-# R build artifacts
-*.Rproj.user/
-*.Rhistory
-*.RData
+# Dependencies
+packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+*.sln.docstates
+
+# System
+.DS_Store
+Thumbs.db
 ```
