@@ -1,80 +1,27 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+
+# Logs and temp files
 *.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Generated files
-scraped_titles_*.py
-
-# Environment
-.env
-.env.local
-.env.*
-*.env
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
 *.tmp
-*~
-```
+*.swp
 
-Wait, let me reconsider. The generated file `scraped_titles_7b7rvwli.py` appears to be a data/output file rather than a build artifact. Since it's a Python source file that was generated, but the pattern suggests it might be output data, I should be more conservative about ignoring Python source files unless they're clearly build artifacts.
+# Editors
+.vscode/
+.idea/
 
-Actually, looking again - `scraped_titles_7b7rvwli.py` appears to be a generated output file with a random suffix. However, since it's a `.py` file and could potentially be source code, I should not automatically ignore it unless it's clearly a build artifact. The current changes only show Python source files being added, so following rule #6, if there are no clear build artifacts, dependencies, or temp files to ignore, I should output nothing.
-
-But wait - the `scraped_titles_*.py` file appears to be auto-generated with a random suffix, which suggests it's output/data rather than source code to be tracked. However, since it's still a Python file, I need to be careful.
-
-Actually, re-reading the input more carefully, both files added are Python source files: `scrape_titles.py` and `scraped_titles_7b7rvwli.py`. The second one appears to be generated output, but it's still a source file. Since the rule says to never ignore source code unless clearly generated or sensitive, and both are `.py` files, I should be cautious.
-
-However, `scraped_titles_7b7rvwli.py` with the random suffix looks like generated output. Let me reconsider the rule - if it's clearly generated, it should be ignored.
-
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Generated scraped files
-scraped_titles_*.py
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
-
-# Environment files
-.env
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
