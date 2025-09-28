@@ -1,0 +1,10 @@
+# PowerShell script to get current user information
+Write-Output "Getting current user information..."
+$currentUser = $env:USERNAME
+$fullName = (Get-WmiObject -Class Win32_UserAccount -Filter "Name='$currentUser'").FullName
+$domain = $env:USERDOMAIN
+$fullNameOrUsername = if ($fullName) { $fullName } else { $currentUser }
+
+Write-Output "User: $fullNameOrUsername ($domain\$currentUser)"
+Write-Output "Home Directory: $env:USERPROFILE"
+Write-Output "Current Directory: $(Get-Location)"
