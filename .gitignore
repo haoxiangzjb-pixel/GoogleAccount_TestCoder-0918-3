@@ -1,32 +1,8 @@
 ```
-# Output files
-*.txt
-
-# Perl specific
-*.pl~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies (if any Perl modules are installed locally)
-local/lib/
-lib/
-blib/
-
-# System files
-.DS_Store
-Thumbs.db
+# R-specific ignores
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
