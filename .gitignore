@@ -1,24 +1,28 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
 *.o
-*.a
-*.so
-*.exe
+*.obj
+*.out
+find_max
+max_result_*.txt
 
 # Dependencies
-_opam/
-.dune/
-_build/
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
