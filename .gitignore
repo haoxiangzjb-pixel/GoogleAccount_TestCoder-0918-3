@@ -1,4 +1,1 @@
-```
-# Web artifacts
-*.html
-```
+(array_ops_789.jl is a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
