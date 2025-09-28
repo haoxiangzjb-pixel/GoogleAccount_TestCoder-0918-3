@@ -1,18 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
 *.swp
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
@@ -23,13 +17,10 @@ venv/
 .vscode/
 .idea/
 
-# Coverage
-.coverage
+# Coverage and testing
 coverage/
 htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+.coverage
+*.log
+*.tmp
 ```
