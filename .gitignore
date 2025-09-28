@@ -1,45 +1,21 @@
 ```
+# Temporary files
+*.tmp
+*.temp
+
+# Database files
+*.db
+*.ini
+
 # Environment files
 .env
 .env.local
 .env.*
 
-# Logs and temporary files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-.coverage
-
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
+# Backup files
+*.bak
+*.backup
 ```
