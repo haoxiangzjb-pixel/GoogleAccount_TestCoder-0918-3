@@ -1,23 +1,34 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
+# Elixir/BEAM artifacts
+*.beam
+*.ez
+.eunit
+.erlang.cookie
 
 # Dependencies
-dist/
-build/
+deps/
+_build/
+_concrete/
 
-# Logs and temp files
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
