@@ -1,3 +1,33 @@
-(config.toml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes - only source/config files are present, so no ignores are needed)
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.exe
 
-(empty - output nothing)
+# Dependencies
+_dbuild/
+.opam/
+esy.lock/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OCaml-specific
+*.annot
+*.cmt
+*.cmti
+*.out
+```
