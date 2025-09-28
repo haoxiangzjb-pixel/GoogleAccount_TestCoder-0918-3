@@ -1,68 +1,60 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
+# Puppet related
+**/modules/
+**/spec/fixtures/modules/
+**/.tmp/
+**/pkg/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+# Common system files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Python specific
-*.pyc
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Python (if applicable)
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
 *.so
 *.egg-info/
+.eggs/
 
-# Dart specific
-.dart_tool/
-.pub/
-build/
-*.g.dart
+# Ruby (if applicable)
+*.gem
+*.rbc
+.bundle/
+.coverage
+.rspec
+Guardfile
+.rake
+.stest
+site_scons/
+.sconsign.dblite
+*.sconsign
+.scons_cache/
+cvs/
+.cvsignore
+*.svn*
 
-# Compressed files
+# Archives
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
