@@ -1,34 +1,22 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex(busy)
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.xml
+# Ruby build artifacts
+*.gem
+*.rbc
+.bundle/
+Gemfile.lock
 
-# Temporary files
+# Temp files
 *.tmp
-*.bak
-*.backup
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -36,7 +24,52 @@
 *.swp
 *.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+*.gcov
+*.lcov
+*.profdata
+
+# Build artifacts
+build/
+dist/
+*.so
+*.o
+*.a
+*.obj
+*.out
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+coverage.xml
+*.coverage
+htmlcov/
+
+# Other common ignores
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+lost+found
 ```
