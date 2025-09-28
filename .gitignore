@@ -1,45 +1,16 @@
 ```
-# Compiled files
-*.class
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-.Python
+# R build artifacts
+*.RData
+*.rdb
+*.rdx
 *.so
-*.egg-info/
-dist/
-build/
-.eggs/
-.wheel/
+*.dll
+
+# Temporary files
+*.tmp
+*.temp
 ```
