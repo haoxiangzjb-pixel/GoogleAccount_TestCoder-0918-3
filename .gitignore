@@ -1,10 +1,39 @@
 ```
+# Image processing artifacts
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
 # Compiled and build artifacts
-*.pl~
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.venv/
+venv/
+env/
+pip-log.txt
+pip-selfcheck.json
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.
 
 # Editors
 .vscode/
@@ -12,8 +41,7 @@
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
