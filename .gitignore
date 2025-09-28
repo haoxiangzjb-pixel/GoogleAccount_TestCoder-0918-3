@@ -1,1 +1,30 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'current_time.ps1' is a PowerShell script source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled Haskell files
+*.o
+*.hi
+
+# Executable files
+Main
+
+# Dependencies and build artifacts
+dist/
+build/
+.cabal-sandbox/
+cabal-dev/
+*.cabal.project.local
+cabal.project.local~
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
