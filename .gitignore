@@ -1,1 +1,41 @@
-Nothing to output - the change list contains only a source code file (.dart) with no build artifacts, dependencies, or temporary files that need to be ignored.
+```
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# Environment files
+.env
+.env.local
+.env.
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+```
