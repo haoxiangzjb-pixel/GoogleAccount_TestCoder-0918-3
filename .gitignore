@@ -1,51 +1,41 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# VBA specific
+*.frx
+*.vbw
+*.vba~
 
-# Dependencies
-.venv/
-venv/
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies and build artifacts
 node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 dist/
 build/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+coverage/
+htmlcov/
+*.coverage
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
