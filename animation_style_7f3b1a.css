@@ -1,0 +1,24 @@
+/* 定义一个旋转动画 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用动画到一个类 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  /* 将动画应用于该元素 */
+  animation-name: spin;
+  /* 设置动画持续时间为2秒 */
+  animation-duration: 2s;
+  /* 设置动画无限循环 */
+  animation-iteration-count: infinite;
+  /* 设置动画速度曲线为匀速 */
+  animation-timing-function: linear;
+}
