@@ -1,18 +1,26 @@
 ```
-# Build artifacts and generated files
-*.json
-*.js
+# Julia specific
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
+*.out
+
+# Dependencies
+deps/
+build/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# System
+.DS_Store
+Thumbs.db
 ```
