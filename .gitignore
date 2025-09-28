@@ -1,7 +1,51 @@
 ```
-# XML files
-*.xml
+# Backup directories
+backups/
+backup_*.sh
 
-# If this is a generated file, ignore all xml files
-# Otherwise, only ignore specific generated xml files if known
+# Temporary and system files
+*.tmp
+*.swp
+*.swo
+
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+*.git/
+*.gitignore
+.DS_Store
+Thumbs.db
 ```
