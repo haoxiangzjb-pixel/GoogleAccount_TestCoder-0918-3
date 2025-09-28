@@ -1,34 +1,3 @@
-```
-# SQL query files (if they are generated/temporary)
-*.sql
+(mongo_insert_script.py is a source file, no build artifacts, dependencies, or temp files detected in the changes, so no ignores are needed)
 
-# If this is a database project with build artifacts
-*.db
-*.sqlite
-*.sqlite3
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.backup
-```
+(empty — output nothing)
