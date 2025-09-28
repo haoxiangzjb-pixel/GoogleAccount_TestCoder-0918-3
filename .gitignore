@@ -1,49 +1,5 @@
-```
-# Dependencies
-node_modules/
+(image_processor.py is a source file, so no ignores needed)
 
-# Build artifacts
-dist/
-build/
-*.js
-*.ts
-*.tsx
-*.jsx
+```python
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
 ```
