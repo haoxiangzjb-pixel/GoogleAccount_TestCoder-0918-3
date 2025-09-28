@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided changes. The added file 'connect_to_mysql.php' is a source code file that should be tracked in version control.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.obj
+*.out
+
+# Dependencies
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
