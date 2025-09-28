@@ -1,1 +1,30 @@
-Nothing needs to be ignored in this case. The added file `current_datetime.ps1` is a PowerShell script source file, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python virtual environments
+.venv/
+venv/
+```
