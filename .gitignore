@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'current_time.ps1' is a PowerShell script source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing to output - the change list contains only a source file (.vue) and no build artifacts, dependencies, or temp files that need to be ignored.
