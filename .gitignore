@@ -1,3 +1,4 @@
-(basic_array_ops_1234.jl is a source file, no build artifacts, dependencies, or temp files detected in changes)
-
-(empty — output nothing)
+```
+# Logs and temp files
+*.log
+```
