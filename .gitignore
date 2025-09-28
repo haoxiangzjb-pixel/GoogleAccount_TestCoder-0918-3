@@ -1,1 +1,1 @@
-Nothing to ignore - the added file is a source code file (.lua) which should be tracked in version control.
+(create_table_script.py is a source file, no build artifacts, dependencies, or temp files in the changes - output nothing)
