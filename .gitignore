@@ -1,12 +1,5 @@
 ```
-# Generated from file changes
-# Thrift files
-*.thrift~
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
 *.o
 *.obj
 *.exe
@@ -16,18 +9,17 @@ __pycache__/
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
 
 # Editors
 .vscode/
@@ -38,8 +30,6 @@ target/
 # System files
 .DS_Store
 Thumbs.db
-*.tmp
-*.log
 
 # Coverage
 coverage/
