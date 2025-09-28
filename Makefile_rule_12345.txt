@@ -1,0 +1,22 @@
+# Makefile для компиляции программы на C
+
+CC = gcc
+CFLAGS = -Wall -g # Флаги для компилятора: предупреждения и отладочная информация
+
+# Замените 'my_program' на имя вашей программы
+TARGET = my_program
+
+# Шаблон для поиска исходных файлов .c
+SOURCES = $(wildcard *.c)
+# Цель по умолчанию
+all: $(TARGET)
+
+# Правило для компиляции программы
+$(TARGET): $(SOURCES)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCES)
+
+# Правило для очистки скомпилированных файлов
+clean:
+	rm -f $(TARGET)
+
+.PHONY: all clean
