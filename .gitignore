@@ -1,5 +1,10 @@
-(date-format.pipe.ts is a source file, so no ignores needed)
+```
+# R plot outputs
+*.pdf
+*.png
 
-```ts
-
+# R build artifacts
+.Rproj.user/
+.Rhistory
+.RData
 ```
