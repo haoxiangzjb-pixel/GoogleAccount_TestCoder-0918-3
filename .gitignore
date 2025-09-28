@@ -1,25 +1,16 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.hi
+*.pyc
+__pycache__/
 
-# Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.cabal/
-
-# Logs and temp files
-*.log
+# Temporary and generated files
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
+# Data files (if they are generated)
+*.csv
 
-# System files
-.DS_Store
-Thumbs.db
+# Random generated files
+filtered_data_*.py
+filtered_data_*.csv
 ```
