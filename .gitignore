@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the added file `database_config.ini` appears to be a source/config file rather than a build artifact, dependency, or temporary file.
+(book_data.json is a data file, not a build artifact, dependency, or temp file - it appears to be source content that should be tracked)
