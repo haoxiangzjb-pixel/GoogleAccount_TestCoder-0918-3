@@ -1,16 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# R build artifacts
-*.RData
-*.rdb
-*.rdx
-*.so
-*.dll
-
-# Temporary files
-*.tmp
-*.temp
-```
+Nothing should be ignored based on the provided changes. The added file `traverse_array.rb` is a source code file that should be tracked in version control.
