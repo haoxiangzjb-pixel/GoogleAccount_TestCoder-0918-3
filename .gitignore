@@ -1,58 +1,9 @@
 ```
-# Elixir/Mix specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
-cover/
-.erlang.cookie
+# R plots and generated images
+*.pdf
+*.png
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-log/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# R build artifacts
+.Rhistory
+.RData
 ```
