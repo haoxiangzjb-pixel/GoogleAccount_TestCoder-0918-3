@@ -1,1 +1,29 @@
-(get_processes.ps1 is a PowerShell script file, which is a source code file, so no .gitignore rules are needed)
+```r
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# R package dependencies (if any)
+.Rpackages
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+```
