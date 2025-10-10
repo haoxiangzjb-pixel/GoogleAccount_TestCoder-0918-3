@@ -1,39 +1,33 @@
 ```
-# Environment
-.env
-.env.local
-.env.*
+# R environment and build artifacts
+.Rproj.user/
+.Rhistory
+.RData
+*.RData
+*.rds
+*.Rds
+*.rda
+*.Rda
+
+# Dependencies and packages
+library/
+libs/
+lib/
+inst/lib/
+src/*.so
+src/*.dll
+
+# Temporary files
+*.tmp
+*.temp
+*~
 
 # Logs
 *.log
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
