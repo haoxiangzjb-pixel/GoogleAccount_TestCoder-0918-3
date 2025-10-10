@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `tf_linear_regression_model_2025.py` is a source code file that should be tracked in version control.
+(book_data.json is a data file, not a build artifact, dependency, or temp file - it should not be ignored)
