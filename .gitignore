@@ -1,1 +1,22 @@
-(book_data.json is a data file, not a build artifact, dependency, or temp file - it should not be ignored)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files
+*.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
