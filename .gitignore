@@ -1,26 +1,27 @@
 ```
-# Ruby related ignores
-*.rb~
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temp files
+# Dependencies
+target/
+**/target/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Rust-specific
+Cargo.lock
+**/Cargo.lock
 ```
