@@ -1,33 +1,76 @@
 ```
-# R-specific compiled files
-*.Rproj.user/
-*.Rhistory
-*.RData
-*.rds
-*.Rapp.history
+# Docker related
+*.dockerignore
+.dockerenv
 
-# Dependencies and packages
-.Rpackages/
-renv/
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Environment files
-.Rprofile
-.Renviron
+# Environment
 .env
 .env.local
-*.env.*
+.env.
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
-.Rproj
-```
+.vscode/
+.idea/
 
-Wait, let me reconsider. The only file added is `load_and_summarize.r` which appears to be a source code file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-```
+# Build and distribution artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+*.so
+.libs/
+.deps/
 
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+coverage/
+.nyc_output/
+.coverage/
+
+# Compiled and binary files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
 ```
