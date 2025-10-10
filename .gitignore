@@ -1,36 +1,33 @@
 ```
-# Configuration and deployment files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Ansible specific
-*.retry
+# Dependencies
+vendor/
+
+# Logs and temp files
 *.log
-
-# Backup and swap files
-*~
-*.swp
-*.swo
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
-
-# Editor files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.test
+*.prof
+.cover
 ```
