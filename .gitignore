@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes, as they are all source code files (.py files) without any build artifacts, dependencies, or temporary files.
+```php
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# PHP
+*.php~
+*.php.bak
+.php_cs.cache
+.phpunit.result.cache
+
+# Dependencies
+vendor/
+composer.lock
+
+# Build artifacts
+build/
+dist/
+*.phar
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
