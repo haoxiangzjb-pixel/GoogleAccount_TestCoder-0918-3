@@ -1,55 +1,31 @@
 ```
-# R environment and build artifacts
-.Rproj.user/
-.Rhistory
-.RData
-*.RData
-*.rds
-*.Rds
-*.rda
-*.Rda
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Dependencies and packages
-library/
-libs/
-lib/
-inst/lib/
-src/*.so
-src/*.dll
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Editors
+.vscode/
+.idea/
+
+# Distribution and build directories
+dist/
+build/
+target/
 ```
