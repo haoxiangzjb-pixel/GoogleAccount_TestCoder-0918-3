@@ -1,13 +1,5 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
 *.swp
@@ -21,13 +13,7 @@ vendor/
 .vscode/
 .idea/
 
-# Go specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
-.cover
+# System files
+.DS_Store
+Thumbs.db
 ```
