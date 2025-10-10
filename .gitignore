@@ -1,26 +1,57 @@
 ```
-# Scala build artifacts
-scala3-*/
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
 
 # Logs
 *.log
-hs_err_*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System
+.DS_Store
+Thumbs.db
 
 # Compressed files
-*.tar.gz
 *.zip
 *.gz
+*.tar
+*.tgz
 *.bz2
 *.xz
 *.7z
 *.rar
-*.Z
-*.lz
-*.lzo
-*.tar
-*.tgz
-*.tar.bz2
-*.tar.xz
 *.zst
 *.lz4
 *.lzh
@@ -28,4 +59,24 @@ hs_err_*.log
 *.arj
 *.rpm
 *.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Testing
+*.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# Java/Gradle
+target/
+.gradle/
+
+# Angular specific
+.angular/
 ```
