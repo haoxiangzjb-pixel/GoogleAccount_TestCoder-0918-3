@@ -1,6 +1,5 @@
-```
-# Compiled and build artifacts
-*.ex
-*.beam
-ebin/
+(filter_script.py is a source file, so no ignores needed)
+
+```python
+
 ```
