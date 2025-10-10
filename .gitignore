@@ -1,33 +1,32 @@
 ```
 # Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
 *.o
-*.obj
-*.out
+*.a
+*.so
+*.exe
 
 # Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.
+_opam/
+.dune/
+.dune-release/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Go-specific
-*.a
-*.so
-*.dylib
-*.dll
-*.exe
-*.test
-*.prof
-cover.out
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
