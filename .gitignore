@@ -1,20 +1,54 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.rds
-*.RData
+#PHP-specific
+*.php~
+*.php.bak
+*.php.swp
 
-# Images (not ignored as they are part of the project output)
-# scatter_plot_82613.png is preserved in git as it appears to be a result/output file
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# If there are temporary files from R sessions
-*.tmp
+#Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+#Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# R dependency directories (if any)
-.Rpackages/
-renv/
-packrat/
+#Editors
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Build directories
+dist/
+build/
+target/
+.gradle/
+
+#Coverage
+coverage/
+htmlcov/
+.coverage
+
+#Python cache
+.mypy_cache/
+.pytest_cache/
 ```
