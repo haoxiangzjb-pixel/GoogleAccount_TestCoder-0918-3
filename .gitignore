@@ -2,6 +2,7 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -17,6 +18,12 @@ venv/
 .env
 .env.local
 .env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -37,14 +44,10 @@ coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
+# MyPy
 .mypy_cache/
+
+# PyTest
 .pytest_cache/
 
 # Compressed files
