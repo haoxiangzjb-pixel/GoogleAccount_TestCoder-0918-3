@@ -1,1 +1,31 @@
-Nothing should be ignored in this case, as the added files (`analyze_data_12345.r` and `data.csv`) are source/config files and not build artifacts, dependencies, or temporary files.
+```
+# Scala build artifacts
+scala3-*/
+
+# Logs
+*.log
+hs_err_*.log
+
+# Compressed files
+*.tar.gz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+```
