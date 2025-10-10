@@ -1,65 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-.Python
-venv/
-.venv/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Node.js
+node_modules/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build directories
-build/
+# Build artifacts
 dist/
+build/
 target/
-*.class
-*.a
-*.so
-*.dll
-*.exe
 
-# Testing
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
+.coverage
 
-# Package management
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnp
-.pnp.js
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -82,9 +57,4 @@ yarn-error.log*
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Swift specific
-*.swiftmodule
-*.swiftdo
-*.dSYM/
 ```
