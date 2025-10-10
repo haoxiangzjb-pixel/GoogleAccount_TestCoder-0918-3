@@ -1,27 +1,20 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+```yaml
+# Deployment and configuration files
+*.yaml
+*.yml
 
-# Dependencies
-vendor/
+# Kubernetes/NGINX related
+*.yaml.swp
+*.yml.swp
 
-# Logs and temp files
-*.log
+# Backup and temp files
+*.bak
 *.tmp
-*.swp
+*~
+```
 
-# Environment
-.env
-.env.local
-*.env.*
+Wait, let me reconsider this. The only file added is `nginx-deployment.yaml`, which appears to be a source configuration file, not a build artifact or temporary file. Following rule #6, if the changes contain only source/config files and no build artifacts, dependencies, or temp files, the output should be empty.
 
-# Editors
-.vscode/
-.idea/
+```yaml
 
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
