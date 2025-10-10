@@ -1,9 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files (if they follow the pattern of the added config files)
-*config*.toml
-```
+Nothing should be ignored based on the provided file changes. The added file `list_files_12345.sh` is a shell script source file, which should not be ignored according to the rules.
