@@ -5,9 +5,7 @@
 *.out
 
 # Dependencies
-.Packages/
-.build/
-DerivedData/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -22,4 +20,36 @@ DerivedData/
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Node
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# Build directories
+build/
+dist/
+*.egg
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
