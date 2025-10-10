@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes. The added file `mongo_insert_script.py` is a source code file that should be tracked in version control.
+```
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# LaTeX and R build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
+*.bcf
+*.xml
+*.dvi
+*.ps
+*.eps
+*.pdf
+
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+*.Rproj
+
+# Temporary files
+*.tmp
+*~
+
+# Output files from R plots
+*.svg
+*.jpeg
+*.jpg
+*.bmp
+*.tiff
+*.tif
+```
