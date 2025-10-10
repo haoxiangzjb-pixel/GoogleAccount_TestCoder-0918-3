@@ -1,27 +1,29 @@
-```nim
+```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.beam
+*.ez
+ebin/
+_build/
 
 # Dependencies
-.nimble/
-nimcache/
+deps/
+.hex/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
