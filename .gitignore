@@ -1,17 +1,28 @@
 ```
-# Elixir specific ignores
-*.beam
-*.ez
-.erlang.cookie
-.eunit
-.rebar
-.rebar3
-_*
-ebin/
-include/
-priv/
-.coverage/
-.cover/
-.mypy_cache/
-.elpa/
+# PowerShell related
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.cdxml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
