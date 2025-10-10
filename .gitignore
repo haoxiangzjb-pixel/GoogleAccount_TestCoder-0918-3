@@ -1,39 +1,19 @@
-```php
-# Environment
-.env
-.env.local
-.env.*
+```
+# VBA project artifacts
+*.bas.bak
+*.frx
+*.ctl
+*.dob
+*.ctl.bak
 
-# Logs
-*.log
-
-# Temporary files
+# General VBA/Office files
 *.tmp
-*.swp
+*~.tmp
+*.log
+*.cache
+
+# Backup files
+*.bak
+*.~*
 *~
-
-# PHP
-*.php~
-*.php.bak
-.php_cs.cache
-.phpunit.result.cache
-
-# Dependencies
-vendor/
-composer.lock
-
-# Build artifacts
-build/
-dist/
-*.phar
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 ```
