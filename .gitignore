@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added file 'test_reverse_23ubrb93.py' is a Python source code file and doesn't fall into any of the categories that should be ignored (such as build artifacts, dependency directories, temporary files, etc.). Therefore, the output is empty.
+```
+# Thrift generated files
+gen-*/
+```
