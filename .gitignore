@@ -1,23 +1,31 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
+.opam/
+_dune/
+esy.lock/
+
+# Editors
+.vim/
+.emacs
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
 ```
