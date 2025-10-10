@@ -1,3 +1,32 @@
-(filter_script.py and xvvx98tm4h.py are Python source files, so they should not be added to .gitignore)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-(empty)
+# Dependencies
+target/
+lib_managed/
+project/
+*.lock
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```

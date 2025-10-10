@@ -1,0 +1,10 @@
+object TempFunction {
+  def sumList(numbers: List[Int]): Int = {
+    numbers.foldLeft(0)(_ + _)
+  }
+
+  def main(args: Array[String]): Unit = {
+    val testList = List(1, 2, 3, 4, 5)
+    println(s"Sum of $testList is ${sumList(testList)}")
+  }
+}
