@@ -1,1 +1,9 @@
-Nothing should be ignored since only a source code file (.go) was added.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if they follow the pattern of the added config files)
+*config*.toml
+```
