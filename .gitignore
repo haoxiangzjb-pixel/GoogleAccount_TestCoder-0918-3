@@ -1,1 +1,20 @@
-Nothing to ignore - only source code file (HelloJava.java) was added.
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData
+
+# Images (not ignored as they are part of the project output)
+# scatter_plot_82613.png is preserved in git as it appears to be a result/output file
+
+# If there are temporary files from R sessions
+*.tmp
+*.log
+
+# R dependency directories (if any)
+.Rpackages/
+renv/
+packrat/
+```
