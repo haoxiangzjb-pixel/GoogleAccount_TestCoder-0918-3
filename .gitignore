@@ -4,6 +4,7 @@
 .env.local
 *.env.*
 
-# Configuration files (if they follow the pattern of the added config files)
-*config*.toml
+# Configuration files that might contain sensitive data
+*settings*.toml
+app_settings_*.toml
 ```
