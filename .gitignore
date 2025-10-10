@@ -1,76 +1,87 @@
 ```
-# Docker related
-*.dockerignore
-.dockerenv
+# Compiled and build artifacts
+*.css.map
+*.min.css
+
+# Logs and temp files
+*.tmp
+*.log
 
 # Environment
 .env
 .env.local
-.env.
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+
+# Build directories
+dist/
+build/
+coverage/
+htmlcov/
+target/
+out/
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
 .pytest_cache/
-.hypothesis/
+.mypy_cache/
+.venv/
+venv/
+.env
 
-# Build and distribution artifacts
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
 build/
-dist/
-*.egg
-*.egg-info/
+
+# C/C++
+*.o
+*.a
 *.so
-.libs/
-.deps/
+*.dll
+*.exe
+*.out
+obj/
+lib/
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
 
 # Node.js
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-node_modules/
-dist/
-coverage/
-.nyc_output/
-.coverage/
 
-# Compiled and binary files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nfs
+*~
+.#*
+.DS_Store?
 ```
