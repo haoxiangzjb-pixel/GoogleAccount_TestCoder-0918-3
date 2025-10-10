@@ -1,0 +1,17 @@
+# Конфигурационный файл приложения
+
+[app]
+name = "MyAwesomeApp"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+username = "db_user"
+password = "secret_password"
+database_name = "myapp_db"
+
+[logging]
+level = "info"
+output = "stdout"
