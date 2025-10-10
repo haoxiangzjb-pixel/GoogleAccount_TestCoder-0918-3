@@ -1,4 +1,5 @@
-```
-# Compiled and build artifacts
-*.ex
+(current_time.cr is a source file, so no ignores needed)
+
+```crystal
+
 ```
