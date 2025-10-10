@@ -1,5 +1,3 @@
-(user_mutation.graphql is a source file, so no ignores needed)
+(useCounter.jsx is a source file, no build artifacts, dependencies, or temp files in the changes, so no ignores needed)
 
-```graphql
-
-```
+```(empty)```
