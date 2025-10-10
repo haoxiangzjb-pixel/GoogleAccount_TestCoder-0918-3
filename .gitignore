@@ -1,24 +1,25 @@
 ```
-# Ruby related ignores
-*.rb~
+# TypeScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
-# Temp files
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # OS generated files
 .DS_Store
