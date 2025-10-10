@@ -1,31 +1,13 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# PowerShell script backups and temporary files
+*.ps1~
+*~
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Distribution and build directories
-dist/
-build/
-target/
+# Random script files
+current_time_random_name_*.ps1
+date_time_script_*.ps1
+powershell_script_random_*.ps1
+random_powershell_script_*.ps1
+random_script_*.ps1
 ```
