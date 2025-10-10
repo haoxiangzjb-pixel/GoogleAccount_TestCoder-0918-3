@@ -1,7 +1,11 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
@@ -11,20 +15,19 @@ __pycache__/
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
 
-# Database and query files
-*.sql
-*.db
-*.sqlite
-
-# CSV files (if they are generated)
-*.csv
-
-# Original rules preserved
-*.log
+# Go-specific
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.test
+*.prof
+cover.out
 ```
