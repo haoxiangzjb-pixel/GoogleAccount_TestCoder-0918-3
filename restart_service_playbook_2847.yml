@@ -1,0 +1,23 @@
+---
+- name: Restart a service
+  hosts: all
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name }}"
+        state: restarted
+      notify: "Verify service status"
+
+    - name: Wait for service to be active
+      wait_for:
+        path: /var/run/{{ service_name }}.pid
+        state: present
+        timeout: 60
+      delegate_to: localhost
+      run_once: true
+
+  handlers:
+    - name: Verify service status
+      debug:
+        msg: "Service {{ service_name }} has been restarted and should be active."
