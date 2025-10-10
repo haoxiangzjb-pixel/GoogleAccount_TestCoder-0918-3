@@ -1,4 +1,27 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+#Temp files
+*.tmp
+temp_*
+swap_*
+
+#Compiled files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+#Build artifacts
+build/
+dist/
+target/
+
+#Editors
+*.swp
+*.swo
+
+#Logs
+*.log
 ```
