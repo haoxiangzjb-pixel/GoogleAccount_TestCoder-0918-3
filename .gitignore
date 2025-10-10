@@ -1,1 +1,28 @@
-(get_processes.ps1 is a PowerShell script file, which is a source code file, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.zig.cache/
+zig-cache/
+zig-out/
+
+# Dependencies
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
