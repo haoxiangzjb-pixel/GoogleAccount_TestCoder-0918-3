@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
-```
+Nothing should be ignored based on the provided file changes. The added file 'factorial_method_x7k2.rb' is a source code file that should be tracked in version control.
