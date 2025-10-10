@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the added file is a source code file (.jl - Julia file) and there are no build artifacts, dependencies, or temporary files in the changes.
+Nothing should be ignored based on the provided file changes. The added file `check_disk_usage.sh` is a shell script source file, which should not be ignored according to the rules.
