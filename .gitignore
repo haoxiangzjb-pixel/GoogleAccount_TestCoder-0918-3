@@ -1,3 +1,9 @@
-(api_response_7a08959b136f473eb0ccce052c0c4914.py is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
-
-(empty - output nothing)
+```gitignore
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
+```
