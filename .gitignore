@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
-```
+Nothing should be ignored since only a source code file (.kt) was added without any build artifacts, dependencies, or temporary files.
