@@ -1,0 +1,29 @@
+cabal-version: 2.4
+name:           workspace
+version:        0.1.0.0
+synopsis:       A simple project to demonstrate a recursive length function.
+description:    Please see the README on GitHub at <https://github.com/githubuser/workspace#readme>
+
+homepage:       https://github.com/githubuser/workspace#readme
+bug-reports:    https://github.com/githubuser/workspace/issues
+author:         Author name here
+maintainer:     example@example.com
+license:        BSD-3-Clause
+license-file:   LICENSE
+
+-- Note: For 'random', the package name is 'random', not 'System.Random'.
+-- The library 'random' provides the module 'System.Random'.
+-- We need to list 'random' in the 'build-depends' field.
+library
+  hs-source-dirs:      .
+  exposed-modules:     MyLib
+  build-depends:       base >= 4.14 && < 5
+  default-language:    Haskell2010
+
+executable workspace
+  main-is:             Main.hs
+  hs-source-dirs:      .
+  build-depends:       base >= 4.14 && < 5
+                     , workspace
+                     , random
+  default-language:    Haskell2010
