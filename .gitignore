@@ -1,9 +1,5 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+(server_kjs92l.js is a source file, not a build artifact or dependency, so no .gitignore rules needed)
 
-# Configuration files (if they follow the pattern of the added config files)
-*config*.toml
+```javascript
+
 ```
