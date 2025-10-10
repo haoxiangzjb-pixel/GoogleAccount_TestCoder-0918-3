@@ -1,20 +1,20 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.o
-*.a
-*.so
-*.exe
+# Puppet related
+*.pp.bak
+*.pp~
 
-# Dependencies
-_opam/
-.dune/
-.dune-release/
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -22,11 +22,7 @@ _opam/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
