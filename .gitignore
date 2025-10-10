@@ -1,5 +1,30 @@
 ```
-# Zig build artifacts and dependencies
-zig-*/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Database and query files
+*.sql
+*.db
+*.sqlite
+
+# CSV files (if they are generated)
+*.csv
+
+# Original rules preserved
+*.log
 ```
-zig.tar.xz
