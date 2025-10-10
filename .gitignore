@@ -1,16 +1,21 @@
 ```
-# Puppet related
-*.pp.bak
-*.rb.bak
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.lock.hcl
 
-# Common system files
-.DS_Store
-Thumbs.db
+# Dependencies
+.terraform.lock.hcl
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+
+# Environment
+.env
+.env.local
+.env.*
 ```
