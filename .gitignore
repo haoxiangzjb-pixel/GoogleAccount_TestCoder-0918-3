@@ -1,53 +1,59 @@
 ```
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.RData
-*.Rds
-*.rds
-*.Rout
-*.Rout.save
-*.Rapp.history
-*.Rbuildignore
-*.Renviron
-*.Rprofile
-*.Rinstignore
-*.Rlibs
-*.so
-*.dll
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
-*.a
-*.dylib
+*.obj
 
 # Dependencies
-renv/
-packrat/
-library/
+.venv/
+venv/
+node_modules/
 
-# Output and build artifacts
-dist/
-build/
-*.so
-*.o
-*.a
-*.dylib
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Environment and temp files
+# Environment
 .env
 .env.local
-*.tmp
-*.log
+*.env.*
 
 # Editors
-.Rproj.user/
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
