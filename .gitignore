@@ -1,7 +1,8 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
+*.o
+*.obj
 
 # Dependencies
 .venv/
@@ -22,26 +23,8 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-*.egg
-*.egg-info/
-dist/
+# Build directories
 build/
-*.dist-info/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
+dist/
+target/
 ```
