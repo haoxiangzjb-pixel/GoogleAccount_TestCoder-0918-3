@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source code file (.lua) without any build artifacts, dependencies, or temporary files.
+```toml
+# Configuration backup files
+app_settings_*.toml
+```
