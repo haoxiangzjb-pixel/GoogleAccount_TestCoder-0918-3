@@ -1,12 +1,4 @@
 ```
-# Backup scripts
-backup_script_*.sh
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
+# GraphQL schema files
+*.graphql
 ```
