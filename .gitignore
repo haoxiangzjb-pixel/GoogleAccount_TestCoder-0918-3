@@ -1,27 +1,30 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
 
-# Dependencies
-vendor/
-composer.lock
+# Dependencies and packages
+.Rpackages/
+library/
+pkg/
 
-# Logs and temp files
-*.log
+# Compiled artifacts
+*.so
+*.o
+*.dll
+*.dylib
+
+# Environment and temp files
+.Rprofile
+.Renviron
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.log
 
 # Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+.Rproj
+.Rproj~
 ```
