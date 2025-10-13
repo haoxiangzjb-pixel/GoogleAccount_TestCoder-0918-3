@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes, as they only include Python source files (.py) which are legitimate project files that should be tracked in version control.
+```
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.meta
+*.cache
+*.lock
+
+# Compiled and build artifacts
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.exe.meta
+*.dll.meta
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
