@@ -5,8 +5,10 @@
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+*.framework/
+*.a
+*.dylib
+*.so
 
 # Logs and temp files
 *.log
@@ -17,8 +19,7 @@ nimcache/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# Build directories
+build/
+dist/
 ```
