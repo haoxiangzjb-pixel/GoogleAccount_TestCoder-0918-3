@@ -1,24 +1,5 @@
-```
-# Dependencies
-.dart_tool/
-.packages
+(crystal_12345.py is a source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
+```python
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
 ```
