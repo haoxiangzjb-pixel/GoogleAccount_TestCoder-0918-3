@@ -1,1 +1,26 @@
-Nothing should be ignored in this case, as the added file is a source code file (.f90) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled files
+*.hi
+*.o
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
