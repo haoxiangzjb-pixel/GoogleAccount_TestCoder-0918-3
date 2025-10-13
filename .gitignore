@@ -1,13 +1,24 @@
 ```
-# Swap files
-*swap_output_*.txt
-swap_template/
+# Dependencies
+.dart_tool/
+.packages
 
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Logs
-*.log
+# Build artifacts
+build/
+dist/
 ```
