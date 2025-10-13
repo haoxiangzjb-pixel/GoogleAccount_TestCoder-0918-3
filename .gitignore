@@ -1,18 +1,1 @@
-```
-# Configuration files
-*.toml
-!app_config_template.toml
-
-# Temporary and generated config files
-*/*.toml
-!app_config_template.toml
-```
-
-Wait, let me reconsider this. The .toml files appear to be configuration files, and based on rule #7, I should not ignore source code or config files unless they are clearly generated or sensitive. Since these appear to be legitimate config files, they should not be ignored.
-
-Actually, looking more carefully - there's a UUID-named .toml file which might be temporary/generated. But I'll follow the rule that config files should generally not be ignored unless clearly temporary.
-
-```
-# Generated/temporary config files
-32a1ed71-bfc6-41c9-b780-a7247ef3aa39.toml
-```
+Nothing should be ignored based on the provided file changes. The added files are Python source files (.py) which are source code and should not be ignored.
