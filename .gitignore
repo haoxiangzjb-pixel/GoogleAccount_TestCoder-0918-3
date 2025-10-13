@@ -1,31 +1,60 @@
-```
+```matlab
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.out
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
 
 # Dependencies
-vendor/
-*.mod
-*.sum
++*
+toolbox/
+private/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Distribution
+dist/
+build/
+*.tar.gz
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
