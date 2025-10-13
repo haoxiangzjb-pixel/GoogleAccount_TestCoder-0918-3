@@ -1,38 +1,20 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
+```zig
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-.pip/
-.mypy_cache/
-.pytest_cache/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -40,7 +22,7 @@ node_modules/
 *.swp
 *.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 
