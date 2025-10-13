@@ -1,0 +1,23 @@
+# Application Configuration
+
+[app]
+name = "My Awesome App"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret"
+database_name = "myapp_db"
+
+[logging]
+level = "info"
+file = "app.log"
+max_size = "10MB"
+max_backups = 3
+
+[features]
+new_ui = true
+beta_features = false
