@@ -1,1 +1,31 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyViewController.swift' is a source code file that should be tracked in version control.
+```
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.sln
+*.user
+*.userosscache
+*.suo
+*.tmp
+*.temp
+*.cache
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
