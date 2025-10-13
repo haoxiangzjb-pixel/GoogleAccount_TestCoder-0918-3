@@ -1,1 +1,11 @@
-(recipe_git_install.rb is a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+(service-config-2023.yaml is a config file, so it should not be ignored)
+
+(service-config-2023.yaml is added, and it's a yaml config file which should be version controlled, not ignored)
+
+(No build artifacts, dependencies, or temp files in the changes - only a config file)
+
+(No ignores needed based on the change list)
+
+```yaml
+
+```
