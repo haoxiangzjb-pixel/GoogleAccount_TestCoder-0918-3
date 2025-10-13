@@ -1,73 +1,45 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-zig-*.tar.xz
-
-# Data files
-*.dat
-
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
+# Compiled Haskell files
+*.hi
 *.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
-*.a
-*.lib
-target/
-.gradle/
-build/
-dist/
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
+*.dyn_hi
+*.dyn_o
 
-# Editor/IDE files
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.prof
+*.vix
+*.chi
+*.chs.h
+*.hs-boot
+
+# Dependencies
+.stack-work/
+.cabal/
+cabal.project.local
+cabal.project.local~
+*.cabal!
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
