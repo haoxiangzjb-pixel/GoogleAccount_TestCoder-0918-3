@@ -1,1 +1,46 @@
-Nothing should be ignored in this case, as the only added file is a Java source file (.java) which is source code and should be tracked in version control.
+```
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+```
