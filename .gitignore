@@ -1,4 +1,27 @@
-```toml
-# Configuration
-app_settings.toml
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+.terraform.lock.hcl
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
