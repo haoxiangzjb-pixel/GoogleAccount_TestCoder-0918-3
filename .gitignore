@@ -1,4 +1,1 @@
-```
-# PowerShell related
-*.ps1
-```
+Nothing should be ignored in this case, as the added file is a VBA source file (.vba) which is source code and should be tracked in version control.
