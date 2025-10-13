@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the only added file is a Java source file (.java) which is source code and should be tracked in version control.
+Nothing should be ignored since only a source code file (.go) was added.
