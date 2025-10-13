@@ -1,34 +1,71 @@
 ```
-# Compiled and build artifacts
+# Puppet related
+.r10k/
+.ruby-gemset
+.bundle/
+
+# Common build artifacts
+*.pyc
+__pycache__/
 *.class
-*.jar
-*.war
-*.scala
-*.sbt
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies and build directories
+node_modules/
+venv/
+.venv/
+dist/
+build/
 target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Dependencies
-lib_managed/
-project/project/
-.project
-.scala_dependencies
-
-# Editors
-.idea/
+# Editor/IDE files
 .vscode/
+.idea/
 *.swp
 *.swo
+*.tmp
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
