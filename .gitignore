@@ -1,1 +1,11 @@
-(lambda_function_success.py is a source file, so no ignores needed)
+```
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+build/
+dist/
+```
