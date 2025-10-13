@@ -1,26 +1,7 @@
 ```
-# Compiled files
-*.hi
+# Compiled and build artifacts
 *.o
-
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.obj
+*.out
+sort_array_8927
 ```
