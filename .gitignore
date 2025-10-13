@@ -1,46 +1,34 @@
 ```
 # Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
+*.o
+*.obj
+*.out
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+vendor/
+*.mod
+*.sum
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Dependency directories
-node_modules/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.plist
+*.prof
 ```
