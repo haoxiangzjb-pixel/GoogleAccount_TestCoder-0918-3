@@ -1,8 +1,3 @@
-```
-# Database files
-*.db
-*.sql
+(service_config_789.yaml is a config file, not a build artifact or temp file, so no ignores needed)
 
-# Temporary query files
-query_result_*.sql
-```
+(empty)
