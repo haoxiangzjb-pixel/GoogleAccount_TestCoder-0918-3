@@ -1,45 +1,36 @@
 ```
-# R build artifacts
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rhistory
-.RData
-
-# Images (not ignored since they're part of the project output)
-# scatter_plot_74424.png - keeping as it appears to be a project output file
-
-# Dependencies and temporary files
-*.so
-*.dll
-*.dylib
+# Compiled and build artifacts
 *.o
-*.a
 *.obj
-*.out
+*.hi
 
-# General temp files
-*.tmp
-*.temp
-*~
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Distribution and build directories
-dist/
-build/
-target/
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Haskell-specific
+.hie
+*.dyn_o
+*.dyn_hi
+*.prof
+*.vix
+*.tix
+*.mix
 ```
