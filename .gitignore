@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file `square_func_9274.fs` appears to be a source code file (F# script file) which should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+*.jar
+target/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
