@@ -1,26 +1,18 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
-
-# Dependencies
-Pods/
-Carthage/
-DerivedData/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-*.swp
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
