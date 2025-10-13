@@ -1,4 +1,13 @@
-```toml
-# Configuration
-app_config.toml
+```
+# Swap files
+*swap_output_*.txt
+swap_template/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
 ```
