@@ -1,31 +1,32 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.sln
-*.user
-*.userosscache
-*.suo
-*.tmp
-*.temp
-*.cache
+# Compiled files
+*.class
 
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-*.cache
+# Dependencies
+lib/
+libs/
+vendor/
 
-# Editor/IDE files
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
 .DS_Store
 Thumbs.db
 ```
