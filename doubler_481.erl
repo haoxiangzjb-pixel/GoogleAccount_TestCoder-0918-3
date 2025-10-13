@@ -1,0 +1,1 @@
+-module(doubler_481). -export([double/1]). double(X) -> X * 2.
