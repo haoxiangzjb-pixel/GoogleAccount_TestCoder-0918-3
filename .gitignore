@@ -1,24 +1,12 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.Packages/
-build/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-*.env.*
+# JSON files that appear to be temporary/guid-generated
+*.json
+*.json.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```
