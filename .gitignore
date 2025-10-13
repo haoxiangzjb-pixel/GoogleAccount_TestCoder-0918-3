@@ -1,63 +1,61 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.out
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.unity3d
+*.log
 
-# Dependencies
-build/
-dist/
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+MemoryCaptures/
+WebGLTemplates/
+*.unitypackage
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
 
-# System files
-.DS_Store
-Thumbs.db
+# Compiled files
+*.pyc
+*.class
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.tmp
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Node.js
-node_modules/
-
-# Java/Gradle
-target/
-.gradle/
 
 # Compressed files
 *.zip
