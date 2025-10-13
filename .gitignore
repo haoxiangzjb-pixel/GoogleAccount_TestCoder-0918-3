@@ -17,18 +17,15 @@ vendor/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Go specific
+# Go-specific
 *.exe
 *.dll
 *.so
 *.a
-*.dylib
-*.plist
-*.prof
 ```
