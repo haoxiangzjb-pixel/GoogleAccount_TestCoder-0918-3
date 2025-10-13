@@ -1,40 +1,4 @@
-```
-# VBA specific
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbp
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.class
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+```toml
+# Configuration
+app_settings.toml
 ```
