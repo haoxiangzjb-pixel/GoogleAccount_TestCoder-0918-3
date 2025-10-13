@@ -1,1 +1,7 @@
-Nothing needs to be added to .gitignore since the changes only include Python source files (.py) which are source code and should not be ignored.
+```
+# SQL query files (if they are generated/temporary)
+*.sql
+
+# If this is a specific query file that gets generated, you might want to ignore it
+query_*.sql
+```
