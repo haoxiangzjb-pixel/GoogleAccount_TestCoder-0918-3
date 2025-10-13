@@ -1,53 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Compiled Scala files
+*.class
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Temporary Scala files
+*.scala~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.log
 
 # Editors
 .vscode/
 .idea/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.egg
-*.egg-info/
-dist/
-build/
-*.egg-info
-*.dist-info
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
