@@ -1,6 +1,17 @@
 ```
-# Docker related
-Dockerfile*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+*.js
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -10,35 +21,28 @@ Dockerfile*
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+*.tar
+*.tar.gz
+*.zip
+*.whl
 
 # OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
 # Compressed files
-*.zip
 *.gz
 *.tar
 *.tgz
