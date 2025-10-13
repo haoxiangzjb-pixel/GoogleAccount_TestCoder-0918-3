@@ -1,5 +1,1 @@
-(data-service.ts is a source file, so no ignores needed)
-
-```ts
-
-```
+Nothing should be ignored since `add.test.js` is a source code file and there are no build artifacts, dependencies, or temp files in the changes.
