@@ -1,23 +1,38 @@
 ```
-# PowerShell cache and temp files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-*.pssc
-*.psrc
-*.cdxml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Windows PowerShell modules cache
-ModuleCache/
-PSModulePath/
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# PowerShell session files
-*.ps-session
-*.ps1-transcript
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
 Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build directories
+dist/
+build/
+target/
 ```
