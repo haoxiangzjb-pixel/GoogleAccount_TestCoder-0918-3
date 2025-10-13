@@ -1,13 +1,1 @@
-```
-# Swap files
-*swap_output_*.txt
-swap_template/
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-```
+(redis_script_abc123xyz.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
