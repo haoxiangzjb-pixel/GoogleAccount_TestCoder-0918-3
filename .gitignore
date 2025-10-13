@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `LoginForm.vue`, which is a source code file and should not be ignored.
+Nothing to ignore - the added file 'word_freq_script.pl' is a Perl source code file which should be tracked in version control.
