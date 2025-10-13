@@ -1,30 +1,5 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
+(data-service.ts is a source file, so no ignores needed)
 
-# Dependencies and packages
-.Rpackages/
-library/
-pkg/
+```ts
 
-# Compiled artifacts
-*.so
-*.o
-*.dll
-*.dylib
-
-# Environment and temp files
-.Rprofile
-.Renviron
-*.tmp
-*.log
-
-# Editors
-.Rproj
-.Rproj~
 ```
