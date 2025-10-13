@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The added file 'ozsmlyqabz.lua' is a source code file that should be tracked in version control.
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+*.backup
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies and build artifacts (if any)
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.envrc
+```
