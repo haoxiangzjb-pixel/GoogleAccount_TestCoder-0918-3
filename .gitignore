@@ -1,47 +1,48 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-*.egg
-*.egg-info/
-dist/
-build/
-*.dist-info/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.ist
+*.glg
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glstex
+*.ist
+*.xdy
+*.fls
+*.out.ps
+*.out.pdf
+*.backup
+*~
 ```
+
+Wait, I need to reconsider this. The input only shows `my_latex_doc.tex` being added, which is a source file. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
+
+Since only a `.tex` file was added (which is a source file), and no build artifacts, dependencies, or temp files are present in the changes, the output should be empty.
+
+(empty - no output)
