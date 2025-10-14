@@ -1,13 +1,26 @@
 ```
+# Generated from Thrift file
+*.thrift~
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -18,10 +31,9 @@ __pycache__/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
@@ -29,16 +41,14 @@ htmlcov/
 .coverage
 
 # Build directories
-build/
 dist/
+build/
 target/
-node_modules/
-venv/
-.venv/
+.gradle/
 
-# System files
-.DS_Store
-Thumbs.db
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
