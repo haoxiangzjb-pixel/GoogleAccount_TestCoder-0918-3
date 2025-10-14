@@ -1,1 +1,41 @@
-(matrix_mult_f5j4k4nx.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled files
+*.o
+*.obj
+*.hi
+
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+cabal/
+stack/
+```
