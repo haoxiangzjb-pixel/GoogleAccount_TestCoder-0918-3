@@ -1,0 +1,11 @@
+name: dart_async_project
+description: A simple Dart project to demonstrate asynchronous programming and file I/O.
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  http: ^1.1.0
+
+dev_dependencies:
+  lints: ^3.0.0
