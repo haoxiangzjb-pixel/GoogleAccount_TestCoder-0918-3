@@ -1,13 +1,18 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
+# Temporary files
 *.tmp
-*.swp
-*.log
+temp_*
 
-# Editors
-.vscode/
-.idea/
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Swap files
+swap_template
+temp_swap_*.cpp
 ```
