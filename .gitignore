@@ -1,28 +1,25 @@
 ```
-# Build system
-Makefile
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
+# Compiled and build artifacts
 *.o
 *.obj
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
+*.pyc
+__pycache__/
+*.class
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig*/
 
 # Logs and temp files
 *.log
@@ -38,8 +35,6 @@ target/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
@@ -73,4 +68,72 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Java specific
+*.class
+target/
+.gradle/
+
+# C/C++ specific
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Rust specific
+target/
+
+# Go specific
+*.o
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ruby specific
+*.gem
+.bundle/
+
+# .NET specific
+*.dll
+*.exe
+bin/
+obj/
+
+# Compression artifacts
+*.zip
+*.tar.*
+*.gz
+*.rar
+*.7z
+
+# Image files (not ignored as per rules)
+# *.png, *.jpg, *.jpeg, *.bmp, *.gif, *.webm are NOT ignored
+
+# Zig specific build artifacts
+zig-cache/
+zig-out/
+
+# Additional common ignores
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 ```
