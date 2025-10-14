@@ -1,23 +1,5 @@
-```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
+(button_styles_987654321.css is a source file, so no .gitignore content needed)
 
-# Dependencies
-lib/
+```css
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
