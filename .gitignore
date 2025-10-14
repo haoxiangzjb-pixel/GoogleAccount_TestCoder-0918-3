@@ -1,1 +1,47 @@
-Nothing should be ignored in this case, as only a single source code file (`greeting_module.ex`) was added, which appears to be an Elixir source file. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sbt
+
+# Dependencies
+target/
+lib/
+project/target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.jar
+*.class
+lib_managed/
+src_managed/
+project/project/
+```
