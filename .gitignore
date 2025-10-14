@@ -1,1 +1,36 @@
-Nothing to output - the change list contains only a source code file (.cs) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+
+# Dependencies
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
+```
