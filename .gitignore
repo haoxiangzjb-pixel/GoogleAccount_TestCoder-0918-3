@@ -1,42 +1,43 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-*.tmp
-*.swp
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 
-# Editors
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+.env
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust-specific
-**/*.rs.bk
+# OS
+.DS_Store
+Thumbs.db
 ```
-
-Wait, let me reconsider. The only file added is `rust_project/user.rs`, which is a source code file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a Rust project with compiled outputs or dependencies that should be ignored.
-
-Actually, since only a Rust source file was added and no build artifacts or dependency directories are present in the change list, this appears to be just source code without any generated files that need ignoring.
-
-(empty - output nothing)
