@@ -1,4 +1,9 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+
+# Timestamp-based data files
+data_*.json
 ```
