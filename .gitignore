@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file 'traverse_array.rb' is a source code file that should be tracked in version control.
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+*.backup
+*.tmp
+
+# Variables
+*.auto.tfvars
+*.tfvars
+
+# Logs
+*.log
+```
