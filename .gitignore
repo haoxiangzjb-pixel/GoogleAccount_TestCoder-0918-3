@@ -2,11 +2,13 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.mod
+*.smod
+*.exe
 
 # Dependencies
-.nimble/
-nimcache/
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -20,5 +22,14 @@ nimcache/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
