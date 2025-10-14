@@ -1,4 +1,43 @@
 ```
-# GraphQL schema
-schema.graphql
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.unity3d
+*.log
+
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.unityproj
+*.target
+*.cache
+*.pidb
+*.booproj
+*.svd
+*.pdb.meta
+*.log.meta
+*.tmp.meta
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
