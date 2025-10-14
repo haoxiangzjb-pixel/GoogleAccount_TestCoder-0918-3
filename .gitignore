@@ -1,36 +1,19 @@
 ```
-# Dependencies
-node_modules/
-
-# Package lock file
-package-lock.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Build artifacts
-dist/
-build/
-target/
 ```
