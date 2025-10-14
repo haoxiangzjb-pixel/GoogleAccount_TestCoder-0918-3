@@ -1,1 +1,5 @@
-Nothing should be ignored in this case, as the added file is a VBA source file (.vba) which is source code and should be tracked in version control.
+(reverse_list.ex is a source code file, so no .gitignore rules needed)
+
+```elixir
+
+```
