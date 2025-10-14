@@ -1,4 +1,1 @@
-```
-# GraphQL schema files
-schema.graphql
-```
+Nothing should be ignored in this case. The added file `is_even.pl` is a source code file (Perl script) and no build artifacts, dependencies, or temporary files are present in the changes.
