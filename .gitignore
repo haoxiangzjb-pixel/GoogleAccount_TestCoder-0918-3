@@ -1,51 +1,52 @@
 ```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-**/.tmp/
-*.pp.bak
-*.rb.bak
-
-# Common system files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build artifacts
+# Build system
 *.o
 *.obj
-*.out
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dll
+*.exe
+*.out
 
-# Dependencies and caches
+# Make-related
+*.mk
+*.make
+Makefile
+makefile
+
+# Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-.coverage
-coverage/
-htmlcov/
 target/
 .gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
