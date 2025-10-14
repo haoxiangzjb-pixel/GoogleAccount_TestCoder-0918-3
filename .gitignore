@@ -1,1 +1,19 @@
-Nothing should be ignored in this case, as the added file is a VBA source file (.vba) which is source code and should be tracked in version control.
+```
+# PowerShell files
+*.ps1
+*.psd1
+*.psm1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
