@@ -1,11 +1,4 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
-.swp
-.swo
-
-# Logs and temp files
-*.log
-*.tmp
+# Backup files
+backup_*.sh
 ```
