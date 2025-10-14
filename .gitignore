@@ -1,8 +1,19 @@
 ```
 # Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmxa
+*.cmx
+*.exe
+*.out
 *.o
 *.obj
-*.out
+
+# Dependencies
+_opam/
+.dune/
+.dune-release/
 
 # Logs and temp files
 *.log
@@ -12,4 +23,10 @@
 # Editors
 .vscode/
 .idea/
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
 ```
