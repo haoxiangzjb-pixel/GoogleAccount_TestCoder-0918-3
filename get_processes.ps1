@@ -1,0 +1,1 @@
+Get-Process | Out-File -FilePath "process_list_$(Get-Random).txt" -Encoding UTF8
