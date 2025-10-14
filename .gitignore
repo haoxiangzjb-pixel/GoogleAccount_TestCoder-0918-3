@@ -1,4 +1,1 @@
-```
-# Docker related
-Dockerfile.go_app_multi_stage
-```
+(book_data.json is a data file, not a build artifact, dependency, or temp file - it should not be ignored)
