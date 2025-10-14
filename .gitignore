@@ -1,5 +1,36 @@
-(index.js is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.bc
+*.o
+*.obj
 
-```javascript
+# Dependencies
+Pods/
+Carthage/
+DerivedData/
+build/
+.swift-version
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
