@@ -1,34 +1,57 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.scala
-*.sbt
-target/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+.ENV/
+.ENV*/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Generated files
+*.so
+*.o
+*.a
+*.obj
+*.out
 
 # Dependencies
-lib_managed/
-project/project/
-.project
-.scala_dependencies
+dist/
+build/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
 
-# Editors
-.idea/
-.vscode/
-*.swp
-*.swo
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
+.env.*
 *.env.*
 
-# Logs and temp files
-*.log
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
 
-# OS generated files
+# Coverage
+.coverage
+coverage/
+htmlcov/
+.coverage.*
+
+# System
 .DS_Store
 Thumbs.db
 ```
