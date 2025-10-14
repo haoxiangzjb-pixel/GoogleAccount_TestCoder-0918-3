@@ -1,53 +1,17 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+```bash
+# Temporary files
+*.tmp
+tmp.*
 
-# Dependencies
-.venv/
-venv/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.egg-info/
-.eggs/
-.installed.cfg
-*.egg
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Build directories
-build/
-dist/
+*.swp
+*.swo
 ```
