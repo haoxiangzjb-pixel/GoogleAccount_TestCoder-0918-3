@@ -1,5 +1,5 @@
-(ts is a source code file, and there are no build artifacts, dependency directories, or other ignorable files in the changes)
+(document_12345.tex is a source file, not a build artifact or temp file, so no ignores needed)
 
-```ts
+```tex
 
 ```
