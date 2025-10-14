@@ -1,30 +1,74 @@
-```
+```fsharp
 # Compiled and build artifacts
-*.class
-*.o
+*.dll
+*.exe
 *.obj
-*.out
+*.o
+*.a
+*.so
+*.class
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
 # Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+.julia/
+zig*/
 target/
-lib/
-project/target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build directories
+dist/
+build/
+out/
+bin/
+obj/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
+*.tmp
+*.log
 
-# Environment
-.env
-.env.local
-*.env.*
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
