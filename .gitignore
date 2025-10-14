@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file 'traverse_array.rb' is a source code file that should be tracked in version control.
+```
+test_add_function.js
+```
