@@ -1,23 +1,33 @@
 ```
+# Dependencies
+node_modules/
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+dist/
+build/
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
 
-# Dependencies
-node_modules/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
 .venv/
-.env
-.env.local
-.env.*
+.ENV
+.pipenv
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 
 # Logs and temp files
 *.log
@@ -25,18 +35,24 @@ venv/
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+.env.
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
-.coverage
 
 # Compressed files
 *.zip
