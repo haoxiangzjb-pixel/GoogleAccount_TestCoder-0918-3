@@ -1,40 +1,4 @@
 ```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.a
-*.so
-
-# Dune build directory
-_build/
-_dbuild/
-
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor backups
-*~
-*.backup
-*.bak
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Local configuration
-.config/
-.local/
+# SQL query files
+*.sql
 ```
