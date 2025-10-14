@@ -1,0 +1,32 @@
+/* CSS-код для стилизации кнопки с тенью */
+
+.styled-button {
+  /* Основные стили кнопки */
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #4CAF50; /* Зеленый фон */
+  color: white; /* Белый текст */
+  font-weight: bold;
+
+  /* Стили тени */
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2); /* Тень под кнопкой */
+
+  /* Плавный переход для эффектов при наведении */
+  transition: all 0.3s ease;
+}
+
+/* Эффект при наведении курсора */
+.styled-button:hover {
+  background-color: #45a049; /* Более темный зеленый */
+  box-shadow: 0 6px 12px 0 rgba(0, 0, 0, 0.3); /* Более глубокая тень */
+  transform: translateY(-2px); /* Легкий подъем вверх */
+}
+
+/* Эффект при нажатии кнопки */
+.styled-button:active {
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2); /* Уменьшенная тень */
+  transform: translateY(1px); /* Небольшое опускание */
+}
