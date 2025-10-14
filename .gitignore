@@ -1,7 +1,11 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+dist/
+build/
 *.exe
 *.dll
 *.so
@@ -9,12 +13,9 @@
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-dist/
-build/
+venv/
+node_modules/
 target/
 .gradle/
 .mypy_cache/
