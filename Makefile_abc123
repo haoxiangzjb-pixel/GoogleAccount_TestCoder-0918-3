@@ -1,0 +1,25 @@
+# This is a simple Makefile to compile and clean a C project.
+# It assumes the source file is named main.c and the executable is named my_program.
+
+CC = gcc
+CFLAGS = -Wall -g # Include warnings and debug symbols
+SRCS = main.c
+TARGET = my_program
+
+# The 'all' target is the default goal if 'make' is run without arguments.
+# It depends on the $(TARGET) executable.
+all: $(TARGET)
+
+# This is an explicit rule to build the target executable from its source files.
+# $< is the first prerequisite (main.c), and $@ is the target (my_program).
+$(TARGET): $(SRCS)
+	$(CC) $(CFLAGS) $< -o $@
+
+# The 'clean' target removes the generated executable.
+# The '-' prefix tells make to ignore the exit status, so it won't fail if the file doesn't exist.
+clean:
+	-rm -f $(TARGET)
+
+# The 'phony' target declares that 'all' and 'clean' are not files,
+# but are goals to be executed. This is good practice.
+.PHONY: all clean
