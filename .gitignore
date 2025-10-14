@@ -1,40 +1,19 @@
 ```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.exe
-*.out
+# Compiled and build artifacts
 *.o
-*.a
-*.so
+*.obj
+*.out
 
-# Dune build directory
-_build/
-_dbuild/
+# Dependencies
+build/
+dist/
 
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor backups
-*~
-*.backup
-*.bak
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Local configuration
-.config/
-.local/
+# Editors
+.vscode/
+.idea/
 ```
