@@ -1,39 +1,36 @@
 ```
-# Database dump files
-*.sql
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-# Environment files
+# Dependencies
+lib/
+libs/
+jars/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.iml
+*.iws
+*.ipr
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Dependencies (if any)
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
+# Java-specific
+*.jar
+*.war
+*.ear
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+build/
+out/
 ```
