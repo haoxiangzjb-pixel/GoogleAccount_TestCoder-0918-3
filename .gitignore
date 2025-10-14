@@ -4,17 +4,11 @@
 *.obj
 *.mod
 *.smod
-*.so
-*.a
-*.lib
-*.dll
-*.exe
 *.out
 
 # Dependencies
 build/
 dist/
-*.egg-info/
 
 # Logs and temp files
 *.log
@@ -29,20 +23,4 @@ dist/
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-
-# System
-.DS_Store
-Thumbs.db
 ```
