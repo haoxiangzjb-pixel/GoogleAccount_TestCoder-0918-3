@@ -1,1 +1,47 @@
-(recipe_git_install.rb is a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+# Configuration and playbook files
+*.yml
+*.yaml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# General
+.DS_Store
+Thumbs.db
+```
