@@ -1,23 +1,40 @@
-```
-# Puppet related
-*.pp.bak
-*.rb.bak
-
-# Common system files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temporary files
+*.swift
+*.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+*.app
+*.framework
+*.dylib
+*.a
+*.o
+*.swo
+*.swp
 *.tmp
-*.temp
-*~
-```
-
-Wait, let me reconsider. The only file added is `apache_setup.pp` which is a Puppet configuration file. This doesn't indicate any build artifacts, dependencies, or temporary files that need to be ignored. Standard Puppet files like this should typically be tracked in version control.
-
-```
-
-```
+*.log
+xcuserdata/
+DerivedData/
+Build/
+Pods/
+Carthage/
+.swiftlint.yml
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.vscode/
+.idea/
+*.env
+*.env.local
+*.env.*
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+zig-cache/
+julia-*/
