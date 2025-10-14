@@ -1,7 +1,48 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# Temp files
+*.tmp
+temp_*.txt
 
-# If these are temporary/intermediate files, ignore them
-query_*.sql
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+pip-log.txt
+pipenv.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+coverage/
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
 ```
