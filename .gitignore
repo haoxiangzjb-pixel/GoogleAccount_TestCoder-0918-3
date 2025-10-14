@@ -1,13 +1,24 @@
 ```
-# Swap files
-*swap_output_*.txt
-swap_template/
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-# Temporary files
+# Dependencies
+target/
+lib_managed/
+project/target/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# Scala specific
+*.tasty
+*.jar
 ```
