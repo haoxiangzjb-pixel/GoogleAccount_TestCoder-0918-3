@@ -1,1 +1,6 @@
-(empty)
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.gen
+gen-*/
+```
