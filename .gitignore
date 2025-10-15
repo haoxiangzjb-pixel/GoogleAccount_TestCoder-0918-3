@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file `math_functions_1234.ml` is a source code file that should be tracked in version control.
+```
+# XML files (temporary/build artifacts)
+*.xml
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+```
