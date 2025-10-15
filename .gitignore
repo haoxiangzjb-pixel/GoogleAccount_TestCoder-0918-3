@@ -1,44 +1,19 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
+*.beam
+*.app
+*.ez
+ebin/
+_build/
 
 # Dependencies
-libs/
-node_modules/
-venv/
-.venv/
-.gradle/
-target/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-env/
-.venv/
-venv/
-ENV/
+deps/
+_rebar/
+_rebar3/
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
+erl_crash.dump
 
 # Editors
 .vscode/
@@ -46,15 +21,6 @@ ENV/
 *.swp
 *.swo
 
-# Build systems
-build/
-dist/
-*.egg-info/
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# OTP specific
+*.dump
 ```
