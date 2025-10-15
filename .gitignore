@@ -4,89 +4,41 @@
 __pycache__/
 *.o
 *.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
+*.egg-info/
+dist/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python specific
+# Python cache
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# MyPy
 .mypy_cache/
 .pytest_cache/
 
-# Vue specific
-*.vue.*
-
-# General temp/cache
-.cache/
-.temp/
-tmp/
+# System files
+.DS_Store
+Thumbs.db
 ```
