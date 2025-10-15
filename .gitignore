@@ -1,41 +1,10 @@
+```toml
+# Configuration file
+app_config.toml
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
 
-# Dependencies
-.venv/
-venv/
-pip-tools/
+Wait, I need to reconsider. The app_config.toml is a source/config file that was added, not a build artifact or temporary file. According to rule 7, I should not ignore source code or config files unless they are clearly generated or sensitive. Since there's no indication this is generated or sensitive, it should not be ignored.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+Actually, looking at the input again, only `app_config.toml` was added, which is a configuration file. This is not a build artifact, dependency, or temporary file - it's a source/config file. According to rule 6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-.coverage
-htmlcov/
-coverage/
-.mypy_cache/
-.pytest_cache/
-.tox/
-```
+(empty)
