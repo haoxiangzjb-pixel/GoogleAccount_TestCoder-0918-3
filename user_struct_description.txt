@@ -1,0 +1,21 @@
+Структура Rust для пользователя:
+
+```rust
+#[derive(Serialize, Deserialize, Debug)]
+struct User {
+    name: String,      // поле для имени пользователя
+    age: u32,          // поле для возраста пользователя
+}
+```
+
+Пример экземпляра структуры:
+User {
+    name: String::from("John Doe"),
+    age: 30,
+}
+
+При выполнении кода был бы создан файл со случайным именем (например, 7 chars like 'AbC12dEfG.json') с JSON-сериализованными данными пользователя:
+{
+  "name": "John Doe",
+  "age": 30
+}
