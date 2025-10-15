@@ -1,5 +1,9 @@
-(image_script.py is a source file, no build artifacts, dependencies, or temp files in the changes, so no ignores needed)
+```
+# Animation and temporary files
+*.css
+*.tmp
+*.temp
 
-```python
-
+# Random files
+random_name.txt
 ```
