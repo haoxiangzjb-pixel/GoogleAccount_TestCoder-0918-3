@@ -1,6 +1,12 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.gen
-gen-*/
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
