@@ -1,4 +1,12 @@
 ```
-# Compiled files
-*.fs
+# Temporary and backup files
+*.tmp
+*.swp
+*.swo
+
+# Backup files
+backup_script.sh
+
+# Logs
+*.log
 ```
