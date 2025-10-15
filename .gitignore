@@ -1,36 +1,8 @@
 ```
-# Compiled and build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-*.o
-
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.sh
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
