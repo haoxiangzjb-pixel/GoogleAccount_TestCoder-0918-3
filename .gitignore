@@ -33,18 +33,20 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
+# Build and distribution
 dist/
 build/
 target/
 .gradle/
 
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
 # Python specific
+*.pyc
+__pycache__/
 .mypy_cache/
 .pytest_cache/
 
