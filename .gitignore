@@ -1,3 +1,14 @@
-(config_template.toml is a source/config file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+find_max
 
-(empty — output nothing)
+# Logs and temp files
+*.tmp
+*.log
+
+# Generated result files
+*.txt
+```
