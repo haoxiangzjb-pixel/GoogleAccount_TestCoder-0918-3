@@ -1,3 +1,7 @@
-(book_12345.xml is a source/config file, not a build artifact, dependency, or temp file - so no ignores needed)
+```
+# Executables
+max_finder
 
-(empty output)
+# Temporary result files
+*.txt
+```
