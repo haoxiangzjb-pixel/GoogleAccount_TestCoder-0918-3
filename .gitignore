@@ -1,1 +1,31 @@
-Nothing should be ignored based on the provided file changes, as they are only source code files (.py files).
+```
+# Rust build artifacts
+target/
+Cargo.lock
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+```
