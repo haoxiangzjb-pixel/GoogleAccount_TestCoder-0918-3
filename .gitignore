@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file 'HttpTriggerFunction.cs' is a source code file that should be tracked in version control.
+```
+# Kubernetes/Deployment files
+*.yaml
+*.yml
+
+# If this is a Kubernetes manifest, preserve the specific deployment file
+# but ignore other generated deployment files
+*deployment-*.yaml
+```
