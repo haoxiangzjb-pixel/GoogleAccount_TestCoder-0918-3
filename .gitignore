@@ -1,24 +1,7 @@
 ```
-# PHP compiled files
-*.php~
+# Swap result files
+swap_result_*.txt
 
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
+# Swap template directory
+swap_template/
 ```
