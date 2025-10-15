@@ -1,12 +1,4 @@
 ```
-# Temporary files
-*.tmp
-
-# TypeScript build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
-
-# Order status temporary files
-orderStatus_*.ts
+*.sh
+"list_files_*
 ```
