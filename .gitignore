@@ -1,24 +1,36 @@
 ```
-# PHP compiled files
-*.php~
+# Elixir specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+cover/
+.erlang.cookie
 
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# Dependencies
+deps/
+lib/
 
 # Environment
 .env
 .env.local
 .env.*
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
+# System
 .DS_Store
 Thumbs.db
+
+# Coverage
+cover/
 ```
