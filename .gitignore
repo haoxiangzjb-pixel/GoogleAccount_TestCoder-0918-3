@@ -1,24 +1,5 @@
-```
-# PHP compiled files
-*.php~
+(useCounter.jsx is a source file, so no ignores needed)
 
-# Temp files
-*.tmp
-*.swp
+```javascript
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
 ```
