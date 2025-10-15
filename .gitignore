@@ -1,31 +1,28 @@
 ```
-# Erlang/OTP build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+# PHP compiled files
+*.phpc
+*.php~
 
-# Build directories
-ebin/
-_build/
-rebar3.crashdump
-
-# Dependencies
-deps/
-.erlang.cookie
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*~
 
-# Editors
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Build/dist directories
+dist/
+build/
 ```
