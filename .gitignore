@@ -1,58 +1,56 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
-
 # Dependencies
 node_modules/
-venv/
-.venv/
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+
+# Environment
 .env
 .env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+.env.
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
+# Python
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.class
+*.o
+*.obj
+*.exe
+*.dll
 *.so
-*.egg-info/
-.eggs/
+*.a
+*.out
 
 # Compressed files
 *.zip
@@ -78,15 +76,10 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 
-# MyPy
-.mypy_cache/
-.pytest_cache/
-
-# Vue specific
-*.vue.*
-
-# General temp/cache
-.cache/
-.temp/
-tmp/
+# Angular specific
+.angular/
+.angular/cache/
+.angular/cache/**
+.angular/cache/*/
+.angular/cache/*/**
 ```
