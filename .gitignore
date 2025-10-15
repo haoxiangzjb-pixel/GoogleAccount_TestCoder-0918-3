@@ -1,7 +1,1 @@
-```
-# Swap result files
-swap_result_*.txt
-
-# Swap template directory
-swap_template/
-```
+Nothing should be ignored based on the provided file changes. The added file `LoginForm_9881b15a4d511194.vue` is a source code file that should be tracked in version control.
