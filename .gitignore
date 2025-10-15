@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file `filterStrings.kt` is a source code file that should be tracked in version control.
+```
+# Assembly files
+*.asm
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
