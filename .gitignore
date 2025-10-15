@@ -1,80 +1,36 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
 *.obj
+*.o
 
 # Dependencies
-lib/
-target/
-build/
+.paket/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# Java specific
-*.jar
-*.war
-*.ear
-hs_err_pid*
-
-# Node specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Gradle specific
-.gradle/
-build/
-
-# Maven specific
-target/
-
-# Virtual environments
-venv/
-.venv/
-env/
-ENV/
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
 
 # OS generated files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-*.DS_Store
-desktop.ini
-
-# Compressed files
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.rar
-*.7z
 ```
