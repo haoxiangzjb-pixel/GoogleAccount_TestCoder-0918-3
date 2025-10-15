@@ -1,17 +1,46 @@
 ```
-# Compiled files
-*.pl~
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editors
-.vscode/
-.idea/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# System files
+.DS_Store
+Thumbs.db
 ```
