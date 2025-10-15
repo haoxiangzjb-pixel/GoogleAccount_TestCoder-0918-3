@@ -1,26 +1,20 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+*.o
+*.obj
+*.hi
 
 # Dependencies
-deps/
-_rebar/
-_rebar3/
+.stack-work/
+dist/
+cabal-dist/
 
 # Logs and temp files
 *.log
-erl_crash.dump
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OTP specific
-*.dump
 ```
