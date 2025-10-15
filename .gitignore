@@ -1,1 +1,27 @@
-(check_disk_usage.sh is a shell script file, which is source code and should not be ignored)
+```
+# Zig build artifacts and cache
+zig-cache/
+zig-out/
+*.zig-cache
+
+# Dependencies
+.zigmod/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
