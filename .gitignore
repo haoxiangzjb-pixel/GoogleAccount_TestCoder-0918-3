@@ -1,85 +1,15 @@
 ```
-# Dependencies
-node_modules/
+# VBA project files
+*.vba
 
-# Build artifacts
-dist/
-build/
-coverage/
-htmlcov/
+# Backup files
+*.bak
+*~
 
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
+# Temporary files
 *.tmp
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
+*.temp
 
-# Compiled files
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Angular specific
-.angular/
-.angular/cache/
-.angular/cache/**
-.angular/cache/*/
-.angular/cache/*/**
+# Logs
+*.log
 ```
