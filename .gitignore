@@ -1,23 +1,44 @@
 ```
-# Erlang/OTP build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-
-# Build directories
-ebin/
-_build/
-rebar3.crashdump
+# Compiled and build artifacts
+*.class
+*.jar
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 
 # Dependencies
-deps/
-.erlang.cookie
+libs/
+node_modules/
+venv/
+.venv/
+.gradle/
+target/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+ENV/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -25,7 +46,15 @@ deps/
 *.swp
 *.swo
 
-# System files
+# Build systems
+build/
+dist/
+*.egg-info/
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
