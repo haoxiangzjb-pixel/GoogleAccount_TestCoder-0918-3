@@ -1,40 +1,14 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# VBA files
+*.vba
 
-# Dependencies
-lib/
-libs/
-target/
-build/
-dist/
+# Backup files
+*~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
