@@ -1,92 +1,18 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Script files
+*.sh
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
-venv/
-.venv/
-.conda/
-node_modules/
-target/
-build/
-dist/
-*.egg-info/
-.eggs/
-
-# Logs and temp files
-*.log
+# Temporary and backup files
 *.tmp
-*.temp
-*.swp
-*.swo
 *~
-.DS_Store
-Thumbs.db
+.swp
+.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
-*.env
-
-# Editors
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-.DS_Store
-*.swp
-*.swo
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# MyPy cache
-.mypy_cache/
-.pytest_cache/
-__pycache__/
-
-# Build systems
-*.so
-*.dylib
-*.dll
-*.class
-*.jar
-*.war
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.env.*
 ```
