@@ -1,29 +1,26 @@
 ```
-# Verilog/VHDL build artifacts
-*.vcd
-*.fst
-*.ghw
-*.vvp
-*.bin
-*.obj
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+
+# Dependencies
+rebar3/
+.erlang.cookie
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
 *.log
 *.tmp
 
-# Simulation and synthesis outputs
-sim/
-sim_*/
-work/
-work-*/
-*.out
-*.dat
-*.hex
-
-# Testbench specific
-testbench_*.v
-
-# Common temp files
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
