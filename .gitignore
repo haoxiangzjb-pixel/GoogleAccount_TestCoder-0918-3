@@ -1,18 +1,11 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-vendor/
+# Compiled files
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
+*.log
 
 # Editors
 .vscode/
@@ -22,15 +15,4 @@ vendor/
 .env
 .env.local
 *.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Distribution
-dist/
-build/
-target/
 ```
