@@ -1,48 +1,70 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.pch
+*.ilk
+*.exp
+*.pdb
+*.ipdb
+*.iobj
+*.ipch
+*.ilk
+*.meta
+*.pidb
+*.svclog
 
 # Dependencies
-.venv/
-venv/
+packages/
+bin/
+obj/
+out/
+target/
 node_modules/
+vendor/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment specific
 .env
 .env.local
+.env.dev
+.env.test
+.env.production
 *.env.*
 
-# Editors
+# IDE
+.vs/
 .vscode/
 .idea/
-
-# System files
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Logs
+*.log
+*.out
 
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Build directories
-dist/
-build/
-*.egg-info/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
