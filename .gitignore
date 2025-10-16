@@ -1,1 +1,21 @@
-(check_disk_usage.sh is a shell script file, which is source code and should not be ignored)
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
