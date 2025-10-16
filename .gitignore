@@ -1,57 +1,37 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.ali
+*.class
+*.jar
+*.war
+*.ear
+target/
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+lib_managed/
+project/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
-bin/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Dependency directories
-node_modules/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-zig-cache/
-zig-out/
 
 # Compressed files
 *.zip
@@ -72,11 +52,8 @@ zig-out/
 *.Z
 *.lz
 *.lzo
-
-# Other common ignores
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
