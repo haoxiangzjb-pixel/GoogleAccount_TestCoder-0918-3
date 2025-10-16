@@ -1,8 +1,29 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
+# Web artifacts
+*.html
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+dist/
+build/
+target/
 *.o
 *.obj
 *.exe
@@ -15,25 +36,12 @@ __pycache__/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 .gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
+julia-*/
+zig*/
 
 # System files
 .DS_Store
