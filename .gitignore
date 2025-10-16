@@ -1,6 +1,14 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.ali
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -15,29 +23,17 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
+# Build directories
 build/
+dist/
 target/
-.gradle/
+out/
+bin/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+# Compression and archives
 *.zip
 *.gz
 *.tar
@@ -60,4 +56,8 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
