@@ -1,43 +1,45 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+.vs/
+.vscode/
+*.log
+*.tmp
+*.cache
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+bin/
+obj/
+out/
+.vscode/settings.json
+.env
+.env.local
+.env.*
+coverage/
+htmlcov/
+.coverage
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+dist/
+build/
 target/
 .gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+.mypy_cache/
+.pytest_cache/
 *.zip
 *.gz
 *.tar
@@ -60,4 +62,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
