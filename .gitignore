@@ -1,22 +1,257 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
+# Logs
+*.log
+
 # Editors
 .vscode/
 .idea/
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+web-build/
+dist/
+build/
+*.min.js
+*.min.css
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.zip
+*.gz
+target/
+.gradle/
+build/
+out/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.dSYM
+*.plist
+*.swp
+*.swo
+
+# Go
+*.o
+*.so
+*.dylib
+*.syso
+*.out
+*.tmp
+*.swp
+*.swo
+
+# Rust
+*.o
+*.so
+*.dylib
+*.dSYM
+*.tmp
+*.swp
+*.swo
+target/
+Cargo.lock
+
+# Ruby
+*.gem
+*.rbc
+.bundle
+.config
+.yardoc
+Gemfile.lock
+pkg/
+*.so
+*.tmp
+*.swp
+*.swo
+
+# PHP
+*.tmp
+*.swp
+*.swo
+*.log
+vendor/
+
+# .NET
+*.exe
+*.dll
+*.pdb
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+*.tmp
+*.suo
+*.sln.docstates
+*.userosscache
+*.sln*
+*.csproj*
+*.vbproj*
+*.nunit
+*.tmp
+*.tmp.*
+bin/
+obj/
+TestResults/
+*.trx
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*~
+.\#*
+#*#
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+
+# Configuration files
+*.cfg
+*.conf
+*.ini
+
+# Archive files
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+
+# Images (not ignored as per requirements)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+#makefile temp
+makefile_*
 ```
