@@ -1,12 +1,40 @@
 ```
-# XML files (temporary/build artifacts)
-*.xml
+# Compiled and build artifacts
+*.css.map
+*.min.css
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env/
+target/
+build/
+dist/
 ```
