@@ -1,1 +1,10 @@
-Nothing should be ignored in this case, as the added file `hello_world.html` is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temporary files
+tmp.*.R
+*.tmp
+
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
+```
