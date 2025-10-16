@@ -1,31 +1,38 @@
 ```
-# R-specific files
-*.Rproj
-.Rhistory
-.RData
-.Ruserdata
+# Prolog compiled files
+*.plc
+*.ql
+*.qlf
 
-# Compiled files
+# Dependencies and build artifacts
+build/
+dist/
 *.o
-*.so
-*.dll
-*.dylib
-
-# Dependencies
-renv/
-packrat/
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
