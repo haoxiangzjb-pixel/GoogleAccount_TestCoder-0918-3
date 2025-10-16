@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added files are source code (.py files) and an image file (.jpg), which should not be ignored according to the rules.
+```
+# Compiled files
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build directories
+build/
+dist/
+target/
+```
