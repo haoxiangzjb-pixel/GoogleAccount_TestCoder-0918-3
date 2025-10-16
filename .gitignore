@@ -1,52 +1,33 @@
-```
+```python
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-.julia/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Cache directories
+# Python cache
 .mypy_cache/
 .pytest_cache/
 ```
