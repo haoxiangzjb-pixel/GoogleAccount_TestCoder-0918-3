@@ -1,45 +1,22 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-.ENV/
-.ENV*/
-.ENV.*
-.env
-.env.*
-!.env.example
-.venv.bak/
-.venv*/bak/
-*.env
-*.env.*
-!.env.example
-.ENV.example
-.env.example
-.env.local
-.env.*
-!.env.example
-.ENV.local
-.ENV.*
+# Dependencies
+.julia/
+julia-*/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
-# OS generated files
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
