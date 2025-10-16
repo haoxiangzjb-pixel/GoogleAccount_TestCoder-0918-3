@@ -1,43 +1,38 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
 
 # Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
+*~
 ```
+
+Wait, let me reconsider. The added files are just `.java` source files, which are not build artifacts or dependencies. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+Since only `AdditionTest.java` and `Calculator.java` are added (both are source files), no ignores are needed.
+
+(empty - output nothing)
