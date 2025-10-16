@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file `check_disk_usage.sh` is a shell script source file, which should not be ignored.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
