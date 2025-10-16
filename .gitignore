@@ -1,33 +1,37 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.pyc
-__pycache__/
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
 *.o
-*.obj
+*.a
+*.dylib
 *.so
-*.dll
-*.exe
 
 # Dependencies
-libs/
-node_modules/
-venv/
-.venv/
-.gradle/
-target/
+Pods/
+Carthage/
+.swiftlint.yml
+.packages/
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-env/
-.venv/
-venv/
-ENV/
+# Build directories
+build/
+DerivedData/
+.debug/
+.release/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+*.playground/
+timeline.xctimeline
+
+# Swift Package Manager
+.swiftpm/
 
 # Logs and temp files
 *.log
@@ -38,21 +42,11 @@ ENV/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build systems
-build/
-dist/
-*.egg-info/
-.coverage
-coverage/
-htmlcov/
 
 # OS generated files
 .DS_Store
