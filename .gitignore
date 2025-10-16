@@ -1,36 +1,43 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Build artifacts
+# Dependencies
+.venv/
+venv/
+node_modules/
 dist/
 build/
-*.js
-*.js.map
-*.min.js
-*.css.map
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# TypeScript
-*.tsbuildinfo
-angular/
-.ng/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
-*.swo
-*.tmp
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
@@ -38,36 +45,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Java (if present)
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-
-# C/C++ (if present)
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
 
 # Compressed files
 *.zip
