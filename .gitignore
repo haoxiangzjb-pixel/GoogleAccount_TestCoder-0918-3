@@ -1,3 +1,5 @@
-```
-*.ts
+```gitignore
+# PowerShell script backups/temps
+*.ps1~
+*~
 ```
