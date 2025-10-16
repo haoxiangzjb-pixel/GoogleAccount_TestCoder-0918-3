@@ -1,19 +1,9 @@
 ```
-# Compiled files
-*.plc
-*.plx
+# Executables
+ownership_demo_1234
+ownership_example_abcd
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Rust build artifacts
+target/
+Cargo.lock
 ```
