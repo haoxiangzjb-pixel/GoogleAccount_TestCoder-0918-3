@@ -1,4 +1,7 @@
 ```
-# GraphQL schema files
-*.graphql
+#Temp files
+*.tmp
+*.swp
+*.swo
+tmp.*
 ```
