@@ -1,7 +1,4 @@
 ```
-# Swap result files
-swap_result_*.txt
-
-# Swap template directory
-swap_template/
+# GraphQL schema files
+*.graphql
 ```
