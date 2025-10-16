@@ -1,52 +1,47 @@
-```csharp
-# Compiled files
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-*.pyc
-*.class
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
+```
+# Compiled and build artifacts
 *.class
 *.jar
 *.war
+*.ear
+target/
 
-# Editor/IDE files
-.vscode/
+# Dependencies
+lib_managed/
+project/project/
+project/target/
+**/project/project/
+**/project/target/
+
+# Scala specific
+*.tasty
+*.scala_dependencies
+
+# Editors
 .idea/
-*.swp
-*.swo
-*.tmp
+.vscode/
 
 # System files
 .DS_Store
 Thumbs.db
-.env
-.env.local
-*.env.*
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Temp files
+*.tmp
+*.swp
+*.swo
 
 # Compressed files
 *.zip
@@ -67,4 +62,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
