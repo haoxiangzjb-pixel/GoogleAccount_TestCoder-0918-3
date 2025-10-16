@@ -1,31 +1,12 @@
 ```
-# R-specific files
-*.Rproj
-.Rhistory
-.RData
-.Ruserdata
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Compiled files
-*.o
-*.so
-*.dll
-*.dylib
-
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
+# Temporary and generated files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```
