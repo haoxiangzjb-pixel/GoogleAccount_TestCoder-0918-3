@@ -1,5 +1,27 @@
-(image_script.py is a source file, no build artifacts, dependencies, or temp files in the changes, so no ignores needed)
+```
+# PowerShell/Windows specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
 
-```python
+# Logs
+*.log
 
+# Environment
+.env
+.env.local
+.env.
+
+# Temp files
+*.tmp
+*.temp
+*~
+.DS_Store
 ```
