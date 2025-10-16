@@ -1,18 +1,29 @@
-```
+```julia
 # Compiled and build artifacts
-*.cr
+*.ji
+*.o
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.internal
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
