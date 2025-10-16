@@ -1,12 +1,5 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
 *.swp
@@ -20,7 +13,29 @@ __pycache__/
 .vscode/
 .idea/
 
-# OS
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System files
 .DS_Store
 Thumbs.db
 ```
