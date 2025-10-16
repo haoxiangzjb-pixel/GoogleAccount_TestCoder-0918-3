@@ -1,31 +1,10 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Backup files
+backup_*.txt
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Script files
+*.sh
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
+# Test files
+test_*.txt
 ```
