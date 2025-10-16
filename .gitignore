@@ -1,4 +1,4 @@
 ```
-# Compiled files
-*.cr
+# JSON files that might be generated or temporary
+*_book.json
 ```
