@@ -1,16 +1,1 @@
-```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-
-# Compressed archives
-*.tar
-*.tar.xz
-*.gz
-*.zip
-
-# Zigup tool
-zigup
-
-# Other Zig-related distributions
-zig-*/
-```
+Nothing to ignore - the change list contains only a source code file (.swift) without any build artifacts, dependencies, or temporary files.
