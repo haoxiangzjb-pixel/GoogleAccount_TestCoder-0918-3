@@ -1,1 +1,1 @@
-(check_disk_usage.sh is a shell script file, which is source code and should not be ignored)
+Nothing should be ignored in this case, as only a single Java source file was added without any build artifacts, dependencies, or temporary files.
