@@ -1,12 +1,1 @@
-```
-# Compiled and build artifacts
-*.php~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file `mysql_connection_7890.php` is a PHP source code file that should be tracked in version control.
