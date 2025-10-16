@@ -1,55 +1,52 @@
 ```
-# Dependencies
-node_modules/
-
-# Build artifacts
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
 build/
+target/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Package lock file
-package-lock.json
+# Dependencies
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+julia-*/
+zig*/
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Virtual environments
-venv/
-.venv/
-env/
-ENV/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
 
 # Compressed files
 *.zip
@@ -70,7 +67,8 @@ ENV/
 *.Z
 *.lz
 *.lzo
-
-# Build output from OpenZeppelin contracts
-node_modules/@openzeppelin/contracts/build/
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
