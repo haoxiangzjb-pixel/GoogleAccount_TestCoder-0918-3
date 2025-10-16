@@ -1,40 +1,55 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.class
 *.o
 *.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
 
 # Dependencies
-*.m
-*.mat
-*.fig
-*.m~
-*~
-*.tmp
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# MATLAB specific
-*.fig
-*.mat
-*.m~
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Build directories
+build/
+dist/
+target/
+out/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
