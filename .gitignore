@@ -1,24 +1,4 @@
 ```
-# PHP compiled files
-*.php~
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.fs
 ```
