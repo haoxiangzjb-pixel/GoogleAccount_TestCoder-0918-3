@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.toml
-```
+Nothing to ignore - only source code file (HelloScala.scala) was added.
