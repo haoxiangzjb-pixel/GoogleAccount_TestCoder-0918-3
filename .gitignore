@@ -1,34 +1,39 @@
 ```
-# Kotlin compiler distribution
-kotlinc/
-
 # Compiled and build artifacts
-*.class
-*.jar
-*.klib
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.libs/
-lib/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Distribution
+dist/
+build/
+target/
 ```
-kotlin-compiler-2.0.20.zip
-
-kotlin-compiler.zip
