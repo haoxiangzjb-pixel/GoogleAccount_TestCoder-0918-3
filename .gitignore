@@ -1,15 +1,14 @@
-```julia
+```
 # Compiled and build artifacts
-*.ji
+*.ex
 *.o
-*.so
-*.dylib
-*.dll
+*.obj
+*.out
 
 # Dependencies
-.julia/
-*.julia/
-.jl/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -24,16 +23,15 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Coverage and testing
 .coverage
 coverage/
 htmlcov/
+.pytest_cache/
+.mypy_cache/
 
-# Distribution
-dist/
-build/
-target/
+# System files
+.DS_Store
+Thumbs.db
 ```
