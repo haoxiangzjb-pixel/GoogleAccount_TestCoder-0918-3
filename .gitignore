@@ -1,84 +1,37 @@
 ```
-# Compiled files
-*.csproj.user
-*.useros
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
-*.obj
-*.exe
-*.dll
-*.pdb
-*.ilk
-*.o
-*.a
-*.lib
-*.so
-*.dylib
-*.class
-*.pyc
-*.pyo
-*.pyd
-*.jar
-*.war
-*.ear
-*.swp
-*.swo
-
-# Build artifacts
-bin/
-obj/
-out/
-dist/
-build/
-target/
-release/
-debug/
-_deps/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.
-__pycache__/
-*.egg-info/
-.gradle/
-.cargo/
-.packages/
-node_modules/
-julia-*/
-zig*/
+# Temp files
+*.tmp
+*.temp
+tmp*/
 
 # Logs
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
-# Editor and IDE
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
-.DS_Store
-Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Temporary files
-*.tmp
-*.temp
-*.bak
-*.backup
+# Node.js
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
 
 # Compressed files
 *.zip
@@ -103,4 +56,8 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
 ```
