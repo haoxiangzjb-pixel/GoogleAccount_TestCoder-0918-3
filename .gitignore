@@ -1,23 +1,9 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
+# Output files
+output_*.txt
 
-# Dependencies
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
+# Swap files
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+*.swo
+swap_template
 ```
