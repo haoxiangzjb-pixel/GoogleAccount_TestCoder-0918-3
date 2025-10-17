@@ -1,3 +1,31 @@
 ```
-nrpxbyxhqc.dart
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.mod
+*.smod
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
