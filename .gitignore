@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array_12345
-```
+Nothing should be ignored based on the provided file changes. The added file 'H4HVM1FY.hs' is a source code file (Haskell) and does not fall under any of the categories that should be ignored. There are no build artifacts, dependency directories, editor files, or other items that need to be added to .gitignore.
