@@ -1,35 +1,24 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-# Environment and config
+# Dependencies
+lib/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Backup and temp files
-*.bak
-*.tmp
-*~
-```
-
-Wait, let me reconsider this. The only file added is `db_connect_h5h6e2cd7k.php` which appears to be a PHP source file. Since this is just a source code file and there are no build artifacts, dependencies, or temporary files in the changes, I should not add anything to .gitignore.
-
-```
-
 ```
