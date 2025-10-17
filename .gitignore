@@ -1,31 +1,7 @@
 ```
-# Erlang/OTP build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+# Protocol buffer files
+*.proto
 
-# Build directories
-ebin/
-_build/
-rebar3.crashdump
-
-# Dependencies
-deps/
-.erlang.cookie
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Temporary files
+tmp.*
 ```
