@@ -1,9 +1,25 @@
-```
-# Environment and config files
+```yml
+# YAML files that might be temporary or generated
+*.yml
+*.yaml
+
+# If these are Ansible playbooks, ignore common Ansible artifacts
+ansible/
+*.retry
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Database config files
-db_config_*.ini
 ```
