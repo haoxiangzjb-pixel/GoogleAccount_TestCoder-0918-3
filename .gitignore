@@ -1,46 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
+# Swap result files
+swap_result_*.txt
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-build/
-dist/
-target/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
