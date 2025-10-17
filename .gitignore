@@ -3,12 +3,15 @@
 *.o
 *.obj
 *.out
-find_max
+
+# Dependencies
+vendor/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
 
-# Generated result files
-*.txt
+# Editors
+.vscode/
+.idea/
 ```
