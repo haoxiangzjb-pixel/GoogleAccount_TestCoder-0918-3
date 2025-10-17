@@ -1,47 +1,33 @@
-```csharp
-# Compiled files
-*.exe
-*.dll
-*.so
+```go
+# Compiled and build artifacts
 *.o
-*.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
-*.pyc
-*.class
+*.obj
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+vendor/
+go.sum
+go.mod.bak
 
-# Build artifacts
-dist/
-build/
-*.class
-*.jar
-*.war
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
 
 # Coverage
 coverage/
@@ -67,4 +53,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
