@@ -1,11 +1,17 @@
 ```
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.out
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-vendor/
+matlab/
+*.mat
+*.fig
 
 # Logs and temp files
 *.log
@@ -20,12 +26,10 @@ vendor/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Go specific
-*.a
-*.so
-*.dylib
-*.exe
-*.dll
-coverage/
+# System files
+.DS_Store
+Thumbs.db
 ```
