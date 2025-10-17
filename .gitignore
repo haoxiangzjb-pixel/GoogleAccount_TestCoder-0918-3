@@ -1,4 +1,29 @@
 ```
-# GraphQL schema files
-*.graphql
+# Temporary files
+*.tmp
+tmp.*
+
+# Erlang/OTP specific
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+ebin/
+logs/
+.erlang.cookie
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
