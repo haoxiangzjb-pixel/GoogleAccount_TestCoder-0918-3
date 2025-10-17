@@ -1,12 +1,4 @@
 ```
-# XML files (temporary/build artifacts)
-*.xml
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
+# Compiled files
+*.v
 ```
