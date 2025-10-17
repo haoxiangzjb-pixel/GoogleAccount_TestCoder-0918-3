@@ -1,9 +1,35 @@
 ```
-# Kubernetes/Deployment files
-*.yaml
-*.yml
+# VBA/Excel related build artifacts
+*.bas
+*.vba
 
-# If this is a Kubernetes manifest, preserve the specific deployment file
-# but ignore other generated deployment files
-*deployment-*.yaml
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Dependencies
+.venv/
+venv/
+env/
+.Python
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
 ```
