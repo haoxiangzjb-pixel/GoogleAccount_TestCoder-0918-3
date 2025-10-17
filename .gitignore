@@ -1,28 +1,45 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.exe
+
+# Dependencies
+Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Xcode/Swift specific
+*.xcodeproj/
+*.xcworkspace/
+*.playground/
 ```
