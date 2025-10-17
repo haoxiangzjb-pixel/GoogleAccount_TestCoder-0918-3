@@ -1,27 +1,22 @@
 ```
-# Script files
-*.sh
-
-# Temporary and backup files
+# Temporary files
 *.tmp
-*.bak
-*~
-.swp
-.swo
+*.temp
+*.ps1
 
 # Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+.env.
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
