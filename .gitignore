@@ -1,8 +1,18 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+```fortran
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+build/
+dist/
+
+# Dependencies
+*.a
+*.so
+*.dll
+*.dylib
 
 # Logs and temp files
 *.log
@@ -12,50 +22,27 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if present in mixed projects)
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
+.Python
+*.so
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-log.txt
-pipenv.lock
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
