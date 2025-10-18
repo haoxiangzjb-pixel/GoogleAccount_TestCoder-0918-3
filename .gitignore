@@ -1,18 +1,4 @@
 ```
-# Build artifacts
-*.o
-*.obj
-*.out
-
-# Environment and temp files
-.env
-.env.local
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.cr
 ```
