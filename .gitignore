@@ -1,9 +1,37 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# If these are generated schema files, you might want to ignore them
-# Otherwise, remove this line if they are source files
-schema.graphql
-06ymy2kpd1.graphql
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/*.rs.bk
+```
 ```
