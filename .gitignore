@@ -1,34 +1,3 @@
-```
-# Data files
-*.csv
+(restart_service.yml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.ENV.local
-.env
-.env.local
-.env.*
-pyvenv.cfg
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-```
+(empty - no output)
