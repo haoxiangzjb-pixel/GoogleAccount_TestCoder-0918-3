@@ -1,60 +1,19 @@
-```yaml
-# Serverless framework
-.serverless/
-.sls/
-.sls-next/
-
-# Environment variables
-.env
-.env.local
-.env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-pip-log.txt
-pip-delete-this-directory.txt
-
+```
 # Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.so
-*.egg
-*.zip
-*.tar.gz
-*.tar.bz2
+__pycache__/
 
-# Logs
+# Logs and temp files
 *.log
-logs/
-log/
+*.tmp
+*.swp
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-.coverage.*
+# Environment
+.env
+.env.local
+*.env.*
 
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# System
-.DS_Store
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Thumbs.db
 ```
