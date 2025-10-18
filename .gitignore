@@ -1,1 +1,25 @@
-Nothing should be ignored in this case, as only a PHP source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Zig installation directories
+zig-install/
+zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+```
