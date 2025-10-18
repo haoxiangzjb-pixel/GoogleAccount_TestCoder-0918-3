@@ -1,12 +1,67 @@
 ```
-# Shell script backups
-*.sh.backup
-*.txt.backup
+# Compiled files
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmi*
+*.cmo*
+*.cmx*
+*.exe
+*.out
 
-# Temp files
-*.tmp
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
+
+# Dependencies
+.opam/
+esy.lock/
+
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+*.tmp
+
+# Coverage
+_coverage/
+htmlcov/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Distribution
+dist/
+build/
+target/
+node_modules/
+
+# Cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
 ```
