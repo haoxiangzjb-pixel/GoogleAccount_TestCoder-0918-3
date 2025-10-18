@@ -1,5 +1,27 @@
 ```
-# Zig compiler distributions
-zig-linux-x86_64-*/
+# Compiled files
+*.cr
+
+# Backup and swap files
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies (if any Crystal shards are added later)
+lib/
 ```
-zig.tar.xz
