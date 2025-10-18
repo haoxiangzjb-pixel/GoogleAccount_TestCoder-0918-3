@@ -1,4 +1,30 @@
 ```
-# Configuration files
-*.toml
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+library/
+lib/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment
+.Renviron
 ```
