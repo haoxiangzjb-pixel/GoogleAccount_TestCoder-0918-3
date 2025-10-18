@@ -1,1 +1,46 @@
-(redis_set_strf4g3l.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.vcd
+*.out
+*.bin
+*.obj
+*.o
+
+# Dependencies
+*.lib
+*.a
+*.so
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.fst
+*.ghw
+*.vvp
+*.elab
+*.log
+*.pb
+
+# Project specific
+*.pyc
+__pycache__/
+*.class
+*.jar
+target/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+```
