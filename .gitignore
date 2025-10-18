@@ -1,9 +1,24 @@
 ```
-# Executables
-ownership_demo_1234
-ownership_example_abcd
+# Compiled and build artifacts
+*.beam
+*.app
 
-# Rust build artifacts
-target/
-Cargo.lock
+# Dependencies
+ebin/
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
