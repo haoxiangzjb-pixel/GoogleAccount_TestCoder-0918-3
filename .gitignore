@@ -1,18 +1,1 @@
-```
-#Temp files
-*.tmp
-*.swp
-*.swo
-
-#LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.out
-*.bbl
-*.blg
-*.fdb_latexmk
-*.fls
-*.synctex.gz
-*.pdf
-```
+Nothing should be ignored since only a source code file (HelloWorld.java) was added.
