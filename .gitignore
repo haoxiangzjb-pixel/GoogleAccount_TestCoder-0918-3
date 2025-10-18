@@ -1,1 +1,15 @@
-Nothing to ignore - only source code file (HelloScala.scala) was added.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
