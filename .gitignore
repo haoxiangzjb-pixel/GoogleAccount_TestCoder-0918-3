@@ -1,5 +1,1 @@
-(product_class_abc123.ts is a source code file, so no ignores needed)
-
-```ts
-
-```
+Nothing should be ignored since the added file `insert_users_query.sql` is a source code file (SQL file) and there are no build artifacts, dependencies, or temporary files in the changes.
