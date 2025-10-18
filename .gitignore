@@ -1,1 +1,60 @@
-(lambda_function_12345.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
+```
+# Julia installation
+julia-*/
+!julia-*/bin/julia
+!julia-*/share/julia/stdlib/v1.9/**
+
+# Compressed files
+*.tar.gz
+*.gz
+
+# Julia build artifacts
+*.ji
+*.so
+
+# Documentation
+julia-*/share/doc/julia/html/**
+
+# Certificates and cache
+julia-*/share/julia/cert.pem
+julia-*/share/julia/base.cache
+
+# Configuration
+julia-*/share/julia/julia-config.jl
+
+# Compiled stdlib
+julia-*/share/julia/compiled/v1.9/**
+
+# Test packages
+julia-*/share/julia/stdlib/v1.9/Pkg/test/test_packages/**
+
+# Manifests
+julia-*/share/julia/stdlib/v1.9/Pkg/test/manifest/formats/v1.0/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/manifest/formats/v2.0/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/manifest/formats/v3.0_unknown/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/manifest/noproject/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/manifest/unpruned/Manifest.toml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Julia specific
+*.jl~
+
+# Package manager files
+julia-*/share/julia/stdlib/v1.9/Pkg/test/coverage/**
+
+# Sandbox test files
+julia-*/share/julia/stdlib/v1.9/Pkg/test/test_packages/**/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/test_packages/**/deps/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/test_packages/**/test/Manifest.toml
+julia-*/share/julia/stdlib/v1.9/Pkg/test/test_packages/**/dev/**/Manifest.toml
+```
