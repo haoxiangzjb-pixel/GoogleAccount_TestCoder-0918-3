@@ -1,35 +1,57 @@
 ```
-# CI/CD
-.github/
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
+
+# Dependencies
+node_modules/
 
 # Environment
 .env
 .env.local
-.env.*
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs
 *.log
 
-# Temporary files
+# Temp files
 *.tmp
-*.swp
+.DS_Store
+Thumbs.db
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if present)
 __pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+.env.
 .mypy_cache/
 .pytest_cache/
+.tox/
+.coverage
+htmlcov/
 
 # Compiled files
-*.pyc
-*.class
 *.o
 *.obj
 *.exe
@@ -57,13 +79,75 @@ target/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Coverage
+# Java/Gradle
+target/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# C/C++
+*.a
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Rust
+target/
+
+# Ruby
+*.gem
+*.rbc
 coverage/
-htmlcov/
-.coverage
+InstalledFiles
+pkg/
+lib/bundler/man/
+.bundle/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
 
-# System files
-.DS_Store
-Thumbs.db
+# .NET
+*.dll
+*.exe
+*.pdb
+*.user
+*.aps
+*.ncb
+*.suo
+*.sln.docstates
+*.userosscache
+*.slnx
+*.cache
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+[Tt]est[Rr]esults/
+*.VisualState.xml
+*.VC.db
+*.VC.VC.opendb
 ```
