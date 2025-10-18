@@ -1,30 +1,36 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-
 # Compiled files
-*.o
-*.so
-*.dll
-*.dylib
+*.class
 
 # Dependencies
-library/
 lib/
+libs/
+jars/
 
-# Temporary files
-*.tmp
-*.temp
-*~
+# Build directories
+build/
+target/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
 
 # Logs
 *.log
 
 # Environment
-.Renviron
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
 ```
