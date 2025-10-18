@@ -1,22 +1,26 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*.ps1
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration backup/temp files
+*.toml.bak
+*.toml~
 
 # Logs
 *.log
 
-# Environment
-.env
-.env.local
-.env.
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
