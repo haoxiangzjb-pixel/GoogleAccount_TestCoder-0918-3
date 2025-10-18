@@ -1,48 +1,111 @@
 ```
-# SQL dump files
-*.sql
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sbt
+target/
 
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
+# Dependencies
+lib_managed/
+project/project/
+project/target/
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editor/IDE files
-.vscode/
+# Editors
 .idea/
-*.swp
-*.swo
+.vscode/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Build artifacts and dependencies (if any)
-node_modules/
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+
+# Python artifacts (if any Python files exist)
 __pycache__/
 *.pyc
-*.class
-*.o
-*.obj
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node artifacts (if any Node files exist)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+
+# Compiled Binary files
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
-dist/
-build/
-target/
-.venv/
-venv/
+*.o
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Testing
+*.coverage
+coverage.xml
+nosetests.xml
+.tox/
+.coverage.*
+
+# MyPy
 .mypy_cache/
+.dmypy.json
+dmypy.json
+
+# PyTest
 .pytest_cache/
-.coverage
-coverage/
-htmlcov/
+
+# Gradle
 .gradle/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
 ```
