@@ -1,4 +1,7 @@
 ```
-# Configuration files
-*.hcl
+# SQL query files (if they are generated/temporary)
+*.sql
+
+# If this is a specific pattern for generated queries
+insert_users_query_*.sql
 ```
