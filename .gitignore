@@ -1,29 +1,8 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
+# SQL files that might be generated or temporary
+*.sql
 
-# Dependencies
-lib/
-libs/
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-build/
-dist/
-target/
+# If these are build artifacts or generated files, ignore them
+6b41ca5c1615f756.sql
+query_users_over_18.sql
 ```
