@@ -1,21 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Compressed files
+*.tar.gz
 
-# Dependencies
-target/
-Cargo.lock
+# Backup files
+backup_*
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -26,12 +22,35 @@ Cargo.lock
 .vscode/
 .idea/
 
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Rust-specific
-**/*.rs.bk
-```
+# System files
+.DS_Store
+Thumbs.db
 ```
