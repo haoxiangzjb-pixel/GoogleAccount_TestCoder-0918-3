@@ -1,1 +1,31 @@
-Nothing should be ignored based on the provided file changes. The added file 'login-form-8a2b4e.vue' is a source code file that should be tracked in version control.
+```
+# VBA/Excel related files
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbp
+
+# Excel files (if they are generated/temporary)
+*.tmp
+*.temp
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editor/IDE files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+```
