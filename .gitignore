@@ -1,50 +1,46 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.fst
+*.ghw
+*.out
+*.exe
+*.bin
+*.obj
+*.o
 
-# If this is a GraphQL project, potentially generated files
-*.generated.*
-schema/
-generated/
-
-# Dependencies (if any GraphQL tooling is used)
-node_modules/
-.pnpm-store/
-.yarn/
-.yarn-cache/
-
-# Build artifacts (if any GraphQL compilation occurs)
-dist/
+# Dependencies and build directories
 build/
-out/
+dist/
 target/
+lib/
+deps/
 
-# IDE and editor files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Cache directories
-.cache/
-__pycache__/
-*.pyc
-.pytest_cache/
-.mypy_cache/
-.nyc_output/
-coverage/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Simulation and synthesis tools
+*.pb
+*.jou
+*.str
+*.wdb
+*.vcd
+*.fst
+*.ghw
+iverilog/
 ```
