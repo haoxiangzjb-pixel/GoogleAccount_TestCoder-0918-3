@@ -1,1 +1,30 @@
-Nothing should be ignored in this case, as the only change is adding a VBA source file (.bas), which is source code and should be tracked in version control.
+```
+# Compiled Java classes
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
