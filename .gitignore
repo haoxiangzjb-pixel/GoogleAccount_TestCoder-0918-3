@@ -1,26 +1,10 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Configuration backup/temp files
-*.toml.bak
-*.toml~
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
+# R build artifacts
+.Rproj.user/
+.Rhistory
+.Rdata
 ```
