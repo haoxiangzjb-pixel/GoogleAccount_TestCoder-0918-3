@@ -1,1 +1,16 @@
-Nothing should be ignored since only a source code file (.cs) was added.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
+
+# Dependencies
+.zigmod/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
