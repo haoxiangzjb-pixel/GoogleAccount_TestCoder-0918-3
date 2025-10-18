@@ -1,37 +1,54 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Dependencies
-.julia/
-.julia_environments/
+requirements.txt.bak
 
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
+# Docker
+Dockerfile_*.tmp
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# System files
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+*.egg
+
+# OS
 .DS_Store
 Thumbs.db
 ```
