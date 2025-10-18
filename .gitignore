@@ -1,19 +1,7 @@
-```yml
-# YAML files that might be temporary or generated
-*.yml
-*.yaml
-
-# If these are Ansible playbooks, ignore common Ansible artifacts
-ansible/
-*.retry
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
 # Logs
 *.log
@@ -22,4 +10,34 @@ ansible/
 .env
 .env.local
 *.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
