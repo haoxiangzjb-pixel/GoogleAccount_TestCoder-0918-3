@@ -1,16 +1,1 @@
-```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.zig-cache
-
-# Dependencies
-.zigmod/
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+(ts)
