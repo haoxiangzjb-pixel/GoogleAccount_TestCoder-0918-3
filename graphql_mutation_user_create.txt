@@ -1,0 +1,7 @@
+mutation {
+  createUser(input: { name: "Имя", email: "email@example.com" }) {
+    id
+    name
+    email
+  }
+}
