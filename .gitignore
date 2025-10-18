@@ -1,6 +1,1 @@
-```
-# PowerShell/Windows specific
-*.ps1~
-*.psd1~
-*.psm1~
-```
+Nothing should be ignored since only a source code file (.cs) was added.
