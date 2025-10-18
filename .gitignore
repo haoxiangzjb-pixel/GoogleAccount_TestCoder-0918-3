@@ -1,9 +1,8 @@
 ```
-# GraphQL schema files
-*.graphql
-
-# If these are generated schema files, you might want to ignore them
-# Otherwise, remove this line if they are source files
-schema.graphql
-06ymy2kpd1.graphql
+# Ada build artifacts
+*.adb~
+*.o
+*.ali
+*.out
+obj/
 ```
