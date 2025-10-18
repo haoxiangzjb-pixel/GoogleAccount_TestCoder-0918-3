@@ -1,12 +1,16 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
+# Compiled files
+*.m
+*.o
+*.obj
+*.out
 
 # Dependencies
-ebin/
-deps/
-_build/
+.julia/
+julia-*/
+.zig-cache/
+zig-cache/
+zig-*/
 
 # Logs and temp files
 *.log
@@ -16,9 +20,20 @@ _build/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
