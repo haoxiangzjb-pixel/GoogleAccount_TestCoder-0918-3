@@ -1,24 +1,4 @@
 ```
-# Compiled MATLAB files
-*.mex*
-*.mat
-*.fig
-*.p
-
-# Dependencies
-matlab_functions/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Generated from detected changes
+filtered_data_*.json
 ```
