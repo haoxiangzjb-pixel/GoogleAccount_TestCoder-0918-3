@@ -1,3 +1,28 @@
-(workflow_abc123.yml is a workflow configuration file, which appears to be a source/config file rather than a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+# Build artifacts
+*.zig.cache/
+zig-cache/
+zig-out/
 
-(empty — output nothing)
+# Dependencies
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
