@@ -1,13 +1,39 @@
 ```
-# Backup files
-*.bak
-backup_*.sh
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile
+.Renviron
 
-# Temporary files
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Logs
-*.log
+# System files
+.DS_Store
+Thumbs.db
 ```
