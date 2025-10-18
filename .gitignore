@@ -1,50 +1,74 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# If this is a GraphQL project, potentially generated files
-*.generated.*
-schema/
-generated/
-
-# Dependencies (if any GraphQL tooling is used)
+# Dependencies
+.venv/
+venv/
 node_modules/
-.pnpm-store/
-.yarn/
-.yarn-cache/
-
-# Build artifacts (if any GraphQL compilation occurs)
 dist/
 build/
-out/
 target/
-
-# IDE and editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
+*.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Cache directories
-.cache/
-__pycache__/
-*.pyc
-.pytest_cache/
-.mypy_cache/
-.nyc_output/
-coverage/
+# Editors
+.vscode/
+.idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
