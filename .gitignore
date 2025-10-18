@@ -1,20 +1,16 @@
 ```
-# Puppet-related ignores
-*.pp.bak
-*.pp~
-*.rb.bak
-*.rb~
-
 # Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
 *.pyc
 __pycache__/
-*.class
 *.o
 *.obj
-*.exe
-*.dll
 *.so
-*.a
+*.dll
+*.exe
 *.out
 
 # Dependencies
@@ -25,6 +21,14 @@ venv/
 .env.local
 .env.*
 
+# Build directories
+build/
+dist/
+target/
+.gradle/
+.cargo/
+.cmake/
+
 # Logs and temp files
 *.log
 *.tmp
@@ -34,6 +38,8 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
@@ -44,11 +50,11 @@ coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
 
 # Compressed files
 *.zip
