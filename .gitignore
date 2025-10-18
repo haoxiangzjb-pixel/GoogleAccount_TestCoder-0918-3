@@ -1,25 +1,29 @@
 ```
 # Compiled files
-*.plc
-*.plx
-*.pmc
+*.class
 
-# Logs and temp files
-*.log
-*.tmp
+# Dependencies
+lib/
+libs/
+jars/
+
+# IDE
+.vscode/
+.idea/
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Perl-specific
-*.bak
-*~
-core
+# Build artifacts
+build/
+dist/
+target/
+out/
 ```
