@@ -1,1 +1,42 @@
-Nothing should be ignored since the added file `LoginForm_9472.vue` is a source code file (.vue extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.lua.c
+*.luac
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.out
+
+# Dependencies
+?.luaenv/
+lua_modules/
+?.luarocks/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
