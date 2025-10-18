@@ -1,3 +1,41 @@
-(check_disk_usage.sh is a shell script file, which is a source code file, so no need to add to .gitignore)
+```
+# Environment files
+.env
+.env.local
+*.env.*
 
-(empty)
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+pip-log.txt
+pipenv.lock
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
