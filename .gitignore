@@ -1,16 +1,65 @@
 ```
-# Zig installation directories
-zig-install/
-zig-linux-x86_64-0.13.0/
+# SQL query files (if they are auto-generated)
+*.sql
 
-# Compressed archives
-*.tar.xz
+# Database related
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts (if any)
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
 *.tgz
 *.bz2
 *.xz
+*.7z
+*.rar
 *.zst
 *.lz4
 *.lzh
@@ -21,5 +70,8 @@ zig-linux-x86_64-0.13.0/
 *.Z
 *.lz
 *.lzo
-
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
