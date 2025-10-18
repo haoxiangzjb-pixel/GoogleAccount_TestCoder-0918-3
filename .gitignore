@@ -1,52 +1,38 @@
 ```
-# Compiled and build artifacts
-*.mex*
+# Generated from file changes
+*.pyc
+*.class
 *.o
-*.obj
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.obj
 *.out
-
-# Dependencies
-*.m
-sine_wave_plot_*.m
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# System files
+*.log
+*.tmp
 .DS_Store
 Thumbs.db
-
-# Coverage reports
+.env
+.env.local
+*.env.*
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compressed files
 *.zip
 *.gz
 *.tar
