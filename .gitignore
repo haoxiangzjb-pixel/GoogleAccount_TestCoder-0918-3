@@ -1,13 +1,30 @@
 ```
-# Backup files
-*.bak
-backup_*.sh
+# Compiled and build artifacts
+*.beam
+*.app
+*.beam/
+*.app/
 
-# Temporary files
+# Dependencies
+rebar3/
+_rebuild/
+.erlang.mk/
+.deps/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# OTP releases
+_rel/
+releases/
+
+# Test coverage
+.coverage
+cover/
 ```
