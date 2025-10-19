@@ -1,13 +1,4 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Testing
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
+# Compiled and build artifacts
+*.m
 ```
