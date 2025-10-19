@@ -1,9 +1,4 @@
 ```
-# Executables
-ownership_demo_1234
-ownership_example_abcd
-
-# Rust build artifacts
-target/
-Cargo.lock
+# JSON response files
+*.json
 ```
