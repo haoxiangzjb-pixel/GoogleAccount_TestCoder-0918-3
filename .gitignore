@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.cr
+#Temp files
+*.tmp
+tmp.*
 ```
