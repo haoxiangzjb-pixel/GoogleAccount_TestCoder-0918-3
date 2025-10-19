@@ -1,8 +1,52 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# schema.graphql
-# sq77Mhag1OLm.graphql
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only GraphQL schema files (source code) were added
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+vendor/
+node_modules/
+bower_components/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Build directories
+dist/
+build/
+target/
 ```
