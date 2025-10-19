@@ -1,56 +1,84 @@
-```fsharp
-# F# specific
-*.fsx~
-*.fs~
-*.fsi~
-*.dll
-*.exe
-*.pdb
-*.opt
-*.obj
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
-
-# Build artifacts
-bin/
-obj/
-out/
-dist/
-build/
+*.obj
+*.class
+*.dll
+*.so
+*.a
+*.exe
+*.out
 
 # Dependencies
-packages/
-.nuget/
-paket-files/
-
-# Editor/IDE
-.vs/
-.vscode/
-*.userprefs
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# Logs
-*.log
-
-# Environment
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+coverage/
+htmlcov/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
 # OS generated files
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Temp files
-*.tmp
-*~
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
-
-Wait, let me reconsider this. The added files are just `.fsx` files which are F# script files and should not be ignored. Let me check if there are any build artifacts or dependency directories in the changes.
-
-Looking at the input again, only `.fsx` files were added, which are source files. No build artifacts, dependencies, or temporary files were mentioned in the changes.
-
-(empty)
