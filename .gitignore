@@ -1,4 +1,21 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Temporary files
+*.tmp
+*.ps1
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
