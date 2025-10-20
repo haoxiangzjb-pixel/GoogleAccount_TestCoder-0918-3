@@ -1,0 +1,10 @@
+test:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - npm install  # Install dependencies
+    - npm test     # Run tests
+  artifacts:
+    paths:
+      - coverage/  # Save coverage reports if generated
+    expire_in: 1 week
