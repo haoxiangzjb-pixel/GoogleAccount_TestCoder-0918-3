@@ -1,33 +1,5 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+(time_program_2019.cr is a source code file, so no .gitignore rules needed)
 
-# Logs
-*.log
+```crystal
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.coverage/
-.rspec
-.rake
-.rbenv
 ```
