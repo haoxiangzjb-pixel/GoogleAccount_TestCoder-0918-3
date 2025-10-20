@@ -1,7 +1,29 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# Erlang/OTP build artifacts
+.eunit/
+*.beam
+*.app
+*.app.src
+ebin/
+_build/
+erl_crash.dump
 
-# If this is a specific pattern for generated queries
-insert_users_query_*.sql
+# Dependencies
+rebar3/
+.rebar3/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
