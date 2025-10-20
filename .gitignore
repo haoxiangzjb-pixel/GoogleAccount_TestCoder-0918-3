@@ -1,5 +1,25 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# schema.graphql
-# vHQomfRoihKm.graphql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
