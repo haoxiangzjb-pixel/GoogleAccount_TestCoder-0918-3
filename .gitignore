@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes, as only a README markdown file was added without any build artifacts, dependencies, or temporary files.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage/
+.rspec
+.rake
+.rbenv
+```
