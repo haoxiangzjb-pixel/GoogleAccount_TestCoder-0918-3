@@ -1,6 +1,24 @@
 ```
-# PowerShell/Windows specific
-*.ps1~
-*.psd1~
-*.psm1~
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+
+# Dependencies
+.julia/
+.julia-*/
+deps/build.log
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
