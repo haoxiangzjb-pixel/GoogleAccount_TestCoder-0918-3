@@ -1,43 +1,5 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(data-service-ckij7q95.ts appears to be a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
 
-# Logs
-*.log
+```ts
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
