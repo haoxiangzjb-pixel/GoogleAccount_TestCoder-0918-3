@@ -1,47 +1,29 @@
 ```
 # Compiled and build artifacts
-*.class
-*.groovy.class
+*.pyc
+__pycache__/
 
 # Dependencies
-.gradle/
-build/
+.venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests*
-
-# System
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
 ```
