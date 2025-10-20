@@ -1,6 +1,36 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.gen
-gen-*/
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.scala_bak
+*.sc_bak
+
+# Dependencies
+target/
+lib_managed/
+project/project/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
