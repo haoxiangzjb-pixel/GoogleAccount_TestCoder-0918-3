@@ -1,28 +1,35 @@
 ```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
+*.swiftdoc
 
-# Dependencies and build directories
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Build directories
 build/
 dist/
-*.egg-info/
-.Python
+target/
+.gradle/
+.cargo/
+.pip/
 
-# Editor/IDE files
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 *.tmp
-
-# Logs
 *.log
 
 # System files
