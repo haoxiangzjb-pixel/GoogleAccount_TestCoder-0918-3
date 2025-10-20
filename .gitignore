@@ -1,31 +1,40 @@
 ```
-# Docker-related
-Dockerfile_*
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+.libs/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Environment
+.env
+.env.local
+.env.*
 
-# Build artifacts
-dist/
-build/
-target/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.jar
+*.war
+*.class
+.libs/
+.project
+.classpath
+.scala_dependencies
+.worksheet
 ```
