@@ -1,11 +1,35 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Build artifacts
+target/
+build/
+dist/
+out/
+
+# Logs
+*.log
 
 # Temp files
 *.tmp
-tmp.*/
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+.env.*
 ```
