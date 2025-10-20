@@ -1,1 +1,38 @@
-(empty)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build directories
+dist/
+build/
+*.egg-info/
+
+# Dependencies
+.venv/
+venv/
+.env/
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
