@@ -1,17 +1,48 @@
-```
-# Compiled Erlang files
-*.beam
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.out
+*.so
+*.dylib
+*.dll
 
-# Dependencies
-rebar3/
-_erl_crash.dump
+# Build artifacts
+build/
+dist/
+lib/
+deps/
 
-# Logs and temp files
-*.log
+# Package manager
+.julia/
+.JuliaFormatter.toml.bak
+
+# Temporary files
 *.tmp
+*.temp
 *.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
+
+Wait, I need to reconsider this. The only file added is `quad_eq_c5804de9d84ae1c0.jl` which appears to be a Julia source file. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list. The file changes contain only a source code file.
+
+(empty)
