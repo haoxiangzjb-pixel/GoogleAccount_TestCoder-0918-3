@@ -1,0 +1,23 @@
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@SpringBootApplication
+@RestController
+public class GWLBXtRcMB {
+
+    public static void main(String[] args) {
+        SpringApplication.run(GWLBXtRcMB.class, args);
+    }
+
+    @GetMapping("/hello")
+    public String sayHello() {
+        return "Hello from Spring Boot REST controller!";
+    }
+    
+    @GetMapping("/")
+    public String home() {
+        return "Welcome to the Spring Boot application!";
+    }
+}
