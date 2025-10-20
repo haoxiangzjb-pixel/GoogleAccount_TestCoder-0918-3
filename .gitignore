@@ -1,3 +1,15 @@
-(check_disk_usage.sh is a shell script file, which is a source code file, so no need to add to .gitignore)
+```
+# Dependencies
+node_modules/
 
-(empty)
+# Environment
+.env
+.env.local
+.env.
+
+# Logs
+*.log
+
+# Package manager
+package-lock.json
+```
