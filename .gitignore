@@ -1,12 +1,12 @@
-```bash
-# Temporary and backup scripts
-*.sh~
+```
+# Swap data files
+swap_data_*.txt
 
-# Backup files
-*~
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# Logs
+*.log
 ```
