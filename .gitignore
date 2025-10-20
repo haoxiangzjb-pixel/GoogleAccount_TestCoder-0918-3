@@ -1,1 +1,16 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.asm) without any build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled files
+*.class
+
+# Dependencies
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
