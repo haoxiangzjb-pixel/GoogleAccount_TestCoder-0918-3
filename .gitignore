@@ -1,4 +1,5 @@
-```
-# Compiled and build artifacts
-*.fs
+```bash
+# No build artifacts, dependencies, or temp files detected in changes
+# Only backup_script.sh and test_file.txt added, which appear to be source/config files
+# Therefore, no .gitignore rules are needed
 ```
