@@ -1,51 +1,29 @@
 ```
-# GraphQL artifacts
-*.graphql
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.dba
+*.dot
+*.doc
+*.xls
+*.ppt
+*.accdb
+*.mdb
+*.vsdx
+*.vsd
 
-# Cache directories
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Compiled VBA
+*.exd
+*.frx
 
-# Distribution / packaging
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-*.tmp
-*.swp
-*.swo
+# Backup files
+*.bak
+*~
+```
 
-# Environment
-.env
-.env.local
-.env.
-.envrc
+Wait, let me reconsider. The files added are `.bas` files which appear to be VBA source code files, not build artifacts. According to rule #6, if the changes contain only source files, the output should be empty.
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+```
 
-# Build artifacts
-build/
-dist/
-*.egg
-*.egg-info/
-*.so
-.libs/
-.pytest_cache/
-.mypy_cache/
 ```
