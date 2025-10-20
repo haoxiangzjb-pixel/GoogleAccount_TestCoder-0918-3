@@ -1,0 +1,17 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Generate random filename
+      set_fact:
+        random_filename: "{{ 'temp_file_' + (lookup('pipe', 'date +%s%N') | to_uuid)[:8] + '.txt' }}"
+    
+    - name: Copy file with random name
+      copy:
+        src: /workspace/source_file.txt
+        dest: "/workspace/{{ random_filename }}"
+      register: copy_result
+    
+    - name: Display new filename
+      debug:
+        msg: "File copied to: {{ copy_result.dest }}"
