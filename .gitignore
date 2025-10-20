@@ -1,22 +1,32 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.so
-*.dll
+dist/
+build/
+*.class
 *.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-*.m
-sine_wave_plot_*.m
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -26,25 +36,15 @@ sine_wave_plot_*.m
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Compressed files
 *.zip
