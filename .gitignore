@@ -1,8 +1,1 @@
-```
-# SQL files that might be generated or temporary
-*.sql
-
-# If these are build artifacts or generated files, ignore them
-6b41ca5c1615f756.sql
-query_users_over_18.sql
-```
+Nothing should be ignored based on the provided file changes. The added file 'mergeLists.hs' is a source code file that should be tracked in version control.
