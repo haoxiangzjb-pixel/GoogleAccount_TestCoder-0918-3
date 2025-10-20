@@ -1,4 +1,19 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# MATLAB specific
+*.mat
+*.fig
+*.m~
+*~
 ```
+
+Wait, let me reconsider. The added files are `.m` files which appear to be MATLAB source files. These are source code files, not build artifacts or dependencies. Following rule #6, if the changes contain only source files (like `.m` files), then no .gitignore content should be generated.
+
+(empty — output nothing)
