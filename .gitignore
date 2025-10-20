@@ -1,37 +1,74 @@
 ```
-# Temporary JavaScript files
-*.js
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# If these are build artifacts, ignore all js files
-# Otherwise, be more specific - but given the pattern, likely temp/build files
-*.js
-
-# If using Node.js, also ignore common directories
+# Dependencies
+.venv/
+venv/
 node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 dist/
 build/
-.npm/
+*.egg
 
-# Temporary files
-*.tmp
-*.temp
+# Backup files
 *~
-```
+*.bak
+*.swp
+*.swo
 
-Wait, let me reconsider. These appear to be generated JavaScript files with timestamps in the names. However, if this is a JavaScript project, we shouldn't ignore all .js files as that would exclude source code. Let me be more specific:
-
-```
-# Generated JavaScript files with timestamp patterns
-*-[0-9]*-[0-9]*.js
-
-# If using Node.js, ignore common directories
-node_modules/
-dist/
-build/
-.npm/
-
-# Temporary files
-*.tmp
-*.temp
-*~
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
