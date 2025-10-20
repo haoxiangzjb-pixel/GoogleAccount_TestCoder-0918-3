@@ -1,1 +1,23 @@
-Nothing should be ignored since only a source code file (.cs) was added.
+```
+# Compiled and build artifacts
+*.sol~
+
+# Dependencies
+node_modules/
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
