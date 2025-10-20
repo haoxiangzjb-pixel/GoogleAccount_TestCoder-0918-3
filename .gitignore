@@ -1,28 +1,3 @@
 ```
-# VBA and Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Environment and config
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
+# CI/CD workflows are already in .github/workflows/ - no need to ignore
 ```
