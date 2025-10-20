@@ -1,1 +1,29 @@
-Nothing should be ignored in this case, as only a PHP source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled files
+*.hi
+*.o
+
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Editors
+.vim/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, let me reconsider. The added files are just `.hs` (Haskell source files), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
+
+```
+
+```
