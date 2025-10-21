@@ -1,29 +1,4 @@
-```
-# Environment and config
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts and dependencies
-dist/
-build/
-target/
-node_modules/
-.venv/
-venv/
-__pycache__/
+#Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -33,20 +8,10 @@ __pycache__/
 *.so
 *.a
 *.out
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# IDE specific
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Compressed files
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -70,8 +35,28 @@ htmlcov/
 *.tar.xz
 *.tar.zst
 
-# Test and cache directories
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
 .mypy_cache/
 .pytest_cache/
+target/
 .gradle/
-```
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
