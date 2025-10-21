@@ -1,18 +1,65 @@
-```
-# PowerShell script files (if temporary/intermediate)
-*.ps1
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies and package folders
+node_modules/
+.venv/
+venv/
+julia-*/
+zig*/
+target/
+.gradle/
+build/
+dist/
+lib/
 
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
-```
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment and config files
+.env
+.env.local
+*.env.*
+*.env.*
+
+# System and temporary files
+.DS_Store
+Thumbs.db
+
+# Build and compilation output directories
+*.zon
+*.dat
