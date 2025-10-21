@@ -1,19 +1,62 @@
-```
-# Compiled files
-*.mex*
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
+*.exe
 *.dll
 *.so
 *.a
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# MATLAB specific
-*.mat
-*.fig
-*.m~
-*~
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-Wait, let me reconsider. The added files are `.m` files which appear to be MATLAB source files. These are source code files, not build artifacts or dependencies. Following rule #6, if the changes contain only source files (like `.m` files), then no .gitignore content should be generated.
+#Editors and IDEs
+.vscode/
+.idea/
 
-(empty — output nothing)
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
