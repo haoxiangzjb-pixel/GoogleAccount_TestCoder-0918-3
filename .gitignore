@@ -1,49 +1,17 @@
-```
-# TypeScript/JavaScript project
-node_modules/
-
-# Logs and temp files
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build outputs
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests.xml
-.pytest_cache/
-.mypy_cache/
-
-# Compressed files
+*.swo
 *.zip
 *.gz
 *.tar
@@ -67,7 +35,32 @@ pip-delete-this-directory.txt
 *.tar.xz
 *.tar.zst
 
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
+
 # System files
 .DS_Store
 Thumbs.db
-```
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
