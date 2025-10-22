@@ -1,4 +1,32 @@
 ```
-# Compiled and build artifacts
-*.v
+#Database files
+*.db
+
+#Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+lib/python*/
+local/lib/python*/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
+.idea/
 ```
