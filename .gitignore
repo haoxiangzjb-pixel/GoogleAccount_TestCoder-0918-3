@@ -1,25 +1,20 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Julia source files
+*.jl
+
+# Compiled binaries
 *.o
-*.obj
-*.exe
-*.dll
 *.so
-*.a
-*.out
+*.dylib
+*.dll
+*.exe
+
+# Build directories
+build/
+dist/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+.julia/
+deps/
 
 # Logs and temp files
 *.log
@@ -27,23 +22,18 @@ target/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
@@ -68,4 +58,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
