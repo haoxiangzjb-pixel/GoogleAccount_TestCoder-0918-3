@@ -1,48 +1,28 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.out
-*.so
-*.dylib
-*.dll
-
-# Build artifacts
-build/
+```plaintext
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
 dist/
-lib/
-deps/
-
-# Package manager
-.julia/
-.JuliaFormatter.toml.bak
-
-# Temporary files
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
 *.tmp
-*.temp
 *.swp
 *.swo
-
-# Logs
-*.log
-
+*.log.*
 # Environment
 .env
 .env.local
 .env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# Original rules preserved
+*.log
 ```
-
-Wait, I need to reconsider this. The only file added is `quad_eq_c5804de9d84ae1c0.jl` which appears to be a Julia source file. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list. The file changes contain only a source code file.
-
-(empty)
