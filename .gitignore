@@ -1,11 +1,19 @@
-```
-# Swap result files
-swap_result_*.txt
-
-# Temporary files
-*.tmp
-*.temp
-
+# Haskell compiled files
+*.hi
+*.o
+# Build artifacts
+dist/
+build/
+# Dependencies
+.stack-work/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 # Logs
 *.log
-```
+# Environment
+.env
+.env.local
+.env.*
