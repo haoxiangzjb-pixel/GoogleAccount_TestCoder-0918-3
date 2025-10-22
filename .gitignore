@@ -1,11 +1,2 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-
-# Temp files
-*.tmp
-tmp.*/
-```
+# MATLAB files
+*.m~
