@@ -1,2 +1,0 @@
-Value A: 20
-Value B: 10

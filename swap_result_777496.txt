@@ -1,2 +1,0 @@
-Value A: World
-Value B: Hello
