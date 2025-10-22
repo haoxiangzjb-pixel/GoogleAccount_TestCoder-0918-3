@@ -1,5 +1,40 @@
-(data-service-ckij7q95.ts appears to be a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 
-```ts
+# IDE
+.vscode/
+.idea/
 
-```
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+coverage/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Dependencies
+venv/
+.venv/
+node_modules/
+target/
+.gradle/
