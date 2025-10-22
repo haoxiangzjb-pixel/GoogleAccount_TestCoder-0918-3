@@ -1,59 +1,19 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
+# Visual Basic Macros
+*.vba
+*.bak
+*.tmp
 # Logs and temp files
 *.log
-*.tmp
-*.swp
-*.swo
-
 # Editors
 .vscode/
 .idea/
-
+# Environment
+.env
+.env.local
+.env.
 # System files
 .DS_Store
 Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
 # Compressed files
 *.zip
 *.gz
@@ -77,16 +37,3 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# MyPy
-.mypy_cache/
-.pytest_cache/
-
-# Vue specific
-*.vue.*
-
-# General temp/cache
-.cache/
-.temp/
-tmp/
-```
