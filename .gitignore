@@ -1,50 +1,28 @@
-```
-# Temporary files
-*.tmp
-*.temp
-temp_*
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Python
-__pycache__/
+```gitignore
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build artifacts
+pycache/
+*.o
+*.obj
 dist/
 build/
-*.out
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.mypy_cache/
-.pytest_cache/
-
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log.*
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
 # Compressed files
 *.zip
 *.gz
