@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'login-form-8a2b4e.vue' is a source code file that should be tracked in version control.
+```
+# Shell scripts
+*.sh
+```
