@@ -1,7 +1,2 @@
-```
-# XML files that might be generated/config files
-*.xml
-
-# If these are build artifacts or generated config files, ignore them
-509bc8bad12828e7.xml
-```
+vm_resource_$(date
+vm_resource_1761141018640236184.tf
