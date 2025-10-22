@@ -1,18 +1,2 @@
 ```
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Test files
-*.test.js
-
-# Package manager
-package-lock.json
 ```
