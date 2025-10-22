@@ -1,39 +1,3 @@
 ```
-# Compiled files
-*.m
-*.o
-*.obj
-*.out
 
-# Dependencies
-.julia/
-julia-*/
-.zig-cache/
-zig-cache/
-zig-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
