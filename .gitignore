@@ -1,30 +1,4 @@
-```
-# SQL dump files
-*.sql
-
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts and dependencies (if any)
-node_modules/
-__pycache__/
+#Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -34,15 +8,55 @@ __pycache__/
 *.so
 *.a
 *.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 dist/
 build/
 target/
-.venv/
-venv/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
-.coverage
 coverage/
 htmlcov/
+.coverage
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig*/
 .gradle/
-```
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
