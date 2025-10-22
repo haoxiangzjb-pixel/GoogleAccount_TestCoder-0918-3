@@ -1,42 +1,52 @@
-```
-# Environment files
+# VBA Macros
+*.vba
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+lib/python*/
+local/lib/python*/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 
 # Build artifacts
-*.o
-*.obj
+dist/
+build/
 *.exe
 *.dll
 *.so
+*.dylib
 *.a
+*.o
+*.obj
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# Logs
+coverage/
+htmlcov/
+*.coverage
 
 # Compressed files
 *.zip
@@ -61,4 +71,3 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
