@@ -1,1 +1,2 @@
-Nothing should be ignored since the only added file is `hello.adb` which appears to be a source code file (Ada programming language). No build artifacts, dependencies, or temporary files are present in the changes.
+```
+```
