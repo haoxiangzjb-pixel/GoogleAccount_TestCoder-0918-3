@@ -1,25 +1,16 @@
-```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-*~
-```
-Wait, let me reconsider. The files added are `.m` files which are MATLAB source files, not build artifacts. Looking at the rules again:
-
-- Only ignore build artifacts, dependencies, temp files, etc.
-- Do NOT ignore source code files like `.m` files
-- The `.m` files are source code, so they should not be ignored
-
-Since only source files (`.m`) were added and no build artifacts, dependencies, or temp files are present, the output should be empty.
-
-(empty - output nothing)
+# Frontend files
+*.jsx
+*.js
+*.ts
+*.tsx
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Environment
+.env
+.env.local
+.env.*
