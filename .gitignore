@@ -1,38 +1,26 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+# Solidity contract files
+*.sol~
 
-# Configuration files (if they follow common patterns)
-*.ini
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# IDE and editor
 .vscode/
 .idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-```
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.env
+.env.local
+.env.*
