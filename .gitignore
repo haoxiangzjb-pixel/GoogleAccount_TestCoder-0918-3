@@ -1,12 +1,2 @@
 ```
-# Script files
-*.sh
-
-# Temporary and backup files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
 ```
