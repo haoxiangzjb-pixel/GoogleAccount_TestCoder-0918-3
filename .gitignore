@@ -1,8 +1,12 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Shell scripts
+*.sh
+*.ps1
 
-# Temporary/filtered files
-*filtered_data_*.py
-```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
