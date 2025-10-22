@@ -1,23 +1,2 @@
-```bash
-# Temporary and script files
-*.sh.swp
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+```
 ```
