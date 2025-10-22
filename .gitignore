@@ -1,6 +1,11 @@
-```
-*.txt
+# Rust build artifacts
+target/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
-```
+
+# Editors
+.vscode/
+.idea/
