@@ -30,21 +30,23 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+dist/
+build/
+target/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-dist/
-build/
-target/
+julia-*/
+zig*/
 .gradle/
-.julia/
-.julia-*/
-.zig/
-.julia/
-.julia-*/
 
 # Editors and IDEs
 .vscode/
@@ -58,15 +60,3 @@ target/
 .env
 .env.local
 .env.*
-
-# Test and coverage
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-.pytest_cache/
-
-# System files
-.DS_Store
-Thumbs.db
