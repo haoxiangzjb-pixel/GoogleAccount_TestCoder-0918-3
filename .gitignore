@@ -38,10 +38,10 @@ venv/
 __pycache__/
 dist/
 build/
-target/
-.gradle/
 .mypy_cache/
 .pytest_cache/
+target/
+.gradle/
 
 # Editors and IDEs
 .vscode/
@@ -51,9 +51,7 @@ target/
 *.log
 *.tmp
 
-# System and environment files
-.DS_Store
-Thumbs.db
+# Environment files
 .env
 .env.local
 .env.*
