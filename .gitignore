@@ -42,8 +42,6 @@ build/
 .pytest_cache/
 target/
 .gradle/
-julia-*/
-zig*/
 
 # Editors and IDEs
 .vscode/
@@ -58,11 +56,10 @@ zig*/
 .env.local
 .env.*
 
-# Coverage and test output
+# Coverage and test reports
 coverage/
 htmlcov/
 .coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Solidity files (if they are generated or temporary)
+*.sol
