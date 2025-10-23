@@ -1,13 +1,11 @@
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Testing
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-```
+node_modules/
+package-lock.json
+*.log
+*.tmp
+*.swp
+*.swo
+.env
+.env.local
+.env.
+.vscode/
+.idea/
