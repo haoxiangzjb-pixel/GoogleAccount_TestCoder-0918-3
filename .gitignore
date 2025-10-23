@@ -1,16 +1,21 @@
-```
-# Zig installation directories
-zig-install/
-zig-linux-x86_64-0.13.0/
-
-# Compressed archives
-*.tar.xz
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
 *.tgz
 *.bz2
 *.xz
+*.7z
+*.rar
 *.zst
 *.lz4
 *.lzh
@@ -21,5 +26,39 @@ zig-linux-x86_64-0.13.0/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.*
+.env.local
+.DS_Store
+Thumbs.db
 
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+julia-*/
+zig*/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
