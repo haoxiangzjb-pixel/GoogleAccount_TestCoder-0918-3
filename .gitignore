@@ -1,16 +1,16 @@
-```rust
+```
 # Compiled and build artifacts
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
+*.ali
 *.out
 
 # Dependencies
-target/
-Cargo.lock
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
 
 # Logs and temp files
 *.log
@@ -21,8 +21,7 @@ Cargo.lock
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Ada-specific build artifacts
+obj/
+exec/
 ```
