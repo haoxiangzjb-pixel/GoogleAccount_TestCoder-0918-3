@@ -1,29 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-pip-log.txt
-pipenv/
-.Python
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*~
+```xml
+# XML build artifacts
+*.xml
+!app-config.xml
 ```
