@@ -1,25 +1,30 @@
 ```
-# Database files
-*.sql
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+obj/
+*.so
+*.dll
+*.exe
+*.out
 
-# Environment
-.env
-.env.local
-.env.*
+# Dependencies
+lib/
+*.lib
+*.a
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Generated files
+*.bin
+*.dat
+*.out
 ```
