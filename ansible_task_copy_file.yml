@@ -1,0 +1,9 @@
+---
+- name: Copy a file
+  hosts: localhost
+  tasks:
+    - name: Copy file from source to destination
+      copy:
+        src: /workspace/first.txt
+        dest: /workspace/copied_first.txt
+        mode: '0644'
