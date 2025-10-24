@@ -1,7 +1,3 @@
-```
-# Temporary and backup scripts
-*.sh~
+```go
 
-# Backup files
-*~
 ```
