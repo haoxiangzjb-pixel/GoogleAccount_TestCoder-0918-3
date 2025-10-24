@@ -1,3 +1,41 @@
-(restart_service.yml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-(empty - no output)
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider this. The added files are just Python source files (`0fwhys5tow.py`, `mysql_select_script.py`), which are source code and should not trigger any ignores. There are no build artifacts, dependencies, or temporary files in the changes.
+
+(empty)
