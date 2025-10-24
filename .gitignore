@@ -1,3 +1,21 @@
-(date-formatter.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Test files
+test_*.js
 
-(empty - output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+```
