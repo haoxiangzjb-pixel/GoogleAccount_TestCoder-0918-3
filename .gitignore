@@ -1,1 +1,48 @@
-Nothing should be ignored based on the provided file changes. The added files (`flask_json_route.py` and `nvs5qb0sat.py`) are Python source code files, which should not be ignored.
+```crystal
+# Compiled files
+*.so
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+
+# Crystal specific
+.crystal/
+.sass-cache/
+.DS_Store
+Thumbs.db
+```
