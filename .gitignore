@@ -1,15 +1,5 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp.*
+(rexjf87nj6.py is a source file, so no .gitignore rules needed)
 
-#Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+```python
 
-#Logs
-*.log
 ```
