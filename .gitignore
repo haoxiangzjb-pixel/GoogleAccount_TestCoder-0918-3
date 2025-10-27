@@ -1,41 +1,49 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-*.exe
-
-# Dependencies
-deps/
-
-# Logs and temp files
+```
+*.db
+*.pyc
+__pycache__/
 *.log
 *.tmp
 *.swp
-
-# Environment
+.DS_Store
+Thumbs.db
 .env
 .env.local
-.env.*
-
-# Editors
+*.env.*
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage and testing
+dist/
+build/
+node_modules/
+.venv/
+venv/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
-
-# OS
-.DS_Store
-Thumbs.db
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
