@@ -1,4 +1,38 @@
 ```
-# Configuration files
-*.toml
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.info
+.coverage/
+.julia/
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
 ```
