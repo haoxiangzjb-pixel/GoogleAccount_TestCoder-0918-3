@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.r
+# VBA files - assuming these are source files, not ignoring them
+# random_name.txt - appears to be a data file, not ignoring it
+
+# No build artifacts, dependencies, or temporary files detected in changes
+# Only source files (.vba) and data file (.txt) present
 ```
