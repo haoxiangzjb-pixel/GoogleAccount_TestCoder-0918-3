@@ -1,42 +1,18 @@
 ```
-# Temporary and generated scripts
-*_check_*.sh
-*_memory_*.sh
-
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+rebar3/
+erl_crash.dump
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.pyc
-
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
 ```
