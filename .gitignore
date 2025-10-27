@@ -1,12 +1,13 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
+*.class
 *.exe
 *.dll
 *.so
@@ -14,9 +15,17 @@
 *.out
 
 # Dependencies
-vendor/
+.venv/
+venv/
 node_modules/
-bower_components/
+.julia/
+.zig/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+coverage/
+htmlcov/
+*.coverage
 
 # Logs and temp files
 *.log
@@ -27,7 +36,7 @@ bower_components/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -38,15 +47,4 @@ bower_components/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Build directories
-dist/
-build/
-target/
 ```
