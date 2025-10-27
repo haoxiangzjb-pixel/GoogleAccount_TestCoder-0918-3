@@ -1,5 +1,3 @@
 ```
-# VBA files are source code - not ignoring them
-# Only ignoring common build artifacts, dependencies, and temp files if present
-# Since only .vba files are in the changes, no additional ignores needed
+*.html
 ```
