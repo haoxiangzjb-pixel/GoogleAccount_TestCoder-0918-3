@@ -1,13 +1,37 @@
 ```
-# Python
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
+__pycache__/
+*.o
+*.obj
+*.cmx
+*.cmi
+*.cmt
+*.cmti
+*.annot
+*.exe
+*.out
 
-# Testing
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
+# Dependencies
+.opam/
+_dbuild/
+_build/
+*.install
+*.opam
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OCaml-specific
+*.native
+*.byte
+dune-
 ```
