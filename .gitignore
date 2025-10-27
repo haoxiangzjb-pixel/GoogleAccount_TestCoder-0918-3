@@ -1,32 +1,53 @@
 ```
-#Database files
-*.db
-
-#Python cache
-__pycache__/
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 *.pyc
+__pycache__/
 *.pyo
 *.pyd
-.Python
-lib/python*/
-local/lib/python*/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+*.so
+*.dll
+*.exe
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-#Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 .env.*
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.dist-info/
 
-#Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build directories
+build/
+dist/
 ```
