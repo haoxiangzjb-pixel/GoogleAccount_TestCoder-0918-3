@@ -1,16 +1,13 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 
 # Dependencies
-node_modules/
 .venv/
 venv/
-__pycache__/
-*.pyc
 
 # Logs and temp files
 *.log
@@ -25,39 +22,4 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-
-# Build systems
-build/
-dist/
-target/
-.gradle/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
 ```
