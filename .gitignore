@@ -1,1 +1,12 @@
-.create_user_mutation.graphql
+```toml
+# Configuration files that might contain sensitive data
+*.toml
+!app_config.toml
+!XBdKJKXAOuWcynSe.toml
+```
+
+Wait, I need to reconsider this. The files being added are `.toml` configuration files, which are source/config files, not build artifacts or temporary files. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+The added files `XBdKJKXAOu.toml` and `app_config.toml` are configuration files, which are source/config files.
+
+(empty - output nothing)
