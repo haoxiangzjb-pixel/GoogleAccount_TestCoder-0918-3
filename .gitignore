@@ -1,21 +1,17 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# System files
+Thumbs.db
+.DS_Store
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -24,8 +20,7 @@ node_modules/
 .vscode/
 .idea/
 
-# Distribution and build directories
-dist/
-build/
-target/
+# PowerShell
+*.ps1~
+*.psc1~
 ```
