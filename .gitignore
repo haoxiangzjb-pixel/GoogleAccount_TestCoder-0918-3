@@ -1,1 +1,36 @@
-Nothing should be ignored in this case. The added files are Python source code files (.py), which are not build artifacts, dependencies, or temporary files. They are legitimate source code files that should be tracked in the repository.
+```gitignore
+# PowerShell related
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+*.diagspec
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temp files
+*.tmp
+*.temp
+*.cache
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+```
