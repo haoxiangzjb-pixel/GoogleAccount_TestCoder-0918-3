@@ -1,1 +1,16 @@
-(todo_list_2025.md is a markdown file, which is a source/config file, so nothing should be ignored)
+```
+# Temporary files
+*.tmp
+tmp.*.R
+
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
+```
+Wait, let me reconsider. The tmp file appears to be a temporary R file, but scatter_plot.R is a source file. Since we have both source files and a temporary file, I should only ignore the temporary pattern:
+
+```
+# Temporary files
+tmp.*.R
+```
