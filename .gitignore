@@ -1,28 +1,19 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-.julia-*/
-deps/
-test/
-docs/build/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
 
-# Editors
-.jl.bak
-.jl.swp
-*.jl~
-
-# Coverage and testing
-coverage/
-test/
+# Environment files
+.env
+.env.local
+*.env.*
 ```
