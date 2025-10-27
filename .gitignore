@@ -1,26 +1,33 @@
 ```
-# Gradle
-.gradle/
-build/
-dist/
+# PowerShell session files
+*.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Dependencies
 node_modules/
 .venv/
 venv/
 __pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
 .mypy_cache/
-target/
-.cargo/
-.go-mod/
-.npm/
-.yarn/
+.pytest_cache/
 
-# Compiled files
-*.class
+# Build artifacts
+dist/
+build/
+target/
 *.o
 *.obj
 *.exe
@@ -28,35 +35,8 @@ target/
 *.so
 *.a
 *.out
-*.pyc
-*.pyo
-*.jar
-*.war
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
 
-# Logs
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```
