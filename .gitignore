@@ -1,37 +1,25 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.beam
+*.app
+*.o
+*.obj
 
 # Dependencies
-.venv/
-venv/
+rebar3/
+.erlang.cookie
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Build directories
-dist/
-build/
-target/
+# OTP/Erlang specific
+ebin/
+include/
+priv/
 ```
