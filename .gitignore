@@ -1,39 +1,26 @@
 ```
-# Generated TypeScript/JavaScript project ignores
-*.js
-*.ts
-*.tsx
-*.jsx
-
-# Build artifacts
-dist/
-build/
-out/
-lib/
+# Zig build artifacts
+zig-cache/
+*.zig-cache
+*.o
+*.obj
+*.exe
+*.out
 
 # Dependencies
-node_modules/
+zig-*/
 
-# IDE/Editor files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Temporary files
-*.tmp
-*.temp
 ```
