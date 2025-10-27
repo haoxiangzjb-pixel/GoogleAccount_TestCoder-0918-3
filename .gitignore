@@ -1,5 +1,7 @@
-(car_class_1234.dart is a source file, and there are no build artifacts, dependencies, or temp files in the changes, so no .gitignore rules are needed)
+```
+# Zig installation directory
+zig-install/
 
-```dart
-
+# Compressed Zig installation
+zig.tar.xz
 ```
