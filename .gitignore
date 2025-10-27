@@ -1,11 +1,10 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Backup directories
+backups/
 
-# Temporary files
-*.tmp
-*.temp
+# Temporary shell scripts
+*.sh
 
-# Logs
-*.log
+# Test directories
+test_dir/
 ```
