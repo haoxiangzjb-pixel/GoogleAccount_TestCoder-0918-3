@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-dist/
-build/
-# Dependencies
-node_modules/
-# Editors
-.vscode/
-.idea/
-# Temp files
-*.tmp
-*.swp
-```
+Nothing should be ignored based on the provided file changes. The added file 'RandomController.cs' is a source code file that should be tracked in version control.
