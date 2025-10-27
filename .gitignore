@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes, as only a README markdown file was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+max_array_finder
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
