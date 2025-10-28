@@ -1,32 +1,22 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.exs
-*.beam
-_ebuild/
-ebin/
-_build/
-
-# Dependencies
-deps/
-lib/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# PowerShell session files
+*.ps1
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# OS specific
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
