@@ -1,18 +1,3 @@
-```
-# PowerShell script related
-*.ps1
+(todo_list_8260.jsx is a source file, so no .gitignore content needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty — output nothing)
