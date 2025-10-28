@@ -1,41 +1,51 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
 # Dependencies
-venv/
+node_modules/
 .venv/
+venv/
 __pycache__/
+.mypy_cache/
+.pytest_cache/
+pipenv/
+poetry.lock
+
+# Build artifacts
+dist/
+build/
 *.pyc
 *.pyo
 *.pyd
+*.so
+*.egg-info/
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.a
+*.lib
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
+logs/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+.envrc
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# Build directories
-build/
-dist/
-target/
-*.class
+# OS
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
