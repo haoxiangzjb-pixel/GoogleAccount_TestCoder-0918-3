@@ -1,26 +1,21 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+*.php~
 
-# Assembly related
-*.asm
-
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
 
-# Editors
-.vscode/
-.idea/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Backup files
+*~
+.#*
 ```
