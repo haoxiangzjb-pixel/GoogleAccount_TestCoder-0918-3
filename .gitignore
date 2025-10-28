@@ -1,12 +1,24 @@
 ```
 # Compiled and build artifacts
-*.html
+*.jl.c
+*.jl.so
+*.o
+*.obj
+
+# Dependencies
+.julia/
+.julia_packages/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
