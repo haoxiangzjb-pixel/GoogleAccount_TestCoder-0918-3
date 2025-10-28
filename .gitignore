@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file `ansible_copy_task.yml` is a source/config file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.ali
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+```
