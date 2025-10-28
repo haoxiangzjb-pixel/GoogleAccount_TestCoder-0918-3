@@ -1,4 +1,14 @@
 ```
-# Compiled and build artifacts
-*.v
+# Process output files
+*.txt
+processes_*.txt
+
+# PowerShell and shell scripts temp files
+*.tmp
+*.log
+
+# Environment and config
+.env
+.env.local
+*.env.*
 ```
