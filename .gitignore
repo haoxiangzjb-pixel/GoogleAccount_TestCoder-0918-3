@@ -1,4 +1,9 @@
 ```
-# Compiled and build artifacts
-*.ex
+# VBA files
+*.vba
+
+# Backup and temporary VBA files
+*.bak
+*.tmp
+*.~*
 ```
