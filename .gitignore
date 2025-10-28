@@ -1,11 +1,4 @@
-node_modules/
-package-lock.json
-*.log
-*.tmp
-*.swp
-*.swo
-.env
-.env.local
-.env.
-.vscode/
-.idea/
+```
+# Compiled files
+*.class
+```
