@@ -1,35 +1,30 @@
 ```
-# Compiled Java files
-*.class
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# IDE
-.idea/
-.vscode/
-*.iml
-*.ipr
-*.iws
-
-# Build artifacts
-target/
-build/
-dist/
-out/
+# Environment
+.venv/
+venv/
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
 
-# Temp files
+# Temporary files
 *.tmp
 *.swp
-*~
 
-# Environment
-.env
-.env.local
-.env.*
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
 ```
