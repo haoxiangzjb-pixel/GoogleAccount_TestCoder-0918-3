@@ -1,3 +1,41 @@
-(button-shadow-style.css is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+*.out
+*.bin
+*.obj
+*.o
 
-(empty — output nothing)
+# Simulation and synthesis outputs
+sim/
+sim_*/
+syn/
+syn_*/
+work/
+work-*/
+
+# Tool-specific files
+*.pb
+*.jou
+*.log
+*.str
+*.dly
+*.sdf
+*.vstf
+*.wdb
+*.wlf
+*.dsn
+*.bak
+*~
+
+# Backup files
+*.bak
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+```
