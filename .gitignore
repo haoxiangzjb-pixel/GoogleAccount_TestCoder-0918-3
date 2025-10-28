@@ -1,1 +1,21 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.cpp) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Package lock
+package-lock.json
+```
