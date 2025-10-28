@@ -1,1 +1,67 @@
-(fs)
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.fsx~
+*.fs~
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+
+# Build output
+bin/
+obj/
+out/
+build/
+target/
+
+# Dependencies
+packages/
+node_modules/
+.paket/
+ paket-files/
+
+# IDE files
+.vs/
+.vscode/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Testing
+TestResults/
+coverage/
+htmlcov/
+.coverage
+.nyc_output/
+
+# Temporary files
+*.swp
+*.swo
+*~
+```
