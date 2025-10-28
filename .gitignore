@@ -1,29 +1,28 @@
 ```
-# Compiled files
-*.hi
-*.o
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.boot
+*.rel
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+rebar3/
+.erlang.cookie
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
-.vim/
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
-```
-
-Wait, let me reconsider. The added files are just `.hs` (Haskell source files), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
-
-```
-
+# Elixir/Erlang specific
+_ebuild/
+ebin/
+erl_crash.dump
 ```
