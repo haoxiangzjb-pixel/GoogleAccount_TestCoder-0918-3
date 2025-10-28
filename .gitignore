@@ -1,10 +1,1 @@
-# Build artifacts
-*.xml
-
-# Logs and temp files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+Nothing needs to be added to .gitignore for this change list. The file `form_12345.html` is a source file that should be tracked in version control.
