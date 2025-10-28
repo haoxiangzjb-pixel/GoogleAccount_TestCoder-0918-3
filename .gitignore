@@ -1,17 +1,28 @@
-#Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.log
+```
+# Examples and temporary files
 *.tmp
-*.swp
-*.swo
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -34,27 +45,8 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-#Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.gradle/
-.julia/
-.julia-*/
-.julia-*/.*
-.julia-*/.*
-#Editors and IDEs
-.vscode/
-.idea/
-#Environment files
-.env
-.env.local
-.env.*
-#Caches and temporary directories
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```
