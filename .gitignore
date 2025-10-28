@@ -1,5 +1,1 @@
-(useCounter.jsx is a source file, so no .gitignore rules needed)
-
-```gitignore
-
-```
+Nothing to output - the added file 'HelloScala.scala' is a source code file and should not be ignored.
