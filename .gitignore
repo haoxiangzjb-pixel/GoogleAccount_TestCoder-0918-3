@@ -1,1 +1,5 @@
-(random_numbers_1761655113.go is a source file, no build artifacts or dependencies detected)
+```
+# Configuration files
+*.yml
+*.yaml
+```
