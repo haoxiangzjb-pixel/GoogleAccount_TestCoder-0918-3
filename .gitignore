@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file 'KW51S2heo22p.toml' is a source/config file and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
