@@ -1,13 +1,16 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
 *.o
 *.obj
+*.ali
+*.o.adb
+*.o.ads
 
 # Dependencies
-rebar3/
-.erlang.cookie
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
 *.log
@@ -18,8 +21,14 @@ rebar3/
 .vscode/
 .idea/
 
-# OTP/Erlang specific
-ebin/
-include/
-priv/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
 ```
