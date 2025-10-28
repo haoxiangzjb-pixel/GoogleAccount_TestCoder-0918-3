@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing needs to be added to .gitignore for these changes. The files `disk_check.sh` and `k5245VMep0.sh` are shell script files that appear to be source code, not build artifacts or temporary files that should be ignored.
