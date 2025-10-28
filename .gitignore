@@ -1,8 +1,4 @@
-# Generated from file changes
-
-# Source files (no need to ignore)
-# No build artifacts, dependencies, or temp files detected in changes
-# All added files are likely source/config files
-
-# Original .gitignore content preserved (if any)
-*.log
+```
+# Compiled and build artifacts
+*.pp
+```
