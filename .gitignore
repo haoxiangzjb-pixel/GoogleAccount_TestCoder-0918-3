@@ -1,19 +1,15 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.css.map
+*.min.css
+*.bundle.css
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Cache directories
+.cache/
+.node_cache/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
@@ -23,9 +19,18 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Distribution and build directories
+# Dependencies
+node_modules/
+bower_components/
+
+# Build outputs
 dist/
 build/
+coverage/
 target/
+.DS_Store
+Thumbs.db
 ```
