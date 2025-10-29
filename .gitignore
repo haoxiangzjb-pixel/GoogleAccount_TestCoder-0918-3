@@ -1,10 +1,4 @@
-# Build artifacts
-*.xml
-
-# Logs and temp files
+```
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+tmp.*
+```
