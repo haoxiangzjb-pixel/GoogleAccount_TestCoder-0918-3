@@ -1,10 +1,41 @@
 ```
-# PowerShell temporary files
-*.ps1~
-*~
-# Temporary files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+*.js.map
+*.min.js
+*.bundle.js
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
-# Generated files
-user_info_*.ps1
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+*.tar.gz
+*.zip
+*.gz
 ```
