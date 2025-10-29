@@ -1,5 +1,6 @@
-(random_user_profile_dbf888857727f3e1.ts and user-profile.component.ts are source code files, so no .gitignore rules needed)
-
-```ts
-
+```
+# Compiled files
+*.class
+# Temp files
+*.tmp
 ```
