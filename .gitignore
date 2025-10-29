@@ -1,0 +1,32 @@
+```
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+build/
+*.dart.js
+*.dart.js.map
+*.uncheck
+*.uncheck.lock
+
+# Dependencies
+pubspec.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
