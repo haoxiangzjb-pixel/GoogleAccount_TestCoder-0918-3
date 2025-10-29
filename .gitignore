@@ -1,20 +1,13 @@
 ```
-# Puppet-related ignores
-*.pp.bak
-*.pp~
-*.rb.bak
-*.rb~
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
 *.o
 *.obj
-*.exe
-*.dll
+*.class
+*.pyc
+__pycache__/
 *.so
-*.a
+*.dll
+*.exe
 *.out
 
 # Dependencies
@@ -25,11 +18,16 @@ venv/
 .env.local
 .env.*
 
+# Build directories
+dist/
+build/
+target/
+*.app
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -43,12 +41,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
 
 # Compressed files
 *.zip
