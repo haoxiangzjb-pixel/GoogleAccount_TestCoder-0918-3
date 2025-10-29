@@ -1,59 +1,24 @@
 ```
-# TypeScript build artifacts
-*.tsbuildinfo
-*.js.map
-*.ts.map
+# Compiled and build artifacts
+*.go~
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-nosetests.xml
-.pytest_cache/
-
-# Build directories
-dist/
-build/
-target/
-out/
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
