@@ -1,156 +1,1491 @@
-#Compiled and build artifacts
-*.pyc
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.war
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
+# Zig build artifacts and tools
+zig-*/
+**/zig-cache/
+**/zig-out/
 
-#Dependencies and package folders
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.julia/
-.julia-*/
-.julia-v*/
-.julia-*
-.julia-cache/
-.julia-cache/*
-.julia-*/cache/
-.julia-*/build/
-.julia-*/deps/
-.julia-*/src/
-.julia-*/test/
-.julia-*/docs/
-.julia-*/examples/
-.julia-*/scripts/
-.julia-*/bin/
-.julia-*/lib/
-.julia-*/include/
-.julia-*/share/
-.julia-*/etc/
-.julia-*/var/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache/
-.julia-*/tmp/
-.julia-*/log/
-.julia-*/data/
-.julia-*/cache......
+# Dependencies
+**/node_modules/
+**/venv/
+**/env/
+**/.env
+
+# Build artifacts
+**/build/
+**/dist/
+**/target/
+**/out/
+
+# Logs
+*.log
+
+# Editor/IDE
+**/.vscode/
+**/.idea/
+**/*.swp
+**/*.swo
+
+# OS generated
+**/.DS_Store
+**/Thumbs.db
+
+# Environment files
+**/.env
+**/.env.local
+**/*.env.*
+
+# Coverage reports
+**/coverage/
+**/htmlcov/
+**/.coverage
+
+# Compiled files
+**/*.pyc
+**/__pycache__/
+**/*.o
+**/*.obj
+**/*.exe
+**/*.dll
+**/*.so
+**/*.a
+**/*.out
+
+# Compressed files
+**/*.zip
+**/*.gz
+**/*.tar
+**/*.tgz
+**/*.bz2
+**/*.xz
+**/*.7z
+**/*.rar
+**/*.zst
+**/*.lz4
+**/*.lzh
+**/*.cab
+**/*.arj
+**/*.rpm
+**/*.deb
+**/*.Z
+**/*.lz
+**/*.lzo
+**/*.tar.gz
+**/*.tar.bz2
+**/*.tar.xz
+**/*.tar.zst
+
+# Python specific
+**/.mypy_cache/
+**/.pytest_cache/
+**/.tox/
+**/*.egg-info/
+
+# Java specific
+**/gradle/
+**/.gradle/
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+
+# C/C++ specific
+**/cmake-build-*/
+**/*.a
+**/*.so
+**/*.dylib
+**/*.dll
+**/*.lib
+
+# Go specific
+**/vendor/
+**/bin/
+
+# Rust specific
+**/Cargo.lock
+**/target/
+
+# Node.js specific
+**/package-lock.json
+**/yarn.lock
+**/node_modules/
+
+# Ruby specific
+**/Gemfile.lock
+**/vendor/bundle/
+
+# PHP specific
+**/composer.lock
+**/vendor/
+
+# .NET specific
+**/bin/
+**/obj/
+**/*.sln
+**/*.csproj.user
+
+# Elixir specific
+**/_build/
+**/mix.lock
+
+# Julia specific
+**/Manifest.toml
+**/.julia/
+
+# Dart specific
+**/.dart_tool/
+**/pubspec.lock
+
+# Haskell specific
+**/dist-newstyle/
+**/cabal.project.freeze
+
+# Nim specific
+**/nimcache/
+
+# OCaml specific
+**/_build/
+**/dune-project
+
+# Scala specific
+**/project/target/
+**/target/
+
+# Swift specific
+**/.build/
+**/*.xcodeproj/
+
+# Terraform specific
+**/.terraform/
+**/terraform.tfstate*
+
+# Ansible specific
+**/.vault_pass*
+
+# Docker specific
+**/.dockerignore
+
+# Kubernetes specific
+**/kustomization.yaml
+
+# Vagrant specific
+**/.vagrant/
+
+# Virtualenv
+**/.venv/
+**/venv/
+
+# Conda
+**/environment.yml
+**/environment.yaml
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# Vim
+**/.*.swp
+**/.*.swo
+
+# Emacs
+**/.*~
+
+# Nano
+**/.*.bak
+
+# Sublime Text
+**/.*.sublime-workspace
+
+# Atom
+**/.atom/
+
+# IntelliJ IDEA
+**/.idea/
+
+# NetBeans
+**/nbproject/
+
+# Eclipse
+**/.metadata/
+**/bin/
+**/build/
+**/.settings/
+
+# Visual Studio
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# Code::Blocks
+**/*.depend
+**/*.layout
+
+# Dev-C++
+**/*.dev
+
+# Qt Creator
+**/.qt/
+**/QtProject/
+**/*.pro.user
+**/*.pro.user.*
+
+# CLion
+**/cmake-build-*/
+
+# PyCharm
+**/.idea/
+
+# WebStorm
+**/.idea/
+
+# PhpStorm
+**/.idea/
+
+# RubyMine
+**/.idea/
+
+# GoLand
+**/.idea/
+
+# DataGrip
+**/.idea/
+
+# Rider
+**/.idea/
+
+# Android Studio
+**/.gradle/
+**/build/
+**/.externalNativeBuild/
+**/local.properties
+
+# Unity
+**/Library/
+**/Temp/
+**/Obj/
+**/Build/
+**/Logs/
+**/MemoryCaptures/
+
+# Unreal Engine
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# Cocos Creator
+**/library/
+**/temp/
+**/build/
+**/local/
+
+# Godot
+**/.godot/
+**/*.import
+
+# Visual Studio Code
+**/.vscode/
+
+# Jetbrains IDEs
+**/.idea/
+
+# Netlify
+**/.netlify/
+
+# Heroku
+**/.slugignore
+
+# AWS SAM
+**/.aws-sam/
+
+# Serverless Framework
+**/.serverless/
+
+# Firebase
+**/firebase-debug.log
+**/firebase-debug.*
+
+# Nix
+**/.direnv/
+**/result
+
+# Yarn
+**/.yarn/
+**/yarn-error.log
+
+# Pnpm
+**/pnpm-lock.yaml
+**/.pnpm-store/
+
+# Deno
+**/.deno/
+**/deps/
+
+# Bun
+**/bun.lockb
+
+# Fastlane
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots/
+**/fastlane/test_output/
+
+# Expo
+**/.expo/
+**/expo-env.d.ts
+
+# React Native
+**/ios/Pods/
+**/ios/build/
+**/android/build/
+**/android/app/build/
+
+# Flutter
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.flutter-plugins
+**/build/
+
+# NativeScript
+**/platforms/
+**/hooks/
+**/node_modules/
+
+# Ionic
+**/ionic.config.json
+
+# Cordova
+**/platforms/
+**/plugins/
+**/config.xml
+**/www/
+
+# PhoneGap
+**/phonegap_plugins/
+
+# Capacitor
+**/android/app/src/main/assets/public/
+**/ios/App/public/
+
+# Quasar
+**/.quasar/
+
+# Nuxt
+**/.nuxt/
+**/dist/
+**/.output/
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+**/node_modules/
+
+# Gatsby
+**/.cache/
+**/public/
+**/node_modules/
+
+# Vue CLI
+**/dist/
+**/.vuepress/dist/
+**/node_modules/
+
+# Angular
+**/dist/
+**/node_modules/
+**/.angular/
+
+# Svelte
+**/.svelte-kit/
+**/build/
+**/node_modules/
+
+# Astro
+**/.astro/
+**/dist/
+**/node_modules/
+
+# Vite
+**/.vite/
+**/dist/
+**/node_modules/
+
+# Webpack
+**/dist/
+**/build/
+**/node_modules/
+
+# Grunt
+**/dist/
+**/build/
+**/node_modules/
+
+# Gulp
+**/dist/
+**/build/
+**/node_modules/
+
+# Bower
+**/bower_components/
+
+# Composer
+**/vendor/
+
+# Pipenv
+**/Pipfile.lock
+
+# Poetry
+**/poetry.lock
+**/.venv/
+**/poetry/
+
+# Pip
+**/requirements.txt
+**/requirements-dev.txt
+
+# Conda
+**/environment.yml
+**/environment.yaml
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# R
+**/.Rhistory
+**/.RData
+**/.Ruserdata
+**/.Rproj.user/
+
+# MATLAB
+**/*.fig
+**/*.mat
+**/*.mex*
+**/*.p
+
+# SAS
+**/*.sas7bdat
+**/*.sashdat
+**/*.astore
+**/*.sastm
+
+# SPSS
+**/*.sav
+**/*.zsav
+**/*.por
+
+# Stata
+**/*.dta
+
+# EViews
+**/*.wf1
+**/*.wf2
+**/*.pg1
+**/*.pg2
+
+# Gretl
+**/*.gdt
+**/*.inp
+
+# RStudio
+**/.Rproj.user/
+
+# JupyterLab
+**/.jupyter/lab/
+
+# Spyder
+**/.spyder-py3/
+
+# PyCharm
+**/.idea/
+
+# R Tools
+**/.Rhistory
+**/.RData
+**/.Ruserdata
+
+# Julia
+**/.julia/
+
+# Mathematica
+**/*.nb
+**/*.cdf
+
+# Maple
+**/*.mw
+**/*.mws
+
+# Sage
+**/*.sage.py
+**/*.sobj
+
+# Octave
+**/*.mat
+
+# Scilab
+**/*.sce
+**/*.sci
+
+# OriginLab
+**/*.opj
+**/*.ogm
+**/*.ogg
+**/*.ogx
+
+# QtiPlot
+**/*.qti
+
+# IGOR Pro
+**/*.pxp
+**/*.ipf
+
+# LabVIEW
+**/*.vi
+
+# MATLAB
+**/*.mex*
+**/*.fig
+**/*.mat
+
+# SPICE
+**/*.scs
+**/*.sp
+**/*.spice
+
+# Verilog/VHDL
+**/*.vcd
+**/*.fst
+**/*.ghw
+
+# ModelSim
+**/*.vcd
+**/*.wlf
+
+# Vivado
+**/*.xpr
+**/*.runs/
+**/*.srcs/
+**/*.cache/
+**/*.hw/
+**/*.ip_user_files/
+**/*.sim/
+**/*.hbs/
+
+# Quartus
+**/*.qpf
+**/*.qsf
+**/*.qdf
+**/*.gdf
+**/*.sdf
+**/*.sdo
+**/*.pco
+**/*.chg
+**/*.sof
+**/*.jdi
+**/*.pin
+**/*.summary
+**/*.done
+**/*.smsg
+**/incremental_db/
+**/output_files/
+**/simulation/
+**/greybox_tmp/
+**/hps_isw_handoff/
+**/synopsys/
+**/verification/
+**/reconfig/
+
+# Xilinx ISE
+**/*.ise
+**/*.xise
+**/*.bit
+**/*.bin
+**/*.prm
+**/*.xst
+**/*.log
+**/*.ngc
+**/*.ngd
+**/*.bit
+**/*.bin
+**/*.prm
+**/*.xst
+**/*.log
+**/*.ngc
+**/*.ngd
+
+# Altera Quartus
+**/*.qpf
+**/*.qsf
+**/*.qdf
+**/*.gdf
+**/*.sdf
+**/*.sdo
+**/*.pco
+**/*.chg
+**/*.sof
+**/*.jdi
+**/*.pin
+**/*.summary
+**/*.done
+**/*.smsg
+**/incremental_db/
+**/output_files/
+**/simulation/
+**/greybox_tmp/
+**/hps_isw_handoff/
+**/synopsys/
+**/verification/
+**/reconfig/
+
+# Intel FPGA
+**/*.qpf
+**/*.qsf
+**/*.qdf
+**/*.gdf
+**/*.sdf
+**/*.sdo
+**/*.pco
+**/*.chg
+**/*.sof
+**/*.jdi
+**/*.pin
+**/*.summary
+**/*.done
+**/*.smsg
+**/incremental_db/
+**/output_files/
+**/simulation/
+**/greybox_tmp/
+**/hps_isw_handoff/
+**/synopsys/
+**/verification/
+**/reconfig/
+
+# ARM Keil
+**/*.uvproj
+**/*.uvopt
+**/*.axf
+**/*.hex
+**/*.bin
+**/*.map
+**/*.htm
+**/*.plg
+
+# IAR
+**/*.eww
+**/*.ewp
+**/*.ewd
+**/*.iap
+**/*.dep
+**/*.dls
+**/*.scs
+**/*.scsi
+**/*.scsii
+**/*.scsiip
+**/*.scsiipp
+**/*.scsiippp
+**/*.scsiipppp
+
+# MPLAB X
+**/nbproject/
+**/dist/
+**/build/
+**/*.X
+
+# Code Composer Studio
+**/*.pjt
+**/*.wks
+**/*.out
+**/*.hex
+**/*.lib
+**/*.a43
+**/*.430
+**/*.674
+**/*.cm0
+**/*.cm4
+**/*.cmm
+**/*.cpp
+**/*.c
+**/*.h
+**/*.s
+**/*.asm
+**/*.a
+**/*.lib
+**/*.out
+
+# Atmel Studio
+**/*.atsln
+**/*.atproject
+**/*.cpp
+**/*.c
+**/*.h
+**/*.s
+**/*.asm
+**/*.a
+**/*.lib
+**/*.out
+
+# PlatformIO
+**/.pio/
+**/platformio.ini
+
+# Arduino
+**/build/
+**/*.hex
+**/*.bin
+**/*.elf
+
+# Espressif IDF
+**/build/
+**/components/
+**/managed_components/
+**/dependencies.lock
+
+# Raspberry Pi
+**/config.txt
+**/cmdline.txt
+
+# BeagleBone
+**/uEnv.txt
+
+# Docker
+**/Dockerfile
+**/docker-compose.yml
+**/.dockerignore
+
+# Kubernetes
+**/k8s/
+**/kubernetes/
+**/*.yaml
+**/*.yml
+
+# Terraform
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+**/*.tf
+**/.terraform/
+
+# Ansible
+**/group_vars/
+**/host_vars/
+**/inventory/
+**/*.retry
+**/.vault_pass*
+
+# Chef
+**/cookbooks/
+**/roles/
+**/data_bags/
+**/environments/
+
+# Puppet
+**/modules/
+**/manifests/
+**/environments/
+
+# Salt
+**/srv/
+**/base/
+**/top.sls
+
+# Vagrant
+**/Vagrantfile
+**/.vagrant/
+
+# Packer
+**/*.box
+
+# Jenkins
+**/Jenkinsfile
+**/jenkins/
+
+# GitLab CI
+**/.gitlab-ci.yml
+
+# Travis CI
+**/.travis.yml
+
+# CircleCI
+**/.circleci/
+
+# GitHub Actions
+**/.github/workflows/
+
+# AppVeyor
+**/appveyor.yml
+
+# Drone
+**/.drone.yml
+
+# Semaphore
+**/.semaphore/
+
+# Buildkite
+**/.buildkite/
+
+# Buddy
+**/.buddy/
+
+# Shippable
+**/shippable.yml
+
+# Wercker
+**/wercker.yml
+
+# CodeShip
+**/codeship-services.yml
+**/codeship-steps.yml
+
+# Semaphore CI
+**/.semaphore/
+
+# Git
+**/.git/
+**/.gitignore
+**/.gitattributes
+**/.gitmodules
+
+# SVN
+**/.svn/
+
+# Mercurial
+**/.hg/
+**/.hgtags
+**/.hgrc
+**/hgrc
+**/.hgignore
+
+# Bazaar
+**/.bzr/
+
+# Fossil
+**/_FOSSIL_
+
+# Darcs
+**/_darcs/
+
+# Monotone
+**/_MTN/
+
+# Perforce
+**/.p4config
+**/.p4ignore
+
+# Plastic SCM
+**/.plastic/
+**/plastic.selector
+
+# RTC
+**/.jazz5/
+**/.jazzShed/
+
+# TFS
+**/tfs/
+
+# ClearCase
+**/.clearcase/
+**/view/
+
+# Visual SourceSafe
+**/srcsafe.ini
+
+# CVS
+**/CVS/
+**/CVSROOT/
+**/.cvsignore
+
+# RCS
+**/,v
+**/.RCS/
+**/RCS/
+
+# SCCS
+**/.sccs/
+**/SCCS/
+
+# BitKeeper
+**/.bk/
+
+# Arch
+**/{arch}/
+**/.arch-ids/
+**/.arch-inventory
+**/_arch/
+
+# Aegis
+**/ChangeLog
+
+# GNU arch
+**/{arch}/
+**/.arch-ids/
+**/.arch-inventory
+**/_arch/
+
+# Bazaar
+**/.bzr/
+**/.bzrignore
+
+# Darcs
+**/_darcs/
+
+# Fossil
+**/_FOSSIL_
+
+# Monotone
+**/_MTN/
+
+# Perforce
+**/.p4config
+**/.p4ignore
+
+# Plastic SCM
+**/.plastic/
+**/plastic.selector
+
+# RTC
+**/.jazz5/
+**/.jazzShed/
+
+# TFS
+**/tfs/
+
+# ClearCase
+**/.clearcase/
+**/view/
+
+# Visual SourceSafe
+**/srcsafe.ini
+
+# Git LFS
+**/.git/lfs/
+**/lfs/
+
+# Git submodules
+**/.gitmodules
+
+# Git notes
+**/.git/notes/
+
+# Git worktrees
+**/.git/worktrees/
+
+# Git stash
+**/.git/refs/stash
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+**/.git/MERGE_*
+**/.git/REBASE_*
+**/.git/CHERRY_PICK_HEAD
+**/.git/BISECT_*
+
+# Git rebase
+**/.git/rebase-apply/
+**/.git/rebase-merge/
+
+# Git refs
+**/.git/refs/
+
+# Git objects
+**/.git/objects/
+
+# Git index
+**/.git/index
+
+# Git HEAD
+**/.git/HEAD
+
+# Git config
+**/.git/config
+
+# Git description
+**/.git/description
+
+# Git packed refs
+**/.git/packed-refs
+
+# Git hooks
+**/.git/hooks/
+
+# Git info exclude
+**/.git/info/exclude
+
+# Git commit editmsg
+**/.git/COMMIT_EDITMSG
+
+# Git merge msg
+**/.git/MERGE_MSG
+
+# Git tag msg
+**/.git/TAG_EDITMSG
+
+# Git rebase todo
+**/.git/rebase-merge/git-rebase-todo
+
+# Git merge mode
+**/.git/MERGE_MODE
+
+# Git merge head
+**/.git/MERGE_HEAD
+
+# Git original head
+**/.git/ORIG_HEAD
+
+# Git sequencer
+**/.git/sequencer/
+
+# Git rerere
+**/.git/rerere/
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+**/.git/MERGE_*
+**/.git/REBASE_*
+**/.git/CHERRY_PICK_HEAD
+**/.git/BISECT_*
+
+# Git rebase
+**/.git/rebase-apply/
+**/.git/rebase-merge/
+
+# Git refs
+**/.git/refs/
+
+# Git objects
+**/.git/objects/
+
+# Git index
+**/.git/index
+
+# Git HEAD
+**/.git/HEAD
+
+# Git config
+**/.git/config
+
+# Git description
+**/.git/description
+
+# Git packed refs
+**/.git/packed-refs
+
+# Git hooks
+**/.git/hooks/
+
+# Git info exclude
+**/.git/info/exclude
+
+# Git commit editmsg
+**/.git/COMMIT_EDITMSG
+
+# Git merge msg
+**/.git/MERGE_MSG
+
+# Git tag msg
+**/.git/TAG_EDITMSG
+
+# Git rebase todo
+**/.git/rebase-merge/git-rebase-todo
+
+# Git merge mode
+**/.git/MERGE_MODE
+
+# Git merge head
+**/.git/MERGE_HEAD
+
+# Git original head
+**/.git/ORIG_HEAD
+
+# Git sequencer
+**/.git/sequencer/
+
+# Git rerere
+**/.git/rerere/
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+**/.git/MERGE_*
+**/.git/REBASE_*
+**/.git/CHERRY_PICK_HEAD
+**/.git/BISECT_*
+
+# Git rebase
+**/.git/rebase-apply/
+**/.git/rebase-merge/
+
+# Git refs
+**/.git/refs/
+
+# Git objects
+**/.git/objects/
+
+# Git index
+**/.git/index
+
+# Git HEAD
+**/.git/HEAD
+
+# Git config
+**/.git/config
+
+# Git description
+**/.git/description
+
+# Git packed refs
+**/.git/packed-refs
+
+# Git hooks
+**/.git/hooks/
+
+# Git info exclude
+**/.git/info/exclude
+
+# Git commit editmsg
+**/.git/COMMIT_EDITMSG
+
+# Git merge msg
+**/.git/MERGE_MSG
+
+# Git tag msg
+**/.git/TAG_EDITMSG
+
+# Git rebase todo
+**/.git/rebase-merge/git-rebase-todo
+
+# Git merge mode
+**/.git/MERGE_MODE
+
+# Git merge head
+**/.git/MERGE_HEAD
+
+# Git original head
+**/.git/ORIG_HEAD
+
+# Git sequencer
+**/.git/sequencer/
+
+# Git rerere
+**/.git/rerere/
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+**/.git/MERGE_*
+**/.git/REBASE_*
+**/.git/CHERRY_PICK_HEAD
+**/.git/BISECT_*
+
+# Git rebase
+**/.git/rebase-apply/
+**/.git/rebase-merge/
+
+# Git refs
+**/.git/refs/
+
+# Git objects
+**/.git/objects/
+
+# Git index
+**/.git/index
+
+# Git HEAD
+**/.git/HEAD
+
+# Git config
+**/.git/config
+
+# Git description
+**/.git/description
+
+# Git packed refs
+**/.git/packed-refs
+
+# Git hooks
+**/.git/hooks/
+
+# Git info exclude
+**/.git/info/exclude
+
+# Git commit editmsg
+**/.git/COMMIT_EDITMSG
+
+# Git merge msg
+**/.git/MERGE_MSG
+
+# Git tag msg
+**/.git/TAG_EDITMSG
+
+# Git rebase todo
+**/.git/rebase-merge/git-rebase-todo
+
+# Git merge mode
+**/.git/MERGE_MODE
+
+# Git merge head
+**/.git/MERGE_HEAD
+
+# Git original head
+**/.git/ORIG_HEAD
+
+# Git sequencer
+**/.git/sequencer/
+
+# Git rerere
+**/.git/rerere/
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+**/.git/MERGE_*
+**/.git/REBASE_*
+**/.git/CHERRY_PICK_HEAD
+**/.git/BISECT_*
+
+# Git rebase
+**/.git/rebase-apply/
+**/.git/rebase-merge/
+
+# Git refs
+**/.git/refs/
+
+# Git objects
+**/.git/objects/
+
+# Git index
+**/.git/index
+
+# Git HEAD
+**/.git/HEAD
+
+# Git config
+**/.git/config
+
+# Git description
+**/.git/description
+
+# Git packed refs
+**/.git/packed-refs
+
+# Git hooks
+**/.git/hooks/
+
+# Git info exclude
+**/.git/info/exclude
+
+# Git commit editmsg
+**/.git/COMMIT_EDITMSG
+
+# Git merge msg
+**/.git/MERGE_MSG
+
+# Git tag msg
+**/.git/TAG_EDITMSG
+
+# Git rebase todo
+**/.git/rebase-merge/git-rebase-todo
+
+# Git merge mode
+**/.git/MERGE_MODE
+
+# Git merge head
+**/.git/MERGE_HEAD
+
+# Git original head
+**/.git/ORIG_HEAD
+
+# Git sequencer
+**/.git/sequencer/
+
+# Git rerere
+**/.git/rerere/
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+**/.git/MERGE_*
+**/.git/REBASE_*
+**/.git/CHERRY_PICK_HEAD
+**/.git/BISECT_*
+
+# Git rebase
+**/.git/rebase-apply/
+**/.git/rebase-merge/
+
+# Git refs
+**/.git/refs/
+
+# Git objects
+**/.git/objects/
+
+# Git index
+**/.git/index
+
+# Git HEAD
+**/.git/HEAD
+
+# Git config
+**/.git/config
+
+# Git description
+**/.git/description
+
+# Git packed refs
+**/.git/packed-refs
+
+# Git hooks
+**/.git/hooks/
+
+# Git info exclude
+**/.git/info/exclude
+
+# Git commit editmsg
+**/.git/COMMIT_EDITMSG
+
+# Git merge msg
+**/.git/MERGE_MSG
+
+# Git tag msg
+**/.git/TAG_EDITMSG
+
+# Git rebase todo
+**/.git/rebase-merge/git-rebase-todo
+
+# Git merge mode
+**/.git/MERGE_MODE
+
+# Git merge head
+**/.git/MERGE_HEAD
+
+# Git original head
+**/.git/ORIG_HEAD
+
+# Git sequencer
+**/.git/sequencer/
+
+# Git rerere
+**/.git/rerere/
+
+# Git hooks
+**/.git/hooks/
+
+# Git info
+**/.git/info/
+
+# Git shallow
+**/.git/shallow
+
+# Git common dir
+**/.git-common-dir
+
+# Git worktree
+**/.git-worktree
+
+# Git sparse checkout
+**/.git/info/sparse-checkout
+
+# Git merge
+......
+```
