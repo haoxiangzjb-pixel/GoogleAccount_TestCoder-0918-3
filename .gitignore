@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added file 'RandomController.cs' is a source code file that should be tracked in version control.
+```
+# Temporary and backup files
+*.tmp
+*.backup
+*~
+
+# Shell script backups
+*.sh.backup
+
+# Test files
+test_file.txt
+test_file.txt.backup
+```
