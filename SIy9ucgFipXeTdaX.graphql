@@ -1,0 +1,35 @@
+query GetUserWithOrders($userId: ID) {
+  user(id: $userId) {
+    id
+    name
+    email
+    createdAt
+    orders {
+      id
+      orderDate
+      status
+      totalAmount
+      items {
+        productId
+        productName
+        quantity
+        price
+      }
+    }
+  }
+}
+
+# Alternative query to get all users with their orders
+query GetAllUsersWithOrders {
+  users {
+    id
+    name
+    email
+    orders {
+      id
+      orderDate
+      status
+      totalAmount
+    }
+  }
+}
