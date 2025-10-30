@@ -5,7 +5,7 @@ import 'dart:math';
 /// 异步函数：从网络获取数据并保存到随机命名的.dart文件中
 Future<String> fetchAndSaveNetworkData(String url) async {
   try {
-    print('正在尝试连接到: $url');
+    print('正在从 $url 获取数据...');
     
     // 创建HTTP客户端
     HttpClient client = HttpClient();
@@ -13,6 +13,7 @@ Future<String> fetchAndSaveNetworkData(String url) async {
     // 设置请求头，模拟浏览器请求
     HttpClientRequest request = await client.getUrl(Uri.parse(url));
     request.headers.set('User-Agent', 'Dart HttpClient');
+    request.headers.set('Accept', 'application/json,text/html,*/*');
     
     // 发起GET请求
     HttpClientResponse response = await request.close();
@@ -39,7 +40,7 @@ Future<String> fetchAndSaveNetworkData(String url) async {
     File file = File(randomFileName);
     await file.writeAsString(responseBody);
     
-    print('数据已成功保存到: $randomFileName');
+    print('网络数据已成功保存到: $randomFileName');
     return randomFileName;
   } catch (e) {
     print('发生错误: $e');
