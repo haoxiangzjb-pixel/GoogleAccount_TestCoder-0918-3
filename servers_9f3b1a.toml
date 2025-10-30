@@ -1,0 +1,14 @@
+# 服务器地址数组配置
+servers = [
+    "192.168.1.10",
+    "192.168.1.11",
+    "10.0.0.5",
+    "10.0.0.6",
+    "example.com",
+    "api.example.com"
+]
+
+# 可选：服务器配置详情
+[server_config]
+timeout = 30
+retries = 3

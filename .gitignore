@@ -1,6 +1,31 @@
-# Compiled and build artifacts
-*.pyc
+# Environment and config files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
 __pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.class
 *.o
 *.obj
 *.exe
@@ -8,8 +33,17 @@ __pycache__/
 *.so
 *.a
 *.out
-*.class
-*.jar
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -33,31 +67,19 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env/
-.julia/
-.julia-*/
-.julia-cache/
-.target/
-target/
+# Gradle
 .gradle/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
 
-# System files
-.DS_Store
-Thumbs.db
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
