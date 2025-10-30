@@ -1,0 +1,13 @@
+version: 2.0
+shards:
+  http_client:
+    git: https://github.com/crystal-lang/http-client.git
+    version: 0.1.0
+
+  json:
+    git: https://github.com/crystal-lang/json.git
+    version: 0.4.0
+
+  ameba:
+    git: https://github.com/crystal-ameba/ameba.git
+    version: 0.14.0
