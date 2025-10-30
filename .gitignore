@@ -1,13 +1,9 @@
-```
-#Temp files
-*.tmp
-tmp.*
-
-#Logs
-*.log
-
-#Backup files
-*~
-*.bak
-*.backup
+```gitignore
+# Image files (if generated/intermediate)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webm
 ```
