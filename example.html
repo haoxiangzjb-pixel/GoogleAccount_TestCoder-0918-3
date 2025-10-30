@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Manipulação de DOM</title>
+</head>
+<body>
+    <h1>Exemplo de Manipulação de DOM</h1>
+    <p id="target">Texto original que será alterado</p>
+    <button onclick="manipulateDOMAndSave()">Alterar Texto e Salvar</button>
+
+    <script>
+        // Script para manipular o DOM e salvar em um arquivo com nome aleatório
+        function manipulateDOMAndSave() {
+            // Seleciona um elemento do DOM (por exemplo, um elemento com id 'target')
+            const targetElement = document.getElementById('target');
+            
+            if (targetElement) {
+                // Altera o texto do elemento
+                const newText = 'Texto alterado pelo script!';
+                targetElement.textContent = newText;
+                
+                // Gera um nome de arquivo aleatório
+                const randomFileName = `output_${Math.floor(Math.random() * 1000000)}.txt`;
+                
+                // Cria o conteúdo a ser salvo
+                const content = `Elemento alterado: ${newText}\\nData: ${new Date().toISOString()}\\nNome do arquivo: ${randomFileName}`;
+                
+                // Cria um Blob com o conteúdo
+                const blob = new Blob([content], { type: 'text/plain' });
+                
+                // Cria um link para download
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = randomFileName;
+                
+                // Simula o clique para baixar o arquivo
+                document.body.appendChild(a);
+                a.click();
+                
+                // Remove o link após o download
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                
+                console.log(`Texto alterado para: ${newText}`);
+                console.log(`Arquivo salvo como: ${randomFileName}`);
+            } else {
+                console.error('Elemento com id "target" não encontrado no DOM.');
+            }
+        }
+
+        // Executa automaticamente quando a página carrega
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Página carregada. O script está pronto para ser executado.');
+        });
+    </script>
+</body>
+</html>
