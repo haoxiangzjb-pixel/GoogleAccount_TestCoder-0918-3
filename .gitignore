@@ -1,6 +1,5 @@
 ```
-# GraphQL files - preserve existing rules if any
-# (no specific GraphQL ignores needed as these are source files)
-
-# Keep existing rules if present
+# PowerShell script backup/swap files
+*.ps1~
+*~
 ```
