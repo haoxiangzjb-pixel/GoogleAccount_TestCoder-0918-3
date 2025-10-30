@@ -1,8 +1,7 @@
 ```
-# SQL query files (auto-generated/random)
-*insert_user*.sql
-*insert_users*.sql
-*users_insert*.sql
-*sql_insert*.sql
-*user_insert*.sql
+# Temporary files
+*.tmp
+
+# Generated files
+orderStatus_*.ts
 ```
