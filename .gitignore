@@ -1,5 +1,16 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# f27suI6Ceb.graphql
-# schema.graphql
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+.nimble/
+nimcache/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
