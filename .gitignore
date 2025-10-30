@@ -1,5 +1,4 @@
 ```
-#Temp files
-*.tmp
-*.sh
+# Generated from Thrift files
+*.thrift
 ```
