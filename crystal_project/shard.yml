@@ -1,0 +1,19 @@
+name: crystal_app
+version: 0.1.0
+
+authors:
+  - Your Name <your.email@example.com>
+
+targets:
+  crystal_app:
+    main: src/main.cr
+
+dependencies:
+  # Example dependency - you can add shards here
+  # some_shard:
+  #   github: username/repo
+  #   version: ~> 1.0
+
+crystal: '>= 1.0.0'
+
+license: MIT
