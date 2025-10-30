@@ -1,27 +1,21 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.ds
-*.cache
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Python build artifacts (if any Python files are present)
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Dependencies
+lib/
+target/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
@@ -32,7 +26,7 @@ __pycache__/
 *.swp
 *.swo
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
 ```
