@@ -1,1 +1,30 @@
-Nothing to output - the added file 'hello_world_67890.html' is a source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.fsx~
+*.fsi~
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
