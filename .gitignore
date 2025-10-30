@@ -1,15 +1,12 @@
 ```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Data files
+*.dat
+
+# Julia specific
+.julia/
+*.ji
+*.jl.cov
+*.jl.info
+docs/build/
+test/
 ```
