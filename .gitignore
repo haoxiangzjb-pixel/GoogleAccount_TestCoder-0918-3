@@ -1,17 +1,17 @@
 ```
 # Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+*.css.map
+*.min.css
+*.bundle.css
+dist/
+build/
 
 # Dependencies
-*.m
-sine_wave_plot_*.m
+node_modules/
+
+# Editors
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
@@ -23,28 +23,25 @@ sine_wave_plot_*.m
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Python specific
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-*.so
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nosetests
 
 # Compressed files
 *.zip
