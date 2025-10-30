@@ -2,30 +2,32 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
-*.ao
-*.a
-*.so
-*.dll
-*.exe
 *.out
-
-# Dependencies
-lib/
-obj/
-build/
+max_finder
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
