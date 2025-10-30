@@ -1,41 +1,28 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
+```r
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+*~/
+# Compiled and build artifacts
 *.o
-*.obj
-*.a
-*.lib
 *.so
 *.dll
 *.dylib
-*.exe
-
+*.a
+*.obj
+*.out
 # Dependencies
-deps/
-
+library/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Environment
-.env
-.env.local
-.env.*
-
+.Renviron
 # Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
+.Rprofile
 ```
