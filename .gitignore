@@ -1,26 +1,4 @@
-# Solidity contract files
-*.sol~
-
-# IDE and editor
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.env
-.env.local
-.env.*
+```
+# Compiled and build artifacts
+*.fs
+```
