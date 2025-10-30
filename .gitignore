@@ -1,2 +1,11 @@
-redis_script_1ojr79gnem.py
-redis_set_key_12345.py
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.tmp
+```
