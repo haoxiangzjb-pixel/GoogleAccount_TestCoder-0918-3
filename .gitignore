@@ -1,48 +1,36 @@
 ```
-# Compiled class files
-*.class
+# Compiled and build artifacts
+*.js
+*.pyc
+*.o
+*.obj
+dist/
+build/
+target/
 
-# Scala compiled files
-*.scala
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Log files
+# Logs and temp files
 *.log
-
-# IDE files
-.vscode/
-.idea/
+*.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
 ```
