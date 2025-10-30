@@ -1,1 +1,22 @@
-(empty)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if generated)
+*.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
