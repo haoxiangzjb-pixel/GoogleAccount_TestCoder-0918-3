@@ -1,23 +1,18 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-build/
-# Dependencies
-.gradle/
+# PowerShell related
+*.ps1
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
 .vscode/
 .idea/
-# Coverage
-coverage/
-htmlcov/
-.coverage
-# Generated files
-example_generated_file.kt
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
