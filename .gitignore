@@ -1,22 +1,4 @@
 ```
-# Generated from file changes
-# Proto files and their compiled artifacts
-*.proto
-*.pb.go
-*.py
-*.java
-*.js
-*.ts
-
-# If there are any build artifacts from proto compilation
-dist/
-build/
-target/
-
-# Dependencies that might be generated
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+# CI/CD
+ci-tests-*.yml
 ```
