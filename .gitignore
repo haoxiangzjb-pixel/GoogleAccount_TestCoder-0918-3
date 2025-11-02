@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.css
+# Temp files
+*.tmp
+*.ps1
+tmp.*
 ```
