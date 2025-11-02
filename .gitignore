@@ -1,71 +1,43 @@
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
+```
+# Rust build artifacts
+target/
+*.rs.bk
+*.rlib
 *.so
-*.a
-*.out
-*.cr
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+**/Cargo.lock
+
+# Temporary/random files
+*random_*.rs
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.target/
-.gradle/
+**/vendor/
+**/deps/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
-*.log
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editors and IDEs
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage and testing
-.coverage
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
 coverage/
 htmlcov/
-.pytest_cache/
+.coverage
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
