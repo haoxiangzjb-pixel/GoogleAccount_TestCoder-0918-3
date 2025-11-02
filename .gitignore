@@ -1,1 +1,24 @@
-Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) which are legitimate source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+*.dylib
+*.tar.gz
+
+# Dependencies
+.Rprofile
+.Rhistory
+.Rproj.user/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rproj
+.Rproj.user/
+```
