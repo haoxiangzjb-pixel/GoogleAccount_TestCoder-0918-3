@@ -1,0 +1,45 @@
+service: nodejs-lambda-service
+
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: us-east-1
+  memorySize: 128
+  timeout: 10
+  environment:
+    NODE_ENV: production
+
+functions:
+  hello:
+    handler: handler.hello
+    events:
+      - http:
+          path: hello
+          method: get
+          cors: true
+    environment:
+      FUNCTION_NAME: hello
+
+  api:
+    handler: handler.api
+    events:
+      - http:
+          path: api/users
+          method: post
+    environment:
+      FUNCTION_NAME: api
+
+package:
+  exclude:
+    - node_modules/**
+    - .git/**
+    - .serverless/**
+    - README.md
+    - .env
+  include:
+    - handler.js
+
+plugins:
+  - '@serverless/aws-lambda'
