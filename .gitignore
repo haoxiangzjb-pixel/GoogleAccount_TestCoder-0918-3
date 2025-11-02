@@ -1,10 +1,5 @@
-# Build artifacts
-*.xml
-
-# Logs and temp files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+```
+# SQL query files - assuming this is a data/query project
+# No build artifacts, dependencies, or temp files detected
+# Only query file added, no ignores needed
+```
