@@ -1,1 +1,1 @@
-(ds9d9iwzjd.md is a markdown file, which is a source/config file, so no need to ignore)
+Nothing needs to be added to .gitignore for this change list. The added file `get_user_info.ps1` is a PowerShell script file which is source code and should not be ignored.
