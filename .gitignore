@@ -1,4 +1,39 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.o
+*.obj
+*.out
+
+# Assembly-related build artifacts
+*.lst
+*.bin
+*.hex
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
 ```
