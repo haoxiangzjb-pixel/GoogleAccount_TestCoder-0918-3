@@ -1,29 +1,56 @@
-# Haskell build artifacts
-*.hi
-*.o
-*.a
-*.so
-*.dll
+```ocaml
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
 *.exe
-# Editor files
+*.out
+*.o
+*.obj
+
+# OCaml dependency directories
+.dune/
+_dbuild/
+.opam/
+
+# General build directories
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
-# Logs and temp files
-*.log
 *.tmp
-# Environment
-.env
-.env.local
-.env.*
-# Dependencies
-dist/
-build/
-# IDE
-.idea/
-.vscode/
-# OS
+
+# System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
 # Compressed files
 *.zip
 *.gz
@@ -47,3 +74,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
