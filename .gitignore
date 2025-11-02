@@ -1,2 +1,17 @@
 ```
+# VBA specific ignores
+*.bas~
+*.vba~
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
