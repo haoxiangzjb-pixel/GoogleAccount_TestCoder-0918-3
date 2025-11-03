@@ -1,54 +1,44 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Lua build artifacts
+*.luac
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Build directories
-dist/
 build/
+dist/
 target/
-.gradle/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
