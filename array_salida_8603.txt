@@ -1,0 +1,6 @@
+Array manipulado:
+banana
+cereza
+dátiles
+endrina
+fresa
