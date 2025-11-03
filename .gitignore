@@ -1,4 +1,25 @@
 ```
-# Build system
-Makefile_*.mk
+# Configuration and YAML files
+*.yml
+*.yaml
+
+# Ansible specific
+*.retry
+*.log
+
+# Environment and secrets
+.env
+.env.local
+*.env.*
+
+# Backup and temp files
+*.tmp
+*.swp
+*~
+```
+
+Wait, let me reconsider this. The files added are YAML configuration files (`4aaddef1fa9ed00c.yml` and `restart_service_playbook.yml`), which appear to be source/config files rather than build artifacts, dependencies, or temp files. Following rule #6, if the changes contain only source or config files and no build artifacts, dependencies, or temp files, the output should be empty.
+
+```
+
 ```
