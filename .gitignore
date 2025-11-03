@@ -1,8 +1,17 @@
 ```
-#Temp files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+# Logs and temp files
+*.log
 *.tmp
-*.temp
-
-#Generated files
-*.html
+*.swp
+# Editors
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
 ```
