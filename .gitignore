@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file `d7fa00e67288f353.cpp` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.pdb
+*.userosscache
+*userprefs
+```
