@@ -1,29 +1,67 @@
-```julia
-# Compiled and build artifacts
-*.ji
-*.o
-*.so
-*.dylib
-*.dll
+```
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-*/
 
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.internal
+# Compressed archives
+*.tar.xz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build directories (if any)
+build/
+dist/
 
-# Editors
+# IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Vim swap files
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Target directory (common in Rust/Zig projects)
+target/
+
 ```
