@@ -1,5 +1,1 @@
-```
-# SQL query files - assuming this is a data/query project
-# No build artifacts, dependencies, or temp files detected
-# Only query file added, no ignores needed
-```
+Nothing should be ignored since the added files are both Python source files (.py) which are source code files and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
