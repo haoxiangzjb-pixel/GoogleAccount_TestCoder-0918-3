@@ -1,12 +1,11 @@
 ```
-# Compiled and build artifacts
-*.html
+# Executables
+main
 
-# Logs and temp files
+# Temporary files
 *.tmp
-*.log
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Generated files
+vector_*.txt
 ```
