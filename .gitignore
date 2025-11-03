@@ -1,28 +1,20 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-*.exe
+```
+# Compiled files
+*.class
 
 # Dependencies
-deps/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -30,12 +22,8 @@ deps/
 *.swp
 *.swo
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
+# Build directories
+build/
+dist/
+target/
 ```
