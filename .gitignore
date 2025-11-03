@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added file 'RandomController_12345.cs' is a source code file (.cs) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# GraphQL files - preserve source code
+# (No build artifacts or dependencies detected in changes)
+```
