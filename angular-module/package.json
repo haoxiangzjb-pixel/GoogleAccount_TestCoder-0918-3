@@ -1,0 +1,21 @@
+{
+  "name": "angular-module-example",
+  "version": "1.0.0",
+  "description": "An example Angular module with components and services",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "angular",
+    "module",
+    "component",
+    "service"
+  ],
+  "author": "Generated",
+  "license": "ISC",
+  "dependencies": {
+    "@angular/core": "^15.0.0",
+    "@angular/common": "^15.0.0"
+  }
+}
