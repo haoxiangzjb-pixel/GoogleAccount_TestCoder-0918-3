@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file `focus-input-directive_9876.vue` is a source code file that should be tracked in version control.
+```
+# Dependencies
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
