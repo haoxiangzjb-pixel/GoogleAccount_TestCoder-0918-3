@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The only added file is `greeting_function.py`, which is a source code file and should not be ignored.
