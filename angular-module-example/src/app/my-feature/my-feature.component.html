@@ -1,0 +1,15 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+  <p>This is an example feature component.</p>
+  <button (click)="onButtonClick()">Click me!</button>
+  <p *ngIf="showMessage">Button was clicked!</p>
+  
+  <div class="data-section">
+    <h2>Data from Service</h2>
+    <ul>
+      <li *ngFor="let item of dataItems">
+        <strong>{{ item.name }}</strong> - {{ item.description }}
+      </li>
+    </ul>
+  </div>
+</div>
