@@ -1,1 +1,4 @@
-(red_div_styles_4829.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
+```
+# Scraped data files
+scraped_titles_*.txt
+```
