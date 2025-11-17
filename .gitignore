@@ -1,2 +1,5 @@
-(script_081393.ps1
-script_879880.ps1)
+```
+# JSON files that might be temporary or auto-generated
+*.json
+arwhq2ols7.json
+```
