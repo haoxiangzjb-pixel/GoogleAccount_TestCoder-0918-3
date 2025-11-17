@@ -1,5 +1,8 @@
 ```
-# JSON files that might be temporary or auto-generated
-*.json
-arwhq2ols7.json
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
 ```
