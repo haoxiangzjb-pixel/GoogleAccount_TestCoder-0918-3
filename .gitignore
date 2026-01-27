@@ -1,5 +1,1 @@
-```
-# JSON files that might be temporary or auto-generated
-*.json
-arwhq2ols7.json
-```
+(random-service.ts is a TypeScript source file, which should not be ignored according to rule 7)
