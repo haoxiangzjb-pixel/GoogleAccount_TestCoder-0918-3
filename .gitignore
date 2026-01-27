@@ -1,2 +1,42 @@
-(script_081393.ps1
-script_879880.ps1)
+```
+# Solidity compilation artifacts
+*.sol.js
+*.sol.map
+*.abi
+*.bin
+*.hex
+
+# General build artifacts
+build/
+dist/
+out/
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
