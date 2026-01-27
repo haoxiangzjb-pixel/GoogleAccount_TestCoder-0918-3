@@ -1,2 +1,1 @@
-(script_081393.ps1
-script_879880.ps1)
+Nothing should be ignored based on the provided changes. The only added file is a Scala source file (`hello_scala.scala`), which should not be ignored according to the rules.
