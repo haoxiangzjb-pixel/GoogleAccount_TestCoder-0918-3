@@ -1,1 +1,10 @@
-Nothing should be ignored in this case, as the added files are source/config files (.py and .toml) without any build artifacts, dependencies, or temporary files.
+```
+# Web artifacts
+*.html
+
+# Temp files
+*.tmp
+
+# Logs
+*.log
+```
