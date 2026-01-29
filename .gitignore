@@ -1,5 +1,3 @@
 ```
-# JSON files that might be temporary or auto-generated
-*.json
-arwhq2ols7.json
+*.ts
 ```
