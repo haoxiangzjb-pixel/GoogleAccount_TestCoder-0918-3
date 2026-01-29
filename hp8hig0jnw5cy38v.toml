@@ -1,0 +1,16 @@
+app_name = "Configuracao com Datetime"
+version = "1.0.0"
+schedule = [
+    { name = "rotina_matinal", scheduled_at = 2026-01-29 08:00:00+00:00 },
+    { name = "rotina_noturna", scheduled_at = 2026-01-29 22:00:00+00:00 },
+]
+
+[timestamps]
+created_at = 2026-01-29 15:25:00.902697+00:00
+updated_at = 2026-01-29 15:25:00.902697+00:00
+last_sync = 2026-01-29 15:25:00.902697+00:00
+
+[settings]
+effective_from = 2026-01-29 15:30:00.902697+00:00
+expires_at = 2026-02-28 15:25:00.902697+00:00
+timezone = "UTC"
