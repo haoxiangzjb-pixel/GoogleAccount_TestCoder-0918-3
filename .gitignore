@@ -1,7 +1,24 @@
 ```
-# Executable files
-swap_and_save
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.o.[0-9]*
+*.ali.[0-9]*
 
-# Swap result files
-swap_result_*.txt
+# Dependencies
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+obj/
+exec/
 ```
