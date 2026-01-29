@@ -1,2 +1,1 @@
-(script_081393.ps1
-script_879880.ps1)
+Nothing should be ignored in this case, as only a Python source file (`mongo_insert_tbekvnoq.py`) was added without any build artifacts, dependencies, or temporary files.
