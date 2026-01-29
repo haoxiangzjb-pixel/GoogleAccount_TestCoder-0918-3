@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application>
+    <name>MyApplication</name>
+    <version>1.0.0</version>
+    <settings>
+        <database>
+            <host>localhost</host>
+            <port>5432</port>
+            <name>appdb</name>
+            <user>admin</user>
+            <password>encrypted</password>
+        </database>
+        <server>
+            <host>0.0.0.0</host>
+            <port>8080</port>
+            <max-connections>100</max-connections>
+            <timeout>30</timeout>
+        </server>
+        <logging>
+            <level>INFO</level>
+            <file>/var/log/app.log</file>
+            <rotate>true</rotate>
+        </logging>
+    </settings>
+    <features>
+        <feature name="cache" enabled="true"/>
+        <feature name="metrics" enabled="true"/>
+        <feature name="debug" enabled="false"/>
+    </features>
+</application>
