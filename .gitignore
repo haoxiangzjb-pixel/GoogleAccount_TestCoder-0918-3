@@ -1,1 +1,5 @@
-(random-service.ts is a TypeScript source file, which should not be ignored according to rule 7)
+```
+# Configuration files
+*.yaml
+*.yml
+```
