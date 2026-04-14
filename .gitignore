@@ -1,7 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-```
+Nothing should be ignored since the changes only include source code files (.f90) without any build artifacts, dependencies, or temporary files.
