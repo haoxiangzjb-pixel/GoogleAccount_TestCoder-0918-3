@@ -1,8 +1,1 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
-```
+Nothing needs to be added to .gitignore since only a Java source file was added and no build artifacts, dependencies, or temporary files were included in the changes.
