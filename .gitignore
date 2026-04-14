@@ -1,39 +1,4 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js.map
-*.tsbuildinfo
-dist/
-build/
-coverage/
-
-# Dependencies
-node_modules/
-.npm/
-.yarn/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Temporary files
-*.tmp
-*.temp
-
-# Build system
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-__pycache__/
-*.pyc
+# GraphQL query files
+*.graphql
 ```
