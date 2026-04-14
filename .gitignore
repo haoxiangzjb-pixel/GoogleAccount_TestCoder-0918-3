@@ -1,1 +1,20 @@
-Nothing needs to be added to .gitignore since only a Dart source file was added and no build artifacts, dependencies, or temporary files were included in the changes.
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.dvi
+*.ps
+*.pdf
+*.ptb
+*.run.xml
+*.bcf
+*.xml
+*.synctex(busy)
