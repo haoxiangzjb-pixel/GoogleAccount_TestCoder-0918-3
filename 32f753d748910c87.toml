@@ -1,0 +1,15 @@
+[app]
+name = "MyApplication"
+version = "1.0.0"
+debug = true
+port = 8080
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+user = "admin"
+
+[logging]
+level = "info"
+file = "/var/log/myapp.log"
