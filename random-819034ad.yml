@@ -1,0 +1,27 @@
+---
+# Playbook de exemplo com handler para reiniciar serviço
+
+- name: Exemplo de uso de handler para reiniciar serviço
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Instalar pacote de exemplo
+      apt:
+        name: nginx
+        state: present
+      notify:
+        - Reiniciar serviço
+
+    - name: Configurar arquivo de configuração
+      template:
+        src: nginx.conf.j2
+        dest: /etc/nginx/nginx.conf
+      notify:
+        - Reiniciar serviço
+
+  handlers:
+    - name: Reiniciar serviço
+      service:
+        name: nginx
+        state: restarted
