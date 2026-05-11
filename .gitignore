@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since only a TypeScript source file was added, which is not a build artifact, dependency, or temporary file.
+Nothing should be ignored since the added files (AMVdx74c.jl, PAeMled5.jl) are Julia source code files, which should be tracked in version control. No build artifacts, dependencies, or temporary files were detected in the changes.
