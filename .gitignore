@@ -19,6 +19,8 @@ node_modules/
 .mypy_cache/
 .pytest_cache/
 .gradle/
+julia-*/
+zig*/
 
 # Logs and temp files
 *.log
