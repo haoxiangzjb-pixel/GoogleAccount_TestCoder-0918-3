@@ -1,0 +1,26 @@
+{
+  "interfaces": {
+    "eth0": {
+      "ip_address": "192.168.1.100",
+      "netmask": "255.255.255.0",
+      "enabled": true
+    },
+    "eth1": {
+      "ip_address": "10.0.0.50",
+      "netmask": "255.255.0.0",
+      "enabled": true
+    }
+  },
+  "dns_servers": [
+    "8.8.8.8",
+    "8.8.4.4"
+  ],
+  "gateway": "192.168.1.1",
+  "routes": [
+    {
+      "destination": "172.16.0.0/12",
+      "gateway": "192.168.1.254",
+      "interface": "eth0"
+    }
+  ]
+}

@@ -1,17 +1,23 @@
-#System and editor files
-*.swp
-*.swo
-*.tmp
-.vscode/
-.idea/
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-#PowerShell specific
-*.ps1~
+# Dependencies
+.venv/
+venv/
 
-#Log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-#Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
