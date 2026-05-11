@@ -1,0 +1,5 @@
+Найденные email адреса:
+support@example.com
+info@test-domain.org
+user.name+tag@subdomain.co.uk
+valid_email123@company.io
