@@ -1,24 +1,32 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.[0-9]*
-*.ali.[0-9]*
-
-# Dependencies
-lib/
-
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
+*.fdb_latexmk
+*.fls
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-obj/
-exec/
-```
+*.toc
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.lof
+*.lot
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.eps
+*.svg
+*.loa
+*.lox
+*.lom
+*.lol
+*.los
+*.lol
+*.lol
+*.run.xml
+*.bcf
+*.xml
+*.xdv
+*.synctex(busy)
