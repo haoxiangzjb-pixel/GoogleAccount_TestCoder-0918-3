@@ -1,58 +1,54 @@
 ```
+# Ruby specific
+*.rb~
+
 # Compiled and build artifacts
-*.fsx
-*.fsscript
-*.exe
-*.dll
-*.so
 *.o
 *.obj
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
 *.out
-*.pyc
-*.class
-*.jar
-*.war
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+vendor/bundle/
+.bundle/
+.ruby-version
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 .env.*
-
-# Build directories
-dist/
-build/
-target/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-*.log
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# F# specific
-*.fsproj.user
-*.userprefs
-*.suo
-*.user
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+.tox/
 ```
