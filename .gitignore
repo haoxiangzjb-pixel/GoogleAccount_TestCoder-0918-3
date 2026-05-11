@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided changes. The only added file is a Scala source file (`hello_scala.scala`), which should not be ignored according to the rules.
+```
+# Compiled and binary files
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
+
+# Dependencies
+octave-workspace
+*.mat
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+target/
+```
