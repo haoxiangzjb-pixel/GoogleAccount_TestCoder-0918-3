@@ -1,0 +1,94 @@
+---
+# Playbook de Ansible con variables definidas
+# Nombre del archivo: playbook_4109e3c8.yml
+
+- name: Ejemplo de playbook con variables
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  # Definición de variables en la sección vars
+  vars:
+    # Variables de aplicación
+    app_name: "mi_aplicacion"
+    app_version: "1.0.0"
+    app_port: 8080
+    
+    # Variables de entorno
+    environment: "produccion"
+    debug_mode: false
+    
+    # Variables de ruta (usando referencias a otras variables)
+    base_dir: "/opt/{{ app_name }}"
+    install_dir: "{{ base_dir }}/app"
+    log_dir: "{{ base_dir }}/logs"
+    config_file: "{{ base_dir }}/config.yml"
+    
+    # Variables de base de datos
+    db_host: "localhost"
+    db_port: 5432
+    db_name: "{{ app_name }}_db"
+    db_user: "admin"
+    
+    # Lista de paquetes requeridos
+    required_packages:
+      - nginx
+      - python3
+      - python3-pip
+      - git
+      - curl
+    
+    # Diccionario de configuración del servidor
+    server_config:
+      max_connections: 100
+      timeout: 30
+      keepalive: true
+      workers: 4
+    
+    # Variable condicional
+    enable_ssl: true
+    ssl_port: 443
+
+  tasks:
+    - name: Mostrar información de la aplicación
+      debug:
+        msg: >
+          Aplicación: {{ app_name }} 
+          Versión: {{ app_version }} 
+          Entorno: {{ environment }} 
+          Puerto: {{ app_port }}
+
+    - name: Mostrar configuración del servidor
+      debug:
+        var: server_config
+
+    - name: Mostrar directorios de instalación
+      debug:
+        msg: >
+          Directorio base: {{ base_dir }}
+          Instalación: {{ install_dir }}
+          Logs: {{ log_dir }}
+          Config: {{ config_file }}
+
+    - name: Mostrar paquetes requeridos
+      debug:
+        var: required_packages
+
+    - name: Crear directorio de instalación
+      file:
+        path: "{{ install_dir }}"
+        state: directory
+        mode: '0755'
+
+    - name: Crear directorio de logs
+      file:
+        path: "{{ log_dir }}"
+        state: directory
+        mode: '0755'
+
+    - name: Mostrar configuración de base de datos
+      debug:
+        msg: >
+          DB Host: {{ db_host }}:{{ db_port }}
+          DB Name: {{ db_name }}
+          DB User: {{ db_user }}
