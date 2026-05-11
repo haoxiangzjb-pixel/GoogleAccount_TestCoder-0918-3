@@ -1,8 +1,35 @@
 ```
-# Verilog build artifacts
-*.vcd
-*.fst
+# Compiled files
+*.rb~
+*.rbc
+*.rubyprof
+
+# Backup files
+*~
+
+# Logs
 *.log
-*.txt
-*DONT_TOUCH*
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+.bundle/
+vendor/bundle/
+
+# Test coverage
+.coverage*
+coverage/
+htmlcov/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
