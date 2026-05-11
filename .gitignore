@@ -1,1 +1,24 @@
-Nothing needs to be added to .gitignore since the only change is adding a Fortran source file (.f90) which is source code that should be tracked in version control.
+```
+# R-specific files
+*.RData
+*.rds
+*.rda
+.Rhistory
+.Rprofile.swp
+
+# Dependencies
+*.so
+*.o
+.libs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment
+.Renviron
+```
