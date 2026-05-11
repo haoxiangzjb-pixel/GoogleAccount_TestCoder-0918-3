@@ -13,7 +13,8 @@ target/
 venv/
 node_modules/
 .julia/
-.zig-cache/
+zig-cache/
+.deps/
 
 # Logs and temp files
 *.log
@@ -24,7 +25,7 @@ node_modules/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -41,15 +42,7 @@ coverage/
 htmlcov/
 .coverage
 
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Java/Gradle
-.gradle/
-*.class
-
-# Compressed files
+# Compression
 *.zip
 *.gz
 *.tar
