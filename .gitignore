@@ -1,26 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
-*.p_o
-dist/
-build/
-# Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea__/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
