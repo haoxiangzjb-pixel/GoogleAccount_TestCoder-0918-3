@@ -1,41 +1,33 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsscript
+# Compiled and binary files
+*.class
+*.pyc
+*.o
+*.obj
 *.exe
 *.dll
 *.so
-*.o
-*.obj
+*.a
 *.out
-*.pyc
-*.class
-*.jar
-*.war
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
+target/
 .gradle/
-.cargo/
 
-# Editors
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -45,14 +37,10 @@ __pycache__/
 # System files
 .DS_Store
 Thumbs.db
-*.log
-coverage/
-htmlcov/
-.coverage
+.env
+.env.local
+*.env.*
 
-# F# specific
-*.fsproj.user
-*.userprefs
-*.suo
-*.user
+# Logs
+*.log
 ```
