@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""
+PostgreSQL connection script using psycopg2.
+"""
+
+import psycopg2
+from psycopg2 import OperationalError
+
+
+def connect_to_postgresql():
+    """
+    Establish a connection to a PostgreSQL database.
+    
+    Returns:
+        conn: PostgreSQL connection object or None if connection fails.
+    """
+    try:
+        # Connection parameters - update these with your actual database credentials
+        conn = psycopg2.connect(
+            host="localhost",
+            port=5432,
+            database="your_database_name",
+            user="your_username",
+            password="your_password"
+        )
+        print("Successfully connected to PostgreSQL!")
+        return conn
+    except OperationalError as e:
+        print(f"Error connecting to PostgreSQL: {e}")
+        return None
+
+
+def main():
+    """Main function to demonstrate PostgreSQL connection."""
+    conn = connect_to_postgresql()
+    
+    if conn:
+        # Create a cursor to execute queries
+        cur = conn.cursor()
+        
+        # Example: Execute a simple query
+        cur.execute("SELECT version();")
+        db_version = cur.fetchone()
+        print(f"PostgreSQL version: {db_version[0]}")
+        
+        # Close cursor and connection
+        cur.close()
+        conn.close()
+        print("Connection closed.")
+
+
+if __name__ == "__main__":
+    main()

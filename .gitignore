@@ -1,51 +1,10 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-*.json
-*.toml
-*.cfg
-*.ini
-
-# Logs and temporary files
-*.log
-*.tmp
-*.temp
+# Compiled Python files
+*.pyc
+__pycache__/
 
 # Environment files
 .env
 .env.local
-.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
+*.env.*
 ```
